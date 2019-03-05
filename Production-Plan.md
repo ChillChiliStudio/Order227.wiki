@@ -24,42 +24,42 @@ In order to properly produce the project, we will finish pre-production phase wi
 
 **1. Pre-Production**
   * Concept Discovery (March 10th)
-  * * Game Design Document
-  * * Technical Design Document
-  * * Audio Bible
-  * * Art Bible
-  * * Q&A Plan
-  * * Production Plan
-  * * UI Document
-  * * Concept Document
+    * Game Design Document
+    * Technical Design Document
+    * Audio Bible
+    * Art Bible
+    * Q&A Plan
+    * Production Plan
+    * UI Document
+    * Concept Document
 
 **2. Production**
   * Vertical Slice (April 21th)
-  * * Win & Lose Condition
-  * * Basic Infantry Units (Allied & Enemies)
-  * * Troops Control
-  * * Basic Hordes System (5 Waves)
-  * * Economy System
-  * * Defense Building System
-  * * Strategic Point Control System
-  * * Basic Map
+    * Win & Lose Condition
+    * Basic Infantry Units (Allied & Enemies)
+    * Troops Control
+    * Basic Hordes System (5 Waves)
+    * Economy System
+    * Defense Building System
+    * Strategic Point Control System
+    * Basic Map
 
   * Alpha (May 19th)
-  * * Definitive Map
-  * * Full UI
-  * * All units implemented
-  * * Definitive Horde System (Between 10 and 20 Waves)
-  * * Communist Bar & Missile Attack
-  * * Definitive Strategic Points Control Mechanic
-  * * Rewards & Time Mechanic Fully Working
+    * Definitive Map
+    * Full UI
+    * All units implemented
+    * Definitive Horde System (Between 10 and 20 Waves)
+    * Communist Bar & Missile Attack
+    * Definitive Strategic Points Control Mechanic
+    * Rewards & Time Mechanic Fully Working
 
 
   * Gold (June 2nd)
-  * * Well and definitive balanced gameplay
-  * * Waves Polishing
-  * * Game polish & final details
-  * * Tasklist
-  * * Website, Trailer & Gameplay video
+    * Well and definitive balanced gameplay
+    * Waves Polishing
+    * Game polish & final details
+    * Tasklist
+    * Website, Trailer & Gameplay video
 
 
 # Risk & Contingency List
