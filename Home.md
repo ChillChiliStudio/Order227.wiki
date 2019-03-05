@@ -4,7 +4,7 @@
 ![](link imagen juego)
 *imagen descripcion*
 
-Order 227: Not a Step Back is a Real Time Strategy game for PC in which you will have to defend the Headquarters of a territory recently emancipated on behalf of the human rights and people’s will from the capitalist enemy hordes that want to destroy them.
+Order 227: Not a Step Back is a Real Time Strategy and Tower Defense game for PC in which you will have to defend the Headquarters of a territory recently emancipated on behalf of the human rights and people’s will from the capitalist enemy hordes that want to destroy them.
 Create and control troops, build defense constructions by using money, control strategic points and stand along a people who wants to be free! As a good communist: Defend the emancipation of the civilians.
 
 
