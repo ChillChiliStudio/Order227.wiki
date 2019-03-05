@@ -94,4 +94,4 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ***
-Go [Up](#main-index) or return [Home](https://github.com/ChillChiliStudio/Order_227/wiki)
+Go [Up](#main-index)
