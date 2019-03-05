@@ -33,7 +33,7 @@ In order to properly produce the project, we will finish pre-production phase wi
   * * UI Document
   * * Concept Document
 
-* 2. Production
+**2. Production**
   * Vertical Slice (April 21th)
   * * Win & Lose Condition
   * * Basic Infantry Units (Allied & Enemies)
