@@ -22,7 +22,7 @@ To keep in contact with other member teams we’ve setup a personal discord room
 ## Milestones
 In order to properly produce the project, we will finish pre-production phase with a Concept Discovery in which all the needed documentation will be provided in order to begin the Production phase, which will have 3 milestones. The completion of these milestones will be ensured with the weekly sprints and depth planning, controlled with the weekly meetings and daily stand-ups. The next are a specification of requirements for each milestone:
 
-1. Pre-Production
+**1. Pre-Production**
   * Concept Discovery (March 10th)
   * * Game Design Document
   * * Technical Design Document
@@ -33,7 +33,7 @@ In order to properly produce the project, we will finish pre-production phase wi
   * * UI Document
   * * Concept Document
 
-2. Production
+* 2. Production
   * Vertical Slice (April 21th)
   * * Win & Lose Condition
   * * Basic Infantry Units (Allied & Enemies)
