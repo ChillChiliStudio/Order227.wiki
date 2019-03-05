@@ -18,25 +18,25 @@ Towards the project, our main objective is to make a dynamic game in which the p
 From left to right,
  
 
-* Lead: Lucho Suaya Leiro
+* **Lead:** Lucho Suaya Leiro
 *  Github: [lucho1](https://github.com/lucho1)
 
-* Manager: Jaume Avinyó Sedano
+* **Manager:** Jaume Avinyó Sedano
 *  Github: [Jaumeavinyo](https://github.com/Jaumeavinyo)
 
-* Q&A: Rafel Brau
+* **Q&A:** Rafel Brau
 *  Github: [Rafefix](https://github.com/Rafefix) 
 
-* UI:
+* **UI:**
 *  Github: []() 
 
-* Art & Audio: Adrian Font Romero
+* **Art & Audio:** Adrian Font Romero
 *  Github: [AdrianFR99](https://github.com/AdrianFR99)
 
-* Design: Carles Homs Puchal
+* **Design:** Carles Homs Puchal
 *  Github: [ch0m5](https://github.com/ch0m5)
 
-* Code: Joan Marin Encinas
+* **Code:** Joan Marin Encinas
 *  Github: [X0KA](https://github.com/X0KA)
 
 # Social Media
