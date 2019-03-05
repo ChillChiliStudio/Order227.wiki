@@ -1,4 +1,4 @@
-1.[Home]https://github.com/ChillChiliStudio/Order_227/wiki/Home)
+1.[Home](https://github.com/ChillChiliStudio/Order_227/wiki/Home)
 
 2.[Command & Conquer: Red Alert 2 - Analysis]()
 
