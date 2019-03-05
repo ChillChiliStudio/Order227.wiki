@@ -80,3 +80,7 @@ We have a general idea for the game that needs to be polished, but it’s enough
 # Time Log & Estimation on Average Deviation
 At HacknPlan, for each task, management, along with the member assigned for the task, will assign a estimated time of completion to have a general view on organization, every sprint controlled and time well distributed. When the task is finished, or whenever if the teammate wants to log time in the middle of a task to keep track of time, the total time spent will be also registered.
 With this, we will make a tasklist at the end of each milestone with all the timings and management will calculate the average deviations between estimated timings and real ones in order to analyse if we must improve the organization or we are going well.
+
+
+***
+Go [Up](#main-index) or return [Home](https://github.com/ChillChiliStudio/Order_227/wiki)
