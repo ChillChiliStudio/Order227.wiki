@@ -94,4 +94,4 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 ***
-Go [Up](#main-index)
+Go [Up](#welcome-comarade-da-zdravstvuiet-sozdanny-volley-narodov)
