@@ -66,7 +66,7 @@ Our webpage and blog will be available soon.
 
 8.[Quality Assurance Plan]()
 
-9.[Production Plan]()
+9.[Production Plan](https://github.com/ChillChiliStudio/Order_227/wiki/Production-Plan)
 
 # License 
 MIT License
@@ -90,3 +90,6 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+***
+Go [Up](#main-index) or return [Home](https://github.com/ChillChiliStudio/Order_227/wiki)
