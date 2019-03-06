@@ -1,22 +1,22 @@
-1. [Home](https://github.com/ChillChiliStudio/Order_227/wiki/Home)
+1. [HOME](https://github.com/ChillChiliStudio/Order_227/wiki/Home)
 
-2. [Command & Conquer: Red Alert 2 - Analysis]()
+2. [COMMAND & CONQUER: RED ALERT 2 - Analysis]()
 
-3. [Game Design Document](https://github.com/ChillChiliStudio/Order_227/wiki/GAME-DESIGN-DOCUMENT)
+3. [GAME DESIGN DOCUMENT](https://github.com/ChillChiliStudio/Order_227/wiki/GAME-DESIGN-DOCUMENT)
     * [Introduction](https://github.com/ChillChiliStudio/Order_227/wiki/GAME-DESIGN-DOCUMENT#introduction)
     * [Game Universe](https://github.com/ChillChiliStudio/Order_227/wiki/GAME-DESIGN-DOCUMENT#game-universe)
     * [Gameplay & Mechanics](https://github.com/ChillChiliStudio/Order_227/wiki/GAME-DESIGN-DOCUMENT#gameplay--mechanics)
     * [Ideas for Future Versions](https://github.com/ChillChiliStudio/Order_227/wiki/GAME-DESIGN-DOCUMENT#ideas-for-future-versions)
 
-4. [User Interface Document]()
+4. [USER INTERFACE DOCUMENT]()
 
-5. [Audio Bible]()
+5. [AUDIO BIBLE]()
 
-6. [Art Bible]()
+6. [ART BIBLE]()
 
-7. [Technical Design Document]()
+7. [TECHNICAL DESIGN DOCUMENT]()
 
-8. [Quality Assurance Plan]()
+8. [QUALITY ASSURANCE PLAN]()
 
-9. [Production Plan](https://github.com/ChillChiliStudio/Order_227/wiki/Production-Plan)
+9. [PRODUCTION PLAN](https://github.com/ChillChiliStudio/Order_227/wiki/Production-Plan)
 
