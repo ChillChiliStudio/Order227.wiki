@@ -10,7 +10,7 @@
 * [Process for Quality Testing](#process-for-quality-testing)
   * [Internal Quality Assurance](#internal-quality-assurance)
   * [External Quality Assurance](#external-quality-assurance)
-  * [External Tests](#extternal-tests
+  * [External Tests](#external-tests)
   * [Bugs Fixing Procedure](#bugs-fixing-procedure)
   * [Fun Assurance](#fun-assurance)
 * [Tools and Software Used](#tools-and-software-used)
@@ -35,3 +35,7 @@
 ## Fun Assurance
 
 # Tools and Software Used
+
+
+***
+Go [Up](#main-index) or return [Home](https://github.com/ChillChiliStudio/Order_227/wiki)
