@@ -17,6 +17,13 @@
 7. [TECHNICAL DESIGN DOCUMENT]()
 
 8. [QUALITY ASSURANCE PLAN](https://github.com/ChillChiliStudio/Order_227/wiki/QUALITY-ASSURANCE-PLAN)
+    * [Introduction](https://github.com/ChillChiliStudio/Order_227/wiki/QUALITY-ASSURANCE-PLAN#introduction)
+    * [Workflows](https://github.com/ChillChiliStudio/Order_227/wiki/QUALITY-ASSURANCE-PLAN#workflows)
+    * [Milestone Delivery Protocol](https://github.com/ChillChiliStudio/Order_227/wiki/QUALITY-ASSURANCE-PLAN#milestone-delivery-protocol)
+    * [Bugs](https://github.com/ChillChiliStudio/Order_227/wiki/QUALITY-ASSURANCE-PLAN#bugs)
+    * [Process for Quality Testing](https://github.com/ChillChiliStudio/Order_227/wiki/QUALITY-ASSURANCE-PLAN#process-for-quality-testing)
+    * [Tools & Software Used](https://github.com/ChillChiliStudio/Order_227/wiki/QUALITY-ASSURANCE-PLAN#tools-and-software-used)
+
 
 9. [PRODUCTION PLAN](https://github.com/ChillChiliStudio/Order_227/wiki/Production-Plan)
 
