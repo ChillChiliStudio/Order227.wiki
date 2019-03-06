@@ -16,7 +16,7 @@
 
 7. [TECHNICAL DESIGN DOCUMENT]()
 
-8. [QUALITY ASSURANCE PLAN]()
+8. [QUALITY ASSURANCE PLAN](https://github.com/ChillChiliStudio/Order_227/wiki/QUALITY-ASSURANCE-PLAN)
 
 9. [PRODUCTION PLAN](https://github.com/ChillChiliStudio/Order_227/wiki/Production-Plan)
 
