@@ -1,3 +1,26 @@
+# Main Index
+* [Introduction](#introduction)
+  * [Summary](#summary)
+  * [Technical Sheet](#technical-sheet)
+  * [General Gameplay](#general-gameplay)
+* [Game Pillars](#game-pillars)
+* [Game Universe](#game-universe)
+  * [Story & Narrative Structure](#story--narrative-structure)
+  * [Scenery & Terrain](#scenery--terrain)
+  * [Buildings](#buildings)
+  * [Troops](#troops)
+* [Gameplay & Mechanics](#gameplay--mechanics)
+  * [Game Flow](#game-flow)
+  * [Player Control](#player-control)
+  * [Troops Creation & Orders](#troops-creation--orders)
+  * [Hordes Mechanic](#hordes-mechanic)
+  * [Building Mechanic](#building-mechanic)
+  * [Score & Rewards Model](#score--rewards-model)
+  * [Win & Lose Conditions](#win--lose-conditions)
+  * [Controls Overview](#controls-overview)
+* [Ideas for Future Versions](#ideas-for-future-versions)
+
+
 # Introduction
 This is a project started by Chill Chili Studio, a team formed by 7 students of the Degree in Video Games Design and Development at CITM-UPC. In this document, we will be gathering all the specific information involving the videogame Order 227: Not a Step Back and its design.
 
