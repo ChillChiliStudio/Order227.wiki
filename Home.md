@@ -32,8 +32,8 @@ From left to right,
 *  Github: [@Rafefix](https://github.com/Rafefix) 
 
 ![]()
-* **UI:**
-*  Github: []() 
+* **UI:** Roger Leon Borras
+*  Github: [@rleonborras](https://github.com/rleonborras) 
 
 ![](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Members%20Fotos/andriang.png)
 * **Art & Audio:** Adrian Font Romero
