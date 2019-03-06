@@ -31,7 +31,7 @@ From left to right,
 * **Q&A:** Rafel Brau
 *  Github: [@Rafefix](https://github.com/Rafefix) 
 
-![]()
+![](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Members%20Fotos/Ruier.png)
 * **UI:** Roger Leon Borras
 *  Github: [@rleonborras](https://github.com/rleonborras) 
 
