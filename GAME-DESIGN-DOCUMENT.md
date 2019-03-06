@@ -64,13 +64,24 @@ Our main objective is to make a dynamic game in which the player has to think th
 # Game Universe
 
 ## Story & Narrative Structure
+### Context
+### Conclusion
+### Analysis
+### Structure & Presentation to the Player
 
 ## Scenery & Terrain
+### Fog of War
+### Minimap
 
 ## Buildings
+### Static Buildings
+### Dynamic Buildings
+### General Overview & Values
 
 ## Troops
-
+### Player Troops
+### Enemies' Troops
+### General Overview & Values
 
 # Gameplay & Mechanics
 
