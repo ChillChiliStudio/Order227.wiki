@@ -94,3 +94,7 @@ Our main objective is to make a dynamic game in which the player has to think th
 
 
 # Ideas for Future Versions
+
+
+***
+Go [Up](#main-index) or return [Home](https://github.com/ChillChiliStudio/Order_227/wiki)
