@@ -18,28 +18,34 @@ Towards the project, our main objective is to make a dynamic game in which the p
 ## Who Are We?
 ![](link imagen equipo)
 From left to right,
- 
 
+![](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Members%20Fotos/Lucho.png)
 * **Lead:** Lucho Suaya Leiro
-*  Github: [lucho1](https://github.com/lucho1)
+*  Github: [@lucho1](https://github.com/lucho1)
 
+![](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Members%20Fotos/James.png)
 * **Manager:** Jaume Avinyó Sedano
-*  Github: [Jaumeavinyo](https://github.com/Jaumeavinyo)
+*  Github: [@Jaumeavinyo](https://github.com/Jaumeavinyo)
 
+![](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Members%20Fotos/Rafel.png)
 * **Q&A:** Rafel Brau
-*  Github: [Rafefix](https://github.com/Rafefix) 
+*  Github: [@Rafefix](https://github.com/Rafefix) 
 
+![]()
 * **UI:**
 *  Github: []() 
 
+![](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Members%20Fotos/andriang.png)
 * **Art & Audio:** Adrian Font Romero
-*  Github: [AdrianFR99](https://github.com/AdrianFR99)
+*  Github: [@AdrianFR99](https://github.com/AdrianFR99)
 
+![](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Members%20Fotos/KRLS.png)
 * **Design:** Carles Homs Puchal
-*  Github: [ch0m5](https://github.com/ch0m5)
+*  Github: [@ch0m5](https://github.com/ch0m5)
 
+![](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Members%20Fotos/Joan.png)
 * **Code:** Joan Marin Encinas
-*  Github: [X0KA](https://github.com/X0KA)
+*  Github: [@X0KA](https://github.com/X0KA)
 
 # Social Media
 If you want to follow us on social media you can find us on twitter and instagram, you can be part of this project’s development. We will make weekly posts to keep you updated!
