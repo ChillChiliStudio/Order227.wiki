@@ -81,3 +81,4 @@ Note: Story songs are for story screens
 14. URSS Anthem (Special Cases)
 15. URSS Anthem 8 bits (Special Cases)
 
+### Effects and Sounds List (FX)
