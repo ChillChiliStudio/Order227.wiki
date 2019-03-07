@@ -26,4 +26,4 @@
 
 
 ***
-Go [Up](#main-index) or return [Home](https://github.com/ChillChiliStudio/Order_227/wiki)
+Go [Up](https://github.com/ChillChiliStudio/Order_227/wiki/USER-INTERFACE-DOCUMENT) or return [Home](https://github.com/ChillChiliStudio/Order_227/wiki)
