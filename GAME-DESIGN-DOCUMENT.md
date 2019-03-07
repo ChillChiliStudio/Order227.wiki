@@ -15,7 +15,6 @@
   * [Troops Creation & Orders](#troops-creation--orders)
   * [Hordes Mechanic](#hordes-mechanic)
   * [Building Mechanic](#building-mechanic)
-  * [Score & Rewards Model](#score--rewards-model)
   * [Win & Lose Conditions](#win--lose-conditions)
   * [Controls Overview](#controls-overview)
 * [Ideas for Future Versions](#ideas-for-future-versions)
