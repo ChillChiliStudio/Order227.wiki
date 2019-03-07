@@ -61,6 +61,7 @@ Sound effects, music, and dialogue for Order227, these ones have been extracted 
 |Unknown|[Win](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Win%26Lose%26Units/Win.wav)|Feedback|Played when the player wins the match|Information about match status |Match|
 |Unknown|[Lose](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Win%26Lose%26Units/Lose.wav)|Feedback|Played when the player loses the match|Information about match status |Match|
 |Unknown|[Resign](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Win%26Lose%26Units/Resign.wav)|Feedback|Played when the player surrenders|Information about match status |Match|
+|Unknown|[Engineering](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Engineer/Engineering.wav)|Feedback|Played when the engineer is building or reparing|Information about troop status |Match|
 
 ### References
 
@@ -121,4 +122,4 @@ Note: Story songs are for story screens
 14. URSS Anthem (Special Cases)
 15. URSS Anthem 8 bits (Special Cases)
 
-### Effects and Sounds List (FX)
+
