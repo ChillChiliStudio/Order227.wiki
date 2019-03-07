@@ -9,7 +9,7 @@
     * [Credits Screen](#credits-screen)
     * [In-Game Interface](#in-game-interface)
     * [Pause Screen](#pause-screen)
-    * [Win/Lose Screen](#win/lose-screen)
+    * [Win/Lose Screens](##winlose-screens)
   * [Sprites List for User Interface](#sprites-list-for-user-interface)
 
 # Introduction
@@ -21,5 +21,5 @@
 ## Credits Screen
 ## In-Game Interface
 ## Pause Screen
-## Win/Lose Screen
+## Win/Lose Screens
 # Sprites List for User Interface
