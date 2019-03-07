@@ -37,4 +37,4 @@ Once the Principal track is finished, there are two options:
 
 Once the Principal track has been looped as many times as needed and the song must finish, the Outro track must be played and, when finished, the song will be considered as finished and then the next one can be played following the same guideline. The next diagram resumes the explained guide:
 
-
+![]()
