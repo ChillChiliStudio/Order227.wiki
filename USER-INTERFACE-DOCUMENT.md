@@ -1,16 +1,16 @@
 # Main Index
 
-    * [Introduction](#introduction)
-    * [Technical Guidelines](#technical-guidelines)
-    * [Artistic Guidelines](#artistic-guidelines)
-    * [User Interface](#user-interface)
-      * [Main Menu Screen](#main-menu-screen)
-      * [Settings Screen](#settings-screen)
-      * [Credits Screen](#credits-screen)
-      * [In-Game Interface](#in-game-interface)
-      * [Pause Screen](#pause-screen)
-      * [Win/Lose Screen](#win/lose-screen)
-    * [Sprites List for User Interface](#sprites-list-for-user-interface)
+  * [Introduction](#introduction)
+  * [Technical Guidelines](#technical-guidelines)
+  * [Artistic Guidelines](#artistic-guidelines)
+  * [User Interface](#user-interface)
+    * [Main Menu Screen](#main-menu-screen)
+    * [Settings Screen](#settings-screen)
+    * [Credits Screen](#credits-screen)
+    * [In-Game Interface](#in-game-interface)
+    * [Pause Screen](#pause-screen)
+    * [Win/Lose Screen](#win/lose-screen)
+  * [Sprites List for User Interface](#sprites-list-for-user-interface)
 
 # Introduction
 # Technical Guidelines
