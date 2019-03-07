@@ -51,7 +51,12 @@ Sound effects, music, and dialogue for Order227, these ones have been extracted 
 |Unknown|[Taunt4](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Taunts/Doom.wav)|Feedback|Played when a Enemy troop or unit is defeated or heavilly damaged|Information about combat result |Troop Taunts|
 |Unknown|[Taunt5](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Taunts/Doom%(2).wav)|Feedback|Played when a Enemy troop or unit is defeated or heavilly damaged|Information about combat result |Troop Taunts|
 |Unknown|[Laugh](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Taunts/LAugh.wav)|Feedback|Played when a Enemy troop or unit is defeated or heavilly damaged|Information about combat result |Troop Taunts|
-
+|Unknown|[Help1](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Win%26Lose%26Units/Help1.wav)|Feedback|Played when troop or unit has low life |Information about combat status |Troop status|
+|Unknown|[Help2](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Win%26Lose%26Units/Help2.wav)|Feedback|Played when troop or unit has low life |Information about combat status |Troop status|
+|Unknown|[Unit Lost](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Win%26Lose%26Units/UnitLost.wav)|Feedback|Played when troop or unit has been defeated |Information about combat status |Troop status|
+|Unknown|[Win](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Win%26Lose%26Units/Win.wav)|Feedback|Played when the player wins the match|Information about match status |Match|
+|Unknown|[Lose](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Win%26Lose%26Units/Lose.wav)|Feedback|Played when the player loses the match|Information about match status |Match|
+|Unknown|[Resign](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Win%26Lose%26Units/Resign.wav)|Feedback|Played when the player surrenders|Information about match status |Match|
 
 ### References
 
