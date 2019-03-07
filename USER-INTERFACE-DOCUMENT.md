@@ -9,7 +9,7 @@
     * [Credits Screen](#credits-screen)
     * [In-Game Interface](#in-game-interface)
     * [Pause Screen](#pause-screen)
-    * [Win/Lose Screens](##winlose-screens)
+    * [Win/Lose Screens](#winlose-screens)
   * [Sprites List for User Interface](#sprites-list-for-user-interface)
 
 # Introduction
@@ -23,3 +23,7 @@
 ## Pause Screen
 ## Win/Lose Screens
 # Sprites List for User Interface
+
+
+***
+Go [Up](#main-index) or return [Home](https://github.com/ChillChiliStudio/Order_227/wiki)
