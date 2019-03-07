@@ -12,11 +12,15 @@ Most of the audio assets will we extracted from the Command & Conquer:Red alert 
 Sound effects, music, and dialogue for Order227, these ones have been extracted from the C&C:Red alert 2.
 
 ### Sound
-
+|ID     | Name          |Type   | Description | Trigger    |Subcategory|Description|
+| :----:|:-------------:|:-----:|:-----------:|:----------:|:---------:|:----------|
 ### Music
+|ID     | Name          |Type   | Description | Trigger    |Subcategory|Description|
+| :----:|:-------------:|:-----:|:-----------:|:----------:|:---------:|:----------|
 
 ### Dialogue
-
+|ID     | Name          |Type   | Description | Trigger    |Subcategory|Description|
+| :----:|:-------------:|:-----:|:-----------:|:----------:|:---------:|:----------|
 
 ### References
 
