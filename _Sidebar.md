@@ -8,7 +8,12 @@
     * [Gameplay & Mechanics](https://github.com/ChillChiliStudio/Order_227/wiki/GAME-DESIGN-DOCUMENT#gameplay--mechanics)
     * [Ideas for Future Versions](https://github.com/ChillChiliStudio/Order_227/wiki/GAME-DESIGN-DOCUMENT#ideas-for-future-versions)
 
-4. [USER INTERFACE DOCUMENT]()
+4. [USER INTERFACE DOCUMENT](https://github.com/ChillChiliStudio/Order_227/wiki/USER-INTERFACE-DOCUMENT)
+    * [Introduction](https://github.com/ChillChiliStudio/Order_227/wiki/USER-INTERFACE-DOCUMENT#introduction)
+    * [Technical Guidelines](https://github.com/ChillChiliStudio/Order_227/wiki/USER-INTERFACE-DOCUMENT#technical-guidelines)
+    * [Artistic Guidelines](https://github.com/ChillChiliStudio/Order_227/wiki/USER-INTERFACE-DOCUMENT#artistic-guidelines)
+    * [User Interface](https://github.com/ChillChiliStudio/Order_227/wiki/USER-INTERFACE-DOCUMENT#user-interface)
+    * [Sprites List for User Interface](https://github.com/ChillChiliStudio/Order_227/wiki/USER-INTERFACE-DOCUMENT#sprites-list-for-user-interface)
 
 5. [AUDIO BIBLE]()
 
