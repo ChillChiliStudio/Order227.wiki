@@ -1,4 +1,5 @@
-#Main Index
+# Main Index
+
     * [Introduction](#introduction)
     * [Technical Guidelines](#technical-guidelines)
     * [Artistic Guidelines](#artistic-guidelines)
