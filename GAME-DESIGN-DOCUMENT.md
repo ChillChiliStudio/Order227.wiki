@@ -204,4 +204,4 @@ Here we will place a list of ideas to implement in future versions. These ideas 
 
 
 ***
-Go [Up](#main-index) or return [Home](https://github.com/ChillChiliStudio/Order_227/wiki)### Player Troops
+Go [Up](#main-index) or return [Home](https://github.com/ChillChiliStudio/Order_227/wiki)
