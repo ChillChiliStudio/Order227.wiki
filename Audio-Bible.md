@@ -14,6 +14,10 @@ Sound effects, music, and dialogue for Order227, these ones have been extracted 
 ### Sound
 |ID     | Name          |Type   | Description | Trigger    |Subcategory|
 | :----:|:-------------:|:-----:|:-----------:|:----------:|:--------- |
+|Unknown|[Gunshot](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/AFX/gunShot.wav)|Attack|Gunshoot sound|troop firing|Weapon|
+|Unknown|[MachineGun](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/AFX/machinegun2.wav)|Attack|Gunshoot sound|troop firing|Weapon|
+|Unknown|[MachineGun2](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/AFX/machinegun3.wav)|Attack|Gunshoot sound|troop firing|Weapon|
+
 ### Music
 |ID     | Name          |Type   | Description | Trigger    |Subcategory|
 | :----:|:-------------:|:-----:|:-----------:|:----------:|:--------  |
