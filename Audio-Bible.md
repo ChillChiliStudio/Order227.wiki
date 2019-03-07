@@ -42,6 +42,16 @@ Sound effects, music, and dialogue for Order227, these ones have been extracted 
 |Unknown|[Bulding control](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Buldings/Battle%20Control.wav)|Feedback|Played when a structure has been place|Information about the structure status|Buildings|
 |Unknown|[Low Money1](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Money/LowMoney1.wav)|Feedback|Played when the player is has low money|Information about  resources |Money|
 |Unknown|[Low Money2](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Money/LowMoney2.wav)|Feedback|Played when the player is has low money|Information about  resources |Money|
+|Unknown|[Surrender1](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Surrender/Surrender1.wav)|Feedback|Played when the enemy is low of enemies|Information about match status |Match|
+|Unknown|[Surrender2](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Surrender/Surrender2.wav)|Feedback|Played when the enemy is low of enemies|Information about match status |Match|
+|Unknown|[Surrender3](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Surrender/Surrender3.wav)|Feedback|Played when the enemy is low of enemies|Information about match status |Match|
+|Unknown|[Taunt1](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Taunts/CowardEnemies%20(1).wav)|Feedback|Played when a Enemy troop or unit is defeated or heavilly damaged|Information about combat result |Troop Taunts|
+|Unknown|[Taunt2](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Taunts/CowardEnemies%20(2).wav)|Feedback|Played when a Enemy troop or unit is defeated or heavilly damaged|Information about combat result |Troop Taunts|
+|Unknown|[Taunt3](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Taunts/CowardEnemies%20(3).wav)|Feedback|Played when a Enemy troop or unit is defeated or heavilly damaged|Information about combat result |Troop Taunts|
+|Unknown|[Taunt4](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Taunts/Doom.wav)|Feedback|Played when a Enemy troop or unit is defeated or heavilly damaged|Information about combat result |Troop Taunts|
+|Unknown|[Taunt5](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Taunts/Doom%(2).wav)|Feedback|Played when a Enemy troop or unit is defeated or heavilly damaged|Information about combat result |Troop Taunts|
+|Unknown|[Laugh](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Taunts/LAugh.wav)|Feedback|Played when a Enemy troop or unit is defeated or heavilly damaged|Information about combat result |Troop Taunts|
+
 
 ### References
 
