@@ -37,4 +37,43 @@ Once the Principal track is finished, there are two options:
 
 Once the Principal track has been looped as many times as needed and the song must finish, the Outro track must be played and, when finished, the song will be considered as finished and then the next one can be played following the same guideline. The next diagram resumes the explained guide:
 
-![]()
+![](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Audio%20Specification%20Document/AudioStructure.png)
+
+Consider “Partida” as the song, “Final” as the Outro track, “Puente” as the Bridge track and “Inicio” as the Intro track.
+
+Transition between a song and the next one must be continuous and with no pauses, this means that after the Outro track of a song, the Intro of the next song must follow.
+
+
+### Track Structure for the Game & Soundtrack
+The tracks for the game itself and therefore the soundtrack of it must follow, with no exceptions, the audio structure explained before with all the songs that form the game soundtrack.
+### Track Structure for Menus and other Screens
+The tracks for menus and other screens must follow the audio structure explained above with all the songs that conform the menus & screens with one exception: if the player enters the game, whichever the track is playing, this one must fade out and begin the game songs.
+### Cinematics
+Cinematics, if any, must have its own audio determined with it. According on how our engine’s video player works, the audio will be played automatic along the cinematic when reproduced. While reproducing a cinematic, any other audio must stop playing. Once finished, the correspondent song will be played according to the audio structure explained above.
+### Track Structure for Sounds
+Each sound must be an only track in .wav format and will be played only once when needed.
+### Repetitive Sounds
+Some effects, due to its nature, must be repeated continuously, for example, a score count.
+The repetitive sounds might just need only one track, but for some cases (like the score count for example), the sound effect must mark a beginning and then a looping sound repeated through programming as many times as needed. 
+This means that some sounds (and only the ones that are repetitive) can be formed by two tracks: the intro and the loop part.
+
+# Tracks List (Soundtrack)
+The next is a list of all the songs compounding the soundtrack of Order 227: Not a Step Back. Notice that they are songs, an each one, according to Audio Structure & Organization section, will be divided into 3 or 4 tracks, so at the end we can have until 60 tracks.
+
+1. Intro Song (Intro screen, before menu at beginning the game)
+2. Menu Song 1 (Menu screen)
+3. Menu Song 2 (Menu screen)
+4. Story Song 1 (sounds before the game starts)
+5. Story Song 2 (for Win case)
+6. Story Song 3 (for Lose case)
+Note: Story songs are for story screens
+7. Game Song 1 (for in-game)
+8. Game Song 2 (for in-game)
+9. Game Song 3 (for in-game)
+10. Game Song 4 (for in-game)
+11. Win Song (for Win screen)
+12. Lose Song (for Lose screen)
+13. Credits Song (for Credits screen)
+14. URSS Anthem (Special Cases)
+15. URSS Anthem 8 bits (Special Cases)
+
