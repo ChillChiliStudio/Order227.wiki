@@ -69,7 +69,23 @@ In order to properly produce the project, we will finish pre-production phase wi
 
 
 # Risk & Contingency List
-We know that working as a team implies that, sometimes, something goes wrong and we are not robots so it is a good idea to foresee future problems and have a plan in response to keep calm, know what to do and act consciously.
+We know that working as a team implies that, sometimes, something goes wrong and we are not robots so it is a good idea to foresee future problems and have a plan in response to keep calm, know what to do and act consciously. Also, is important to leave act of how to avoid those possible problems. Let's see a Risk & Contingency List:
+
+|**PROBLEM**     | **PROBABILITY**          |**PROTOCOL**   |
+| :----:|:-------------:|:-----:|
+|Long time member Absence|From previous experience, Low Probability|Distribute tasks between other teammates and reintroduce the absent member as soon as possible|
+|Short time member Absence|Mid-High|If the member had very important and critical tasks, same procedure than above. Otherwise, wait to him and keep working as normal|
+|Non/Low working member|From previous experience, Low Probability|Normally a situation like this can be seen before coming, so Lead should try to motivate the member, talk to him, make him see that the others work more while it keeps the team efficiently working. If it insists and motivates the member, talks to him but situation continues during 1 week, first of all the tasks will be reasigned and the easier ones will be assigned to this member. If during that week the situaton continues and the communication still doesn't work, the member will be fired from all team communications and its remaining tasks distributed, working the other teammates extra time. Also, the lead along the manager will make an evaluation on which of the member's tasks are more expendable and then, will be eliminated from the project|
+|Weekly sprint not completed|Mid|The whole team will make an evaluation on which tasks are more expendable and then, will be eliminated from the project or postponed. The others can be redistributed or assigned to more than one person|
+|Internal delivery not delivered|Mid|It's posed over the table in the next meeting if the date was adequate and if we must change the system of delivering|
+|External delivery not delivered|Low|In the next meeting we'll talk about what happened, how to avoid to happen that again and, if there is a responsible, talk to him about what happened and how to prevent to happen again. If needed, we will make an evaluation on which tasks are more expendable and then, will be eliminated from the project or postponed|
+|HacknPlan not used adequately|Mid|Pose to the team how to make the organization work and also if some system of alerts could work|
+|Memebers not assisting to the meetings (continuously)|Mid|Talk to all members and change the meeting scheduling or organization|
+|Member with low communication|Low|Manager and lead will try to modify this conduct by talking to the member and seek for a solution. If this affects in a big way to the team, the tasks will be re-distributed among other teammembers and the member in conflict will be assigned fewer and easier tasks|
+|The tasks are not accomplishing as expected|Mid| We will make an evaluation on which tasks are more expendable and a extreme and strict priority queue will be done to ensure the next deliver basis and work extra to take the timing again|
+|Not compiling game near a deadline|Mid|If the crash has been there and been studied during a long time and still has not solution, we will have two teammates working on the crash and the others we will recover the last working build to ensure the deliver and try to add what is possible by following the same procedure of the problem above|
+|Harder to balance the game than expected|High|Find references on other games and work more time to balance the game. Also, we will have ready a previous version better balanced to ensure the deliver|
+|No time for Q&A sessions|High|We will force external Q&A sessions with temporal builds that shows the main features of the game while we keep working|
 
 # Gantt Chart
 
