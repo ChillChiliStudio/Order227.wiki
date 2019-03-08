@@ -170,13 +170,14 @@ At each non-controlled building there will be 4 enemy troops from beginning: a b
 There will be two types of dynamic buildings. Those can be placed anywhere on the map with an engineer troop. The only condition to build in a place is that the place where the building will be placed is walkable (not cliffs nor on top of other buildings or units, for example). The place will automatically become unwalkable until the building is destroyed. The two defensive buildings are:
 
 * **Turrets:** Towers that shoot towards the enemy if it’s inside its shooting range of 10 tiles 
-    and provide a range of vision of 20 tiles. Inflicts a damage of 2 and shoots 2 bullets per 
-    second. Build cost is 300$ and last 10 seconds to build them. They have a life of 8.
+    and provide a range of vision of 20 tiles (of radius, both). Inflicts a damage of 2 and 
+    shoots 2 bullets per second. Build cost is 300$ and last 10 seconds to build them. They have 
+    a life of 8.
 * **Walls:** Rectangular-cubic buildings used to avoid units to pass. Walls will be 
-    automatically attacked if nothing else 
-    is on the range of the enemy units. They don’t attack, its building cost is 200$ and last 10 
-    seconds to build them. They have a life of 12. They provide a range of vision of 10 tiles.
-
+    automatically attacked if nothing else is on the range of the enemy units. They don’t 
+    attack, its building cost is 200$ and last 10 seconds to build them. They have a life of 12 
+    and provide a range of vision of 10 tiles of radius.
+ 
 ### Buildings Overview & Values
 ## Troops
 ### Player Troops
