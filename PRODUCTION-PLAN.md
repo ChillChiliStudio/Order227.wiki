@@ -35,13 +35,13 @@ In order to properly produce the project, we will finish pre-production phase wi
 **2. Production**
   * Vertical Slice (April 21th)
 
+    * Basic Map with working Base and Terrain without Fog of War
     * Basic Infantry Divisions (Allied & Enemies) & Basic Control - Basic Infantry, Bazooka, Machine Gun, Sniper, Cows and Dogs - Attack, Move and Hold
     * Basic Hordes System (5 easy waves)
     * Win & Lose Condition with current waves quantity
     * Basic AI Behaviour - Objective Fixing, Pathfinding and attack
     * Economic System (money gathering and expenditure)
     * Primarly Strategic Point Control System (basic rewards)
-    * Basic Map and Terrain without Fog of War
     * Basic UI (Main Menu, Game, Pause and Win/Lose Basic Screens)
     * Console with main debug settings
     * Basic key controls (orders giving, camera move, hordes' in-between time jump and pause)
