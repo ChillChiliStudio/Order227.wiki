@@ -352,34 +352,34 @@ The player wins if the last enemy of the horde 20 dies. Otherwise, loses if its 
 
 ## Controls Overview
 |**KEY**|**FUNCTION**|
-|:-------------:|:-------------:|
-|W|Move Camera Up|
-|A|Move Camera Left|
-|S|Move Camera Down|
-|D|Move Camera Right|
-|Left Mouse Button (LMB)|Select (Buildings, units, UI Button...) or enqueue troops/building at the creation queue (if the correspondent icon in the base is clicked with LMB)|
-|LMB + Drag|Select units in area|
-|Right Mouse Button (RMB)|Give Move order (with a troop selected) or dequeue troops/building from the creation queue (if the correspondent icon in the base is clicked with RMB). If an order was selected, the objective of it is given with RMB.|
-|RMB + F|Give Move & Attack order (with a troop selected)|
-|RMB + G|Give Patrol order (with a troop selected)|
-|EXC|Pause|
-|R|Skip hordes’ in-between time|
-|CTRL + 1|Save Group of units to key 1|
-|CTRL + 2|Save Group of units to key 2|
-|CTRL + 3|Save Group of units to key 3|
-|CTRL + 4|Save Group of units to key 4|
-|CTRL + F1|Save camera location to key F1|
-|CTRL + F2|Save camera location to key F2|
-|CTRL + F3|Save camera location to key F3|
-|CTRL + F4|Save camera location to key F4|
-|1|Select group of units 1|
-|2|Select group of units 2|
-|3|Select group of units 3|
-|4|Select group of units 4|
-|F1|Move to camera location 1|
-|F2|Move to camera location 2|
-|F3|Move to camera location 3|
-|F4|Move to camera location 4|
+|:------------------------------------:|:-------------:|
+| W |Move Camera Up |
+| A |Move Camera Left |
+| S |Move Camera Down |
+| D |Move Camera Right |
+| Left Mouse Button (LMB) | Select (Buildings, units, UI Button...) or enqueue troops/building at the creation queue (if the correspondent icon in the base is clicked with LMB) |
+| LMB + Drag | Select units in area |
+| Right Mouse Button (RMB) | Give Move order (with a troop selected) or dequeue troops/building from the creation queue (if the correspondent icon in the base is clicked with RMB). If an order was selected, the objective of it is given with RMB |
+| RMB + F | Give Move & Attack order (with a troop selected) |
+| RMB + G | Give Patrol order (with a troop selected) |
+| ESC | Pause |
+| R | Skip hordes’ in-between time |
+| CTRL + 1 | Save Group of units to key 1 |
+| CTRL + 2 | Save Group of units to key 2 |
+| CTRL + 3 | Save Group of units to key 3 |
+| CTRL + 4 | Save Group of units to key 4 |
+| CTRL + F1 | Save camera location to key F1 |
+| CTRL + F2 | Save camera location to key F2 |
+| CTRL + F3 | Save camera location to key F3 |
+| CTRL + F4 | Save camera location to key F4 |
+| 1 | Select group of units 1 |
+| 2 | Select group of units 2 |
+| 3 | Select group of units 3 |
+| 4 | Select group of units 4 |
+| F1 | Move to camera location 1 |
+| F2 | Move to camera location 2 |
+| F3 | Move to camera location 3 |
+| F4 | Move to camera location 4 |
 
 # Ideas for Future Versions
 Here we will place a list of ideas to implement in future versions. These ideas has been given at some point of the development process but considered, for some reason, non appropriate or timely for Gold version (v1.0), but ideas worth to implement according to game pillars and style.
