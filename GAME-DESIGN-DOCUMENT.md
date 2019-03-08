@@ -352,7 +352,7 @@ The player wins if the last enemy of the horde 20 dies. Otherwise, loses if its 
 
 ## Controls Overview
 |**KEY**|**FUNCTION**|
-|:------------------------------------:|:-------------:|
+|:------------------------------------:|:----------------------------------:|
 | W |Move Camera Up |
 | A |Move Camera Left |
 | S |Move Camera Down |
