@@ -31,34 +31,41 @@ In order to properly produce the project, we will finish pre-production phase wi
     * Q&A Plan
     * Production Plan
     * UI Document
-    * Concept Document
 
 **2. Production**
   * Vertical Slice (April 21th)
-    * Win & Lose Condition
-    * Basic Infantry Units (Allied & Enemies)
-    * Troops Control
-    * Basic Hordes System (5 Waves)
-    * Economy System
-    * Defense Building System
-    * Strategic Point Control System
-    * Basic Map
+
+    * Basic Infantry Divisions (Allied & Enemies) - Basic Infantry, Bazooka, Machine Gun, Sniper, Cows and Dogs
+    * Troops Basic Control - Attack, Move and Hold
+    * Basic Hordes System (5 easy waves)
+    * Win & Lose Condition with current waves quantity
+    * Basic AI Behaviour - Objective Fixing, Pathfinding and attack
+    * Economic System (money gathering and expenditure)
+    * Primarly Strategic Point Control System (basic rewards)
+    * Basic Map and Terrain without Fog of War
+    * Basic UI (Main Menu, Game, Pause and Win/Lose Basic Screens)
+    * Console with main debug settings
+    * Basic key controls (orders giving, camera move, hordes' in-between time jump and pause)
 
   * Alpha (May 19th)
-    * Definitive Map
-    * Full UI
-    * All units implemented
+    * Definitive Map with Fog of War
+    * Defense Building System
+    * Definitive Strategic Point Control System
+    * Definitive UI with all screens
+    * Basic Storytelling - Explanation through text, images and animations
+    * All units, except Special ones, implemented
+    * All troops orders implemented
     * Definitive Horde System (Between 10 and 20 Waves)
-    * Communist Bar & Missile Attack
-    * Definitive Strategic Points Control Mechanic
-    * Rewards & Time Mechanic Fully Working
-
+    * Full key controls
+    * Communist Bar
+    * Full Console
 
   * Gold (June 2nd)
     * Well and definitive balanced gameplay
-    * Waves Polishing
+    * Special Units
+    * Advanced storytelling - Explanation through cinematics
+    * Waves Polishing & Balancing
     * Game polish & final details
-    * Tasklist
     * Website, Trailer & Gameplay video
 
 
