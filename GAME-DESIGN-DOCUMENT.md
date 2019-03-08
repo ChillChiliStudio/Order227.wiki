@@ -148,30 +148,34 @@ There might be decorative buildings. If it’s the case, they must not be attack
 The most important static building will be the main base. It will be a troop creator, meaning that all troops to be created will appear from here.
 Buildings that produce money income give the money in timespaces of 2 seconds. There will be 6 other static buildings which give different bonuses, they are:
 
-* Tank Factory - Unlocks the creation of Armored Units & Bazooka infantry. It gives 5$ each 2 seconds.
+* Tank Factory - Unlocks the creation of Armored Units & Bazooka infantry. It gives 5$ each 2 
+  seconds.
 * Radar - Eliminates all the Fog of War and gives 5$ each 2 seconds.
 * Goldyard - Gives 15$ each 2 seconds.
-* High Performance Training Center (HPTC) - Gives more velocity and resistance to all player’s units. It gives 5$ each 2 
+* High Performance Training Center (HPTC) - Gives more velocity and resistance to all player’s 
+  units. It gives 5$ each 2 
   seconds.
-* People’s Heart - Stalin, Marx & Lenin Statues surrounded by Barricades. It has the inscription “Sing to our Motherland, 
-  home of the free, Bulwark of peoples in brotherhood strong! The Party of Lenin, the strength of our peoples, To 
-  Communism’s triumph lead us on!” - It Unlocks the communist bar, which will be filled by killing enemy units (not animal 
-  ones!). If filled, the atomic bomb will be unlocked and thrown from here. It gives 6$ each 2 seconds.
-* Expropriated Production Center (EPC) - Gives the Defense Buildings and base extra life and reduces 4s the build time (6s 
-  in total now), the Strategic Points are harder for the enemies to conquest and easier for the player 
-  (increased/decreased time in 4s, so 6s and 14s to conquer/unconquer them). Gives 6$ each 2 seconds.
+* People’s Heart - Communist statues surrounded by barricades. It has the inscription “Sing to 
+  our Motherland, Communism’s triumph lead us on!” - It Unlocks the communist bar, which will be 
+  filled by killing enemy units (not animal ones!). If filled, the atomic bomb will be unlocked 
+  and thrown from here. It gives 6$ each 2 seconds.
+* Expropriated Production Center (EPC) - Gives the Defense Buildings and base extra life and 
+  reduces 4s the build time (6s in total now), the Strategic Points are harder for the enemies 
+  to conquest and easier for the player (increased/decreased time in 4s, so 6s and 14s to 
+  conquer/unconquer them). Gives 6$ each 2 seconds.
 
 At each non-controlled building there will be 4 enemy troops from beginning: a basic infantry and a machine gun divisions, a sniper unit and a Melee Attack Dogs Division. If a building is captured by enemy, the 4 same units will appear there to stay (for information on these units, see the section of Player's and Enemies' Troops).
 
 ### Dynamic Buildings
 There will be two types of dynamic buildings. Those can be placed anywhere on the map with an engineer troop. The only condition to build in a place is that the place where the building will be placed is walkable (not cliffs nor on top of other buildings or units, for example). The place will automatically become unwalkable until the building is destroyed. The two defensive buildings are:
 
-* **Turrets:** Towers that shoot towards the enemy if it’s inside its shooting range of 10 tiles and provide a range of 
-    vision of 20 tiles. Inflicts a damage of 2 and shoots 2 bullets per second. Build cost is 300$ and last 10 seconds to 
-    build them. They have a life of 8.
-* **Walls:** Rectangular-cubic buildings used to avoid units to pass. Walls will be automatically attacked if nothing else 
-    is on the range of the enemy units. They don’t attack, its building cost is 200$ and last 10 seconds to build them. 
-    They have a life of 12. They provide a range of vision of 10 tiles.
+* **Turrets:** Towers that shoot towards the enemy if it’s inside its shooting range of 10 tiles 
+    and provide a range of vision of 20 tiles. Inflicts a damage of 2 and shoots 2 bullets per 
+    second. Build cost is 300$ and last 10 seconds to build them. They have a life of 8.
+* **Walls:** Rectangular-cubic buildings used to avoid units to pass. Walls will be 
+    automatically attacked if nothing else 
+    is on the range of the enemy units. They don’t attack, its building cost is 200$ and last 10 
+    seconds to build them. They have a life of 12. They provide a range of vision of 10 tiles.
 
 ### Buildings Overview & Values
 ## Troops
