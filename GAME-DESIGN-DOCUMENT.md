@@ -212,7 +212,7 @@ The player will count with the next troops able to be created in the main base. 
   * Basic Infantry Division - Unlocked
   * Engineer Division - Unlocked
   * Machine Gun Infantry Division - Unlocked
-  * Sniper Unit (only infantry division with one unit) - Unlocked
+  * Sniper Unit (unique infantry division with one unit) - Unlocked
   * Bazooka Infantry Division - Locked
 
   * Light Tank Armored Unit - Locked
