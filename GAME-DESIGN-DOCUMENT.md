@@ -283,6 +283,10 @@ In the case that no engineer is selected, the squares at the left of the minimap
 
 When building or creating troops, the money is subtracted each time that some element is enqueued, but if for some case, that element is dequeued (for instance, an engineer division dies while building or when it has elements in its queue), the money of the dequeued elements is returned to the player.
 
+### Tutorial
+We will include a very basic tutorial. This will be a screen for the player learn fastly how to play and how the game works.
+In this screen, it must be explained how the money works, what the UI Panel in the bottom does and what it communicates, how to give orders and how the Strategic Buildings Mechanic work.
+
 ## Troops Creation & Control
 All troops can be created, if they are unlocked and player has enough money, in the main base. Once the base is clicked, the player will see in the bottom UI bar which divisions can be created and clicking on one unlocked will start the production (if enough money), which finishes in a determined amount of time. If the more than one is selected, a queue will be builded in the order of selection. If an enqueued element’s icon is right clicked with the button, one of these element is dequeued and money returned. 
 
@@ -357,7 +361,7 @@ Round Parameters:
 * Rounds 16 - 19: 10 Active Spawn Points, 160 threat threshold for each
 * Round 20 - 12 Active Spawn Points, 200 threat threshold for each
 
-Between hordes, there will be 1 minute for the player to rest that can be skipped with R key. 
+Between hordes, there will be 1 minute for the player to rest that can be skipped with R key. The game will be saved after each round, the player will be able to load whenever he wants in the pause screen, but he won't save whenever he wants.
 
 ### Special Hordes
 Once round 6 is active, 2 numbers between 7 and 19 (both included) will be picked. Those numbers will be special hordes, which means that they will have a time limit imposed. If the player clears the horde inside that time limit, it will be rewarded with a Juggernaut Special Unit, active until it gets killed (or until the end of the match).
@@ -414,7 +418,8 @@ Here we will place a list of ideas to implement in future versions. These ideas 
   * Special Characters
   * Secondary Optional Objectives/Missions
   * Aerial Troops
-
+  * Controls Changeable
+  * Advanced Tutorial
 
 ***
 Go [Up](#main-index) or return [Home](https://github.com/ChillChiliStudio/Order_227/wiki)
