@@ -253,7 +253,7 @@ If a unit is on the map, the player will be allowed to select the division by cl
       moving unless the Attack or the Move & Attack order is given.
   * **Attack** - If the order of move is given over an enemy, the selected unit will move until having the enemy in range 
       and then, will attack.
-  * **Hold - (Seen in the UI panel) Cancel any previous orders and keep a defense position (which will make the unit not 
+  * **Hold** - (Seen in the UI panel) Cancel any previous orders and keep a defense position (which will make the unit not 
       to move under any circumstance and attack if an enemy enters in the attack range).This order can only be given 
       through the UI panel.
   * **Move & Attack** - (Seen in the UI panel) The move order but attacks if it finds an enemy troop in its way that 
