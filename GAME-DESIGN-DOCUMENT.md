@@ -19,7 +19,6 @@
   * [Controls Overview](#controls-overview)
 * [Ideas for Future Versions](#ideas-for-future-versions)
 
-
 # Introduction
 This is a project started by Chill Chili Studio, a team formed by 7 students of the Degree in Video Games Design and Development at CITM-UPC. In this document, we will be gathering all the specific information involving the videogame Order 227: Not a Step Back and its design, trying to leave no questions unanswered.
 
@@ -126,12 +125,10 @@ Anyway, the active spawning points (see Hordes Mechanic) will be marked in the m
 
 If the player controls a Strategic Building, this one has an area of vision that will clear the fog of war, as well as defense buildings or its troops. The area that clear each entity will be variable according to the characteristics of each one (detailed in its correspondent GDD sections). In case that there’s no elements with the capacity of clearing the fog of war in a given area, that area will be covered with fog of war (so if there’s a unit in a point P with nothing near that clears the fog of war and this unit moves far enough so the P is outside the unit’s range of vision, the point P will be covered by the fog of war again).
 
-
 ### Minimap
 The minimap will be a representation of the game map in a little area of the UI. It must show the main base, the Strategic Buildings (and if they are controlled or not), defensive buildings, the fog of war status and the current active enemies spawning points (should be shown when the previous round it’s finished, before starting the next one and until it’s cleared).
 
 Also should shown the enemy troops inside the areas with no fog of war and the allied troops.
-
 
 ## Buildings
 During the match, in the game map, there will be two types of buildings:
@@ -148,18 +145,18 @@ There might be decorative buildings. If it’s the case, they must not be attack
 The most important static building will be the main base. It will be a troop creator, meaning that all troops to be created will appear from here.
 Buildings that produce money income give the money in timespaces of 2 seconds. There will be 6 other static buildings which give different bonuses, they are:
 
-* Tank Factory - Unlocks the creation of Armored Units & Bazooka infantry. It gives 5$ each 2 
+* **Tank Factory** - Unlocks the creation of Armored Units & Bazooka infantry. It gives 5$ each 2 
   seconds.
-* Radar - Eliminates all the Fog of War and gives 5$ each 2 seconds.
-* Goldyard - Gives 15$ each 2 seconds.
-* High Performance Training Center (HPTC) - Gives more velocity and resistance to all player’s 
+* **Radar** - Eliminates all the Fog of War and gives 5$ each 2 seconds.
+* **Goldyard** - Gives 15$ each 2 seconds.
+* **High Performance Training Center (HPTC)** - Gives more velocity and resistance to all player’s 
   units. It gives 5$ each 2 
   seconds.
-* People’s Heart - Communist statues surrounded by barricades. It has the inscription “Sing to 
+* **People’s Heart** - Communist statues surrounded by barricades. It has the inscription “Sing to 
   our Motherland, Communism’s triumph lead us on!” - It Unlocks the communist bar, which will be 
   filled by killing enemy units (not animal ones!). If filled, the atomic bomb will be unlocked 
   and thrown from here. It gives 6$ each 2 seconds.
-* Expropriated Production Center (EPC) - Gives the Defense Buildings and base extra life and 
+* **Expropriated Production Center (EPC)** - Gives the Defense Buildings and base extra life and 
   reduces 4s the build time (6s in total now), the Strategic Points are harder for the enemies 
   to conquest and easier for the player (increased/decreased time in 4s, so 6s and 14s to 
   conquer/unconquer them). Gives 6$ each 2 seconds.
@@ -179,6 +176,19 @@ There will be two types of dynamic buildings. Those can be placed anywhere on th
     and provide a range of vision of 10 tiles of radius.
  
 ### Buildings Overview & Values
+
+|**NAME**|**Damage - Shoots/s**|**Life**|**Cost - Income/min**|**Information**|
+| :----:|:-------------:|:-----:|:-----------:|:----------:|
+|**Base**|3 - 3|1000|0$ - 600$|Troops Creator|
+|**Tank Factory**|1 - 1|-|0$ - 150$|Unlocks Tanks & Bazookas|
+|**Radar**|-|-|0$ - 150$|Clears ALL Fog of War|
+|**Goldyard**|-|-|0$ - 450$|Triple Income Building|
+|**HTPC**|-|-|0$ - 150$|x1.5 vel & +2 life to all player units|
+|**People's Heart**|1 - 1|-|0$ - 180$|Unlocks Communist Bar (Filling it allows to throw Atomic Bomb)|
+|**EPC**|-|-|0$ - 180$|+5 Life for walls & turrets (decreases build in -4s) & +400 life for base. Increases/Decreases Conquer/Unconquer time in +4s|
+|**Turret**|2 - 2|8|300$ - 0$|-|
+|**Wall**|-|12|200$ - 0$|-|
+
 ## Troops
 ### Player Troops
 The player will count with the next troops able to be created in the main base. Some of them must be unlocked by controlling a certain Strategic Building or as a reward, so here the initial status of the troop will be shown:
@@ -326,7 +336,6 @@ In the same way than the troops, the constructable buildings will be seen when c
 The player wins if the last enemy of the horde 20 dies. Otherwise, loses if its main base is destroyed (which happens if the main base life gets to 0).
 
 ## Controls Overview
-
 
 # Ideas for Future Versions
 Here we will place a list of ideas to implement in future versions. These ideas has been given at some point of the development process but considered, for some reason, non appropriate or timely for Gold version (v1.0), but ideas worth to implement according to game pillars and style.
