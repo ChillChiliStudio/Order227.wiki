@@ -251,6 +251,9 @@ All these animal units have the same range of vision than an infantry troop and 
 
 # Gameplay & Mechanics
 ## Game Flow
+
+![](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Game%20Design%20Document/Order_227%20Flow%20Chart%20GAME.png)
+
 ## Player Control
 The player will be able to move around the camera by moving the mouse cursor to the screen limits (respecting the directions, if the cursor is in the upper limit, the camera will move up, if it’s in the left limit, the camera will move left and so on) or by using the WASD keyboard keys.
 
@@ -308,6 +311,7 @@ If a unit which is not an engineer is selected along an engineer and an order no
 **Note:** If in the list, for an order there is no the "(Seen in the UI panel)" specification, means that the order doesn't shows up in the UI and therefore, the order is given with the mouse.
 
 See here a player troop AI Loop Scheme:
+![](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Game%20Design%20Document/Order_227%20Flow%20Chart%20PLAYER%20AI.png)
 
 ### Atomic Bomb & Communist Bar
 The communist bar is a mechanic unlocked by a Strategic Building (People’s Heart). Is a 100 units bar that it’s filled in 1 for each enemy killed (animal enemies does not sum anything!). When the bar is filled, an atomic bomb, from the People’s Heart building can be thrown towards any point of the map by selecting the building and a point (with right click) to throw the bomb.
@@ -320,6 +324,7 @@ The behaviour of all enemies will be the same: when appearing, they will move to
 If in the quarter of the map they are, there are no Strategic Buildings controlled by the player, the troop will directly go towards the base.
 
 Enemy troop AI Loop Scheme:
+![](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Game%20Design%20Document/Order_227%20Flow%20Chart%20ENEMY%20AI.png)
 
 ## Hordes Mechanic
 There’s a total of 12 spawn points from which enemies might appear. Each round has an arbitrary number of spawns, picked at random, where enemies will come from (let’s call them “Active Spawn Points”), the others will be inactive, meaning that no enemies are coming from there at that round.
