@@ -142,7 +142,7 @@ During the match, in the game map, there will be two types of buildings:
 There might be decorative buildings. If it’s the case, they must not be attackable neither destructible (so they have no life) and they are neither functional, they will just be visual buildings (just affecting the walkability area, as the trees, for instance). They don’t need any further specification, the sprites used will be defined in the Art Bible.
 
 ### Static Buildings
-The most important static building will be the main base. It will be a troop creator, meaning that all troops to be created will appear from here.
+The most important static building will be the main base. It will be a troop creator, meaning that all troops to be created will appear from here. It recovers its life at 200 life/minute or 3/second.
 Buildings that produce money income give the money in timespaces of 2 seconds. There will be 6 other static buildings which give different bonuses, they are:
 
 * **Tank Factory** - Unlocks the creation of Armored Units & Bazooka infantry. It gives 5$ each 2 
@@ -162,6 +162,8 @@ Buildings that produce money income give the money in timespaces of 2 seconds. T
   conquer/unconquer them). Gives 6$ each 2 seconds.
 
 At each non-controlled building there will be 4 enemy troops from beginning: a basic infantry and a machine gun divisions, a sniper unit and a Melee Attack Dogs Division. If a building is captured by enemy, the 4 same units will appear there to stay (for information on these units, see the section of Player's and Enemies' Troops).
+
+All buildings that shoot have an attack range of 20 tiles of radius. All buildings have a range of vision of 30 tiles of radius and the base on of 40.
 
 ### Dynamic Buildings
 There will be two types of dynamic buildings. Those can be placed anywhere on the map with an engineer troop. The only condition to build in a place is that the place where the building will be placed is walkable (not cliffs nor on top of other buildings or units, for example). The place will automatically become unwalkable until the building is destroyed. The two defensive buildings are:
@@ -280,12 +282,12 @@ If a unit is on the map, the player will be allowed to select the division by cl
 The engineers will be the only troop with different orders, they won’t have the orders involving attacks (Attack, Move & Attack and Patrol), will only keep the Move and Hold orders (without attack) and two extra ones:
 
   * **Build** - (Seen in the UI panel) Build a selected Defense Building (in UI pannel of 
-      engineer) in a spot selected with right click (they will Move towards it before startig 
-      the construction). The unit won’t disappear when finishing the building process.
-  * **Repair** - (Seen in the UI panel) Selecting this order in the Engineer's UI Pannel will 
-      allow to select a unit or building with right click. Engineers wWill move towards the 
-      selected unit or building and repair it (only for Armored units, Defense Buildings and 
-      main base, which will recover faster its life).
+      engineer) in a spot selected with right click (they will Move towards it before 
+      startig the construction). The unit won’t disappear when finishing the building 
+      process.
+  * **Repair** - (Seen in the UI panel) Selecting this order in the Engineer's UI Pannel 
+      will allow to select a unit or building with right click. Engineers wWill move 
+      towards the selected unit or building and repair it at a speed of 0.5 of life/second (only for Armored units, Defense Buildings and main base, which will recover faster its life, increasing the speed to 250 of life/minute or 4/second).
 
 If an engineer is given an order, this one will be performed with no distractions until finished, changed or diying.
 If a unit which is not an engineer is selected along an engineer and an order not available for engineers is given to the selected troops, the engineer order will switch to Hold. In the same case, the orders for engineers can’t be seen in the UI panel.
