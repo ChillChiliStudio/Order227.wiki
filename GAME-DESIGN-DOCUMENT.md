@@ -282,7 +282,7 @@ If a unit which is not an engineer is selected along an engineer and an order no
 
 **Note:** If in the list, for an order there is no the "(Seen in the UI panel)" specification, means that the order doesn't shows up in the UI and therefore, the order is given with the mouse.
 
-See here a player troo AI Loop Scheme:
+See here a player troop AI Loop Scheme:
 
 ### Atomic Bomb & Communist Bar
 The communist bar is a mechanic unlocked by a Strategic Building (People’s Heart). Is a 100 units bar that it’s filled in 1 for each enemy killed (animal enemies does not sum anything!). When the bar is filled, an atomic bomb, from the People’s Heart building can be thrown towards any point of the map by selecting the building and a point (with right click) to throw the bomb.
