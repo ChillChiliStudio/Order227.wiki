@@ -287,10 +287,12 @@ See here a player troo AI Loop Scheme:
 ### Atomic Bomb & Communist Bar
 The communist bar is a mechanic unlocked by a Strategic Building (People’s Heart). Is a 100 units bar that it’s filled in 1 for each enemy killed (animal enemies does not sum anything!). When the bar is filled, an atomic bomb, from the People’s Heart building can be thrown towards any point of the map by selecting the building and a point (with right click) to throw the bomb.
 
-It inflicts 20 points of damage in an area of [X] from the exploding point to each unit (both allied and enemy) or building.
+It inflicts 20 points of damage in an area of 30 tiles from the exploding point to each unit (both allied and enemy) or building. If it hits a decorative entity (such as a tree or a building), this one will disappear and the walkability map will be modifyied.
 
 ## Enemy Behaviour
-The behaviour of all enemies will be the same: when appearing, they will move towards a designated sub-base while attacking any player troop or defensive building in the way. Once arrived to its objective, if there’s not player troops it will wait until the 10s conquer time finishes. Then, it will go directly to the main base.
+The behaviour of all enemies will be the same: when appearing, they will move towards the closest Strategic Building controlled by player while attacking any player troop or defensive building in the way. Once arrived to its objective, if there’s not player troops it will wait until the conquer time finishes. Then, it will go directly to the main base.
+
+If in the quarter of the map they are, there are no Strategic Buildings controlled by the player, the troop will directly go towards the base.
 
 Enemy AI Loop Scheme:
 
