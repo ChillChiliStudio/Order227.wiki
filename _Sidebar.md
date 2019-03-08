@@ -21,7 +21,7 @@
     * [Generalities](https://github.com/ChillChiliStudio/Order_227/wiki/Audio-Bible#generalities)
     * [Audio Style](https://github.com/ChillChiliStudio/Order_227/wiki/Audio-Bible#audio-style)
     * [Technical Guideline](https://github.com/ChillChiliStudio/Order_227/wiki/Audio-Bible#technical-guideline)
-    * [User Interface](https://github.com/ChillChiliStudio/Order_227/wiki/Audio-Bible#tracks-list-soundtrack)
+    * [Track List for Soundtrack](https://github.com/ChillChiliStudio/Order_227/wiki/Audio-Bible#tracks-list-soundtrack)
 
 6. [ART BIBLE]()
 
