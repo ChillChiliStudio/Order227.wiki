@@ -294,7 +294,7 @@ The behaviour of all enemies will be the same: when appearing, they will move to
 
 If in the quarter of the map they are, there are no Strategic Buildings controlled by the player, the troop will directly go towards the base.
 
-Enemy AI Loop Scheme:
+Enemy troop AI Loop Scheme:
 
 ## Hordes Mechanic
 There’s a total of 12 spawn points from which enemies might appear. Each round has an arbitrary number of spawns, picked at random, where enemies will come from (let’s call them “Active Spawn Points”), the others will be inactive, meaning that no enemies are coming from there at that round.
