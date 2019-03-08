@@ -4,6 +4,7 @@
 
 3. [GAME DESIGN DOCUMENT](https://github.com/ChillChiliStudio/Order_227/wiki/GAME-DESIGN-DOCUMENT)
     * [Introduction](https://github.com/ChillChiliStudio/Order_227/wiki/GAME-DESIGN-DOCUMENT#introduction)
+    * [Game Pillars](https://github.com/ChillChiliStudio/Order_227/wiki/GAME-DESIGN-DOCUMENT#game-pillars)
     * [Game Universe](https://github.com/ChillChiliStudio/Order_227/wiki/GAME-DESIGN-DOCUMENT#game-universe)
     * [Gameplay & Mechanics](https://github.com/ChillChiliStudio/Order_227/wiki/GAME-DESIGN-DOCUMENT#gameplay--mechanics)
     * [Ideas for Future Versions](https://github.com/ChillChiliStudio/Order_227/wiki/GAME-DESIGN-DOCUMENT#ideas-for-future-versions)
