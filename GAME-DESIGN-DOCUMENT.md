@@ -6,14 +6,29 @@
 * [Game Pillars](#game-pillars)
 * [Game Universe](#game-universe)
   * [Story & Narrative Structure](#story--narrative-structure)
+    * [Context](#context)
+    * [Conclusion](#conclusion)
+    * [Analysis](#analysis)
+    * [Structure & Presentation to the Player](#structure--presentation-to-the-player)
   * [Scenery & Terrain](#scenery--terrain)
+    * [Fog of War](#fog-of-war)
+    * [Minmap](#minimap)
   * [Buildings](#buildings)
+    * [Static Buildings](#static-buildings)
+    * [Dynamic Buildings](#dynamic-buildings)
+    * [Buildings Overview & Values](#buildings-overview--values)
   * [Troops](#troops)
+    * [Player Troops](#player-troops)
+    * [Enemy Troops](#enemy-troops)
+    * [Troops Overview & Values](#troops-overview--values)
 * [Gameplay & Mechanics](#gameplay--mechanics)
   * [Game Flow](#game-flow)
   * [Player Control](#player-control)
-  * [Troops Creation & Orders](#troops-creation--orders)
+  * [Troops Creation & Control](#troops-creation--control)
+    * [Atomic Bomb & Communist Bar](#atomic-bomb--communist-bar)
+    * [Enemy Behaviour](#enemy-behaviour)
   * [Hordes Mechanic](#hordes-mechanic)
+    * [Special Hordes](#special-hordes)
   * [Building Mechanic](#building-mechanic)
   * [Win & Lose Conditions](#win--lose-conditions)
   * [Controls Overview](#controls-overview)
@@ -224,7 +239,7 @@ Each troop has also a vision range in which, in its inside, clears the fog of wa
   * Atomic Bomb range of attack: Whole map
      * Range of damage: 30 tiles
 
-### Enemies' Troops
+### Enemy Troops
 In addition to the player’s troops (except bazookas), the enemy troops have 3 more units that can appear. These are the next:
 
   * Melee Attack Dogs Division
@@ -268,7 +283,7 @@ In the case that no engineer is selected, the squares at the left of the minimap
 
 When building or creating troops, the money is subtracted each time that some element is enqueued, but if for some case, that element is dequeued (for instance, an engineer division dies while building or when it has elements in its queue), the money of the dequeued elements is returned to the player.
 
-## Troops Creation & Orders
+## Troops Creation & Control
 All troops can be created, if they are unlocked and player has enough money, in the main base. Once the base is clicked, the player will see in the bottom UI bar which divisions can be created and clicking on one unlocked will start the production (if enough money), which finishes in a determined amount of time. If the more than one is selected, a queue will be builded in the order of selection. If an enqueued element’s icon is right clicked with the button, one of these element is dequeued and money returned. 
 
 In case that a unit which is unlocked is selected for production and, in the middle of it, the unit is suddenly locked (for example, because the Tank Factory is no longer under player’s control), the production will be finished and the unit created (and all the troops that the player has of that class will be keeped until they are destroyed). If there was any enqueued, all the units in the queue that are now locked, are dequeued and never produced. Once created, the troop will come out from the main base.
@@ -314,11 +329,11 @@ See here a player troop AI Loop Scheme:
 ![](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Game%20Design%20Document/Order_227%20Flow%20Chart%20PLAYER%20AI.png)
 
 ### Atomic Bomb & Communist Bar
-The communist bar is a mechanic unlocked by a Strategic Building (People’s Heart). Is a 100 units bar that it’s filled in 1 for each enemy killed (animal enemies does not sum anything!). When the bar is filled, an atomic bomb, from the People’s Heart building can be thrown towards any point of the map by selecting the building and a point (with right click) to throw the bomb.
+The communist bar is a mechanic unlocked by a Strategic Building (People’s Heart). Is a 100 units bar that it’s filled in 1 for each enemy killed (animal enemies does not sum anything!). When the bar is filled, an atomic bomb, from the People’s Heart building can be thrown towards any point of the map by selecting the building and a point (with right click) to throw the bomb. It will last 10 seconds to throw it and another 10 seconds to reach the objective marked.
 
 It inflicts 20 points of damage in an area of 30 tiles from the exploding point to each unit (both allied and enemy) or building. If it hits a decorative entity (such as a tree or a building), this one will disappear and the walkability map will be modifyied.
 
-## Enemy Behaviour
+### Enemy Behaviour
 The behaviour of all enemies will be the same: when appearing, they will move towards the closest Strategic Building controlled by player while attacking any player troop or defensive building in the way. Once arrived to its objective, if there’s not player troops it will wait until the conquer time finishes. Then, it will go directly to the main base.
 
 If in the quarter of the map they are, there are no Strategic Buildings controlled by the player, the troop will directly go towards the base.
