@@ -17,6 +17,11 @@
     * [Sprites List for User Interface](https://github.com/ChillChiliStudio/Order_227/wiki/USER-INTERFACE-DOCUMENT#sprites-list-for-user-interface)
 
 5. [AUDIO BIBLE](https://github.com/ChillChiliStudio/Order_227/wiki/Audio-Bible)
+    * [Introduction](https://github.com/ChillChiliStudio/Order_227/wiki/Audio-Bible#introduction)
+    * [Generalities](https://github.com/ChillChiliStudio/Order_227/wiki/Audio-Bible#generalities)
+    * [Audio Style](https://github.com/ChillChiliStudio/Order_227/wiki/Audio-Bible#audio-style)
+    * [Technical Guideline](https://github.com/ChillChiliStudio/Order_227/wiki/Audio-Bible#technical-guideline)
+    * [User Interface](https://github.com/ChillChiliStudio/Order_227/wiki/Audio-Bible#tracks-list-soundtrack)
 
 6. [ART BIBLE]()
 
