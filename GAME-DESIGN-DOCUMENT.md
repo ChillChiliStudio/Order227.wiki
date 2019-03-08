@@ -24,6 +24,7 @@
 * [Gameplay & Mechanics](#gameplay--mechanics)
   * [Game Flow](#game-flow)
   * [Player Control](#player-control)
+    * [Tutorial](https://github.com/ChillChiliStudio/Order_227/wiki/GAME-DESIGN-DOCUMENT#tutorial)
   * [Troops Creation & Control](#troops-creation--control)
     * [Atomic Bomb & Communist Bar](#atomic-bomb--communist-bar)
     * [Enemy Behaviour](#enemy-behaviour)
