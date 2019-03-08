@@ -247,34 +247,42 @@ In case that a unit which is unlocked is selected for production and, in the mid
 
 If a unit is on the map, the player will be allowed to select the division by clicking on it and give orders. The orders available are:
 
-  * **Move** - The unit, if selected, will move if the right button of the mouse is clicked. The destination will be the 
-      position of the mouse in the moment of giving the order. If, while moving, the order is given again, the destination 
-      is updated. Also, if the unit is moving and is attacked or an enemy comes up in the attack range, the unit will keep 
-      moving unless the Attack or the Move & Attack order is given.
-  * **Attack** - If the order of move is given over an enemy, the selected unit will move until having the enemy in range 
-      and then, will attack.
-  * **Hold** - (Seen in the UI panel) Cancel any previous orders and keep a defense position (which will make the unit not 
-      to move under any circumstance and attack if an enemy enters in the attack range).This order can only be given 
-      through the UI panel.
-  * **Move & Attack** - (Seen in the UI panel) The move order but attacks if it finds an enemy troop in its way that 
-      enters in its range of attack. This order can be also given with mouse as the move order but while pressing the F 
-      key.
-  * **Patrol** - (Seen in the UI panel) Move & Attack order moving from a determined point to another and back constantly 
-      until order is changed. This order can be also given with mouse as the Move order but while pressing G.
+  * **Move** - The unit, if selected, will move if the right button of the mouse is clicked. The 
+      destination will be the position of the mouse in the moment of giving the order. If, while 
+      moving, the order is given again, the destination is updated. Also, if the unit is moving 
+      and is attacked or an enemy comes up in the attack range, the unit will keep moving unless 
+      the Attack or the Move & Attack order is given.
+  * **Attack** - If the order of move is given over an enemy, the selected unit will move until 
+      having the enemy in range and then, will attack.
+  * **Hold** - (Seen in the UI panel) Cancel any previous orders and keep a defense position 
+      (which will make the unit not to move under any circumstance and attack if an enemy enters 
+      in the attack range). This order can only be given through the UI panel by selecting it.
+  * **Move & Attack** - (Seen in the UI panel) The move order but attacks if it finds an enemy 
+      troop in its way that enters in its range of attack. This order can be also given with 
+      mouse as the move order but while pressing the F key.
+  * **Patrol** - (Seen in the UI panel) Move & Attack order moving from a determined point to 
+      another and back constantly until order is changed. This order can be also given with 
+      mouse as the Move order but while pressing G.
 
 The engineers will be the only troop with different orders, they won’t have the orders involving attacks (Attack, Move & Attack and Patrol), will only keep the Move and Hold orders (without attack) and two extra ones:
 
-  * Build - Build a selected Defense Building in a spot selected (they will Move towards it before start the building). 
-    The unit won’t disappear when finishing the building process.
-  * Repair - Will move towards the selected unit or building and repair it (only for Armored units, Defense Buildings and 
-    main base, which will recover faster its life).
+  * **Build** - (Seen in the UI panel) Build a selected Defense Building (in UI pannel of 
+      engineer) in a spot selected with right click (they will Move towards it before startig 
+      the construction). The unit won’t disappear when finishing the building process.
+  * **Repair** - (Seen in the UI panel) Selecting this order in the Engineer's UI Pannel will 
+      allow to select a unit or building with right click. Engineers wWill move towards the 
+      selected unit or building and repair it (only for Armored units, Defense Buildings and 
+      main base, which will recover faster its life).
 
 If a unit which is not an engineer is selected along an engineer and an order not available for engineers is given to the selected troops, the engineer order will switch to Hold. In the same case, the orders for engineers can’t be seen in the UI panel.
+
+**Note:** If in the list, for an order there is no the "(Seen in the UI panel)" specification, means that the order doesn't shows up in the UI and therefore, the order is given with the mouse.
 
 Player AI Loop Scheme:
 
 ### Atomic Bomb & Communist Bar
-The communist bar is a mechanic unlocked by a Strategic Building (People’s Heart). Is a 100 units bar that it’s filled in 1 for each enemy killed (animal enemies does not sum anything!). When the bar is filled, an atomic bomb, from the People’s Heart building can be thrown towards any point of the map.
+The communist bar is a mechanic unlocked by a Strategic Building (People’s Heart). Is a 100 units bar that it’s filled in 1 for each enemy killed (animal enemies does not sum anything!). When the bar is filled, an atomic bomb, from the People’s Heart building can be thrown towards any point of the map by selecting the building and a point (with right click) to throw the bomb.
+
 It inflicts 20 points of damage in an area of [X] from the exploding point to each unit (both allied and enemy) or building.
 
 ## Enemy Behaviour
