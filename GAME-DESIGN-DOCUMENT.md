@@ -200,14 +200,18 @@ Each time a Division losses a fifth of its life, a unit forming the division die
 
 Each troop has also a vision range in which, in its inside, clears the fog of war (if any). Also, an attack range in which, in its inside, will reach an enemy troop with its attack. If a troop has a damage range, it means that its attack inflicts its damage in the determined range. The next is a list (units are the radius, in tiles, of the range) of the different ranges of the different troops:
 
-  * Range of vision for infantry troops: 12 tiles	For Snipers: 24 tiles
-  * Range of attack for infantry troops: 6 tiles	For Snipers: 12 tiles
+  * Range of vision for infantry troops: 12 tiles
+      * For Snipers: 24 tiles
+  * Range of attack for infantry troops: 6 tiles
+      * For Snipers: 12 tiles
   * Bazooka Range of Damage: 1 tiles
   * Range of vision for armored troops: 18 tiles		
   * Range of attack for armored troops: 9 tiles
   * Range of damage for armored troops: 2 tiles
-  * Range of vision for Juggernaut: 18 tiles		Range of attack: 9 tiles
-  * Atomic Bomb range of attack: Whole map		Range of damage: 30 tiles
+  * Range of vision for Juggernaut: 18 tiles
+     * Range of attack: 9 tiles
+  * Atomic Bomb range of attack: Whole map
+     * Range of damage: 30 tiles
 
 ### Enemies' Troops
 In addition to the player’s troops (except bazookas), the enemy troops have 3 more units that can appear. These are the next:
