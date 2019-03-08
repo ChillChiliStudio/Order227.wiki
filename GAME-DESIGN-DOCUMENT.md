@@ -255,7 +255,7 @@ All these animal units have the same range of vision than an infantry troop and 
 The player will be able to move around the camera by moving the mouse cursor to the screen limits (respecting the directions, if the cursor is in the upper limit, the camera will move up, if it’s in the left limit, the camera will move left and so on) or by using the WASD keyboard keys.
 
 Also, it will be able to select a troop by clicking over the area that is occupying or selecting several with the left button of the mouse and dragging. This action will form a virtual square of selection, in which all troops within that square (being the whole troop’s area inside it or just partially) will be selected.
-In this section, the User Interface plays a very important role since the player must know at all time which elements has selected or what it can do with them. When selecting a group of troops, in the UI bar in the bottom, the number and types of troops will at the right of the minimap (deeply explained in the [XDSECTION] of UI Document), aside with the orders available to give.
+In this section, the User Interface plays a very important role since the player must know at all time which elements has selected or what it can do with them. When selecting a group of troops, in the UI bar in the bottom, the number and types of troops will at the right of the minimap (deeply explained in the **[XDSECTION]** of UI Document), aside with the orders available to give.
 This enters in conflict in case of selecting any unit along with an engineers troop (since all troops have the same orders except engineers). In this case, the orders available will be the ones of non-engineers troops and when any order is given, the engineers will switch its current order into a Hold one. If more than a troop of engineers is selected, the orders available will be the ones of the engineers, but only the first troop of engineers that was selected will accomplish the given order and the other part of the group will switch its current order into the Hold one (except Move and Hold orders, which are accomplished by the whole group in both cases since they are orders for all units).
 
 Is important to state that, when a troop (or various) is selected, the life of it will be shown as a bar at the bottom of the troop’s icon (which is over the troop itself, for further information, see the UI Document).
@@ -351,6 +351,35 @@ In the same way than the troops, the constructable buildings will be seen when c
 The player wins if the last enemy of the horde 20 dies. Otherwise, loses if its main base is destroyed (which happens if the main base life gets to 0).
 
 ## Controls Overview
+|**KEY**|**FUNCTION**|
+|:-------------:||:-------------:|
+|W|Move Camera Up|
+|A|Move Camera Left|
+|S|Move Camera Down|
+|D|Move Camera Right|
+|Left Mouse Button (LMB)|Select (Buildings, units, UI Button...) or enqueue troops/building at the creation queue (if the correspondent icon in the base is clicked with LMB)|
+|LMB + Drag|Select units in area|
+|Right Mouse Button (RMB)|Give Move order (with a troop selected) or dequeue troops/building from the creation queue (if the correspondent icon in the base is clicked with RMB). If an order was selected, the objective of it is given with RMB.|
+|RMB + F|Give Move & Attack order (with a troop selected)|
+|RMB + G|Give Patrol order (with a troop selected)|
+|EXC|Pause|
+|R|Skip hordes’ in-between time|
+|CTRL + 1|Save Group of units to key 1|
+|CTRL + 2|Save Group of units to key 2|
+|CTRL + 3|Save Group of units to key 3|
+|CTRL + 4|Save Group of units to key 4|
+|CTRL + F1|Save camera location to key F1|
+|CTRL + F2|Save camera location to key F2|
+|CTRL + F3|Save camera location to key F3|
+|CTRL + F4|Save camera location to key F4|
+|1|Select group of units 1|
+|2|Select group of units 2|
+|3|Select group of units 3|
+|4|Select group of units 4|
+|F1|Move to camera location 1|
+|F2|Move to camera location 2|
+|F3|Move to camera location 3|
+|F4|Move to camera location 4|
 
 # Ideas for Future Versions
 Here we will place a list of ideas to implement in future versions. These ideas has been given at some point of the development process but considered, for some reason, non appropriate or timely for Gold version (v1.0), but ideas worth to implement according to game pillars and style.
