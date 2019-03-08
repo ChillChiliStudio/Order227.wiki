@@ -35,8 +35,7 @@ In order to properly produce the project, we will finish pre-production phase wi
 **2. Production**
   * Vertical Slice (April 21th)
 
-    * Basic Infantry Divisions (Allied & Enemies) - Basic Infantry, Bazooka, Machine Gun, Sniper, Cows and Dogs
-    * Troops Basic Control - Attack, Move and Hold
+    * Basic Infantry Divisions (Allied & Enemies) & Basic Control - Basic Infantry, Bazooka, Machine Gun, Sniper, Cows and Dogs - Attack, Move and Hold
     * Basic Hordes System (5 easy waves)
     * Win & Lose Condition with current waves quantity
     * Basic AI Behaviour - Objective Fixing, Pathfinding and attack
@@ -53,8 +52,7 @@ In order to properly produce the project, we will finish pre-production phase wi
     * Definitive Strategic Point Control System
     * Definitive UI with all screens
     * Basic Storytelling - Explanation through text, images and animations
-    * All units, except Special ones, implemented
-    * All troops orders implemented
+    * All units & troops orders implemented, except Special ones, implemented
     * Definitive Horde System (Between 10 and 20 Waves)
     * Full key controls
     * Communist Bar
