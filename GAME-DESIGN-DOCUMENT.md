@@ -324,6 +324,7 @@ The behaviour of all enemies will be the same: when appearing, they will move to
 If in the quarter of the map they are, there are no Strategic Buildings controlled by the player, the troop will directly go towards the base.
 
 Enemy troop AI Loop Scheme:
+
 ![](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Game%20Design%20Document/Order_227%20Flow%20Chart%20ENEMY%20AI.png)
 
 ## Hordes Mechanic
