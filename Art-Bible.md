@@ -7,6 +7,23 @@ In this documentation, which will be updated during the development of the game,
 
 # Character Art
 
+## Troops
+### Basic Allied Infantry(GI)
+### Basic Sovientic Infantry(Conscript)
+### Heavy Infantry(Chrono L)
+### Sniper Unit
+### Explosive Infantry (Flak)
+### Desolator
+### Spiders (Terror)
+### Dogs Unit
+### Suicidal Cows
+ 
+## Vehicles & Weapons
+### Light Tanks
+### Heavy Tanks
+### Nuclear Bomb
+
+
 # Level Of Detail
 As the game is a war RTS the art of it has been designed to be as much realistic as possible, therefore most of its designs have grey tonalities and degradants of such, most warmth colors except for the allied forces, some energy weapons, and the snow biome in the scenario.
 
