@@ -235,9 +235,9 @@ For classes, permissions order goes as follows: public, protected, private. Only
 * Constructor and Destructor. Destructor must always be **virtual** for parent classes.
 * Core Methods present in multiple classes of the game’s system (like _Init()_, _Update()_ or _CleanUp()_).
 * Then for each privacy group, declaration in the following order:
-1. Declarations of data types (structs for example) inside the class.
-2. All Methods.
-3. All Members.
+  * Declarations of data types (structs for example) inside the class.
+  * All Methods.
+  * All Members.
 
 Structs should follow the same pattern, but without the permission orders. Use override on child class abstract methods for better readability.
 Ex:
@@ -359,8 +359,8 @@ Ex:
 * There must be a separation between Game Files and Tools.
 * Modules and other general functionality files must be inside a single filter.
 * There must be a hierarchical order with object files:
-1. Factory and first object model/template must be together.
-2. Every parent must have its children classified in filters next to it.
+  * Factory and first object model/template must be together.
+  * Every parent must have its children classified in filters next to it.
 
 Ex (from another project):
 ![Filters](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Technical%20Design%20Document/Filters.png)
