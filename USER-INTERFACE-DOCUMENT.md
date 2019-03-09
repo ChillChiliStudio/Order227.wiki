@@ -31,13 +31,13 @@ Also, the artistic thread of the game is to follow a communist iconic style (red
 This is for the aspect of the User Interface and how the player feel that it is remotely controlling everything through a screen in a command site.
 
 The next images are concept examples of how we will do the User Interface. This next is for the Main Menu.
-![]()
+![]() **//LINK**
 
 This one for the in-game interface.
-![]()
+![]() **//LINK**
 
 And this one for the pause screen, in which the game is seen paused in the background and on the top and lighted, the pause panel.
-![]()
+![]() **//LINK**
 
 # User Interface
 In order for the reader to understand the whole UI and the screens flow, we have done a Navigation Map of all screens. As told, they are few and easy screens to make the Player Experience fast and simply following basic design rules. We will explain each screen downwards.
