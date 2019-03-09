@@ -144,12 +144,12 @@ On monday reunions, if the last week we did an external QA session, we will disc
 
 **Note:** Questionnaires can change according to what we want to test at each session.
 
-## External Testsers
+## External Testers
 The optimal profile of a tester of our game is a person between 16 and 40 years’ old that have played some RTS before and wants to feel challenged and overwhelmed to feel the calm after it. It can seek distraction, abnegation, intellectual challenge or just the feeling of disconnection.
 
 They will perform the Pre-QA questionnaire for us to evaluate each profile and to see which are more profitable or subject to provide a feedback and to purpose improvements more adapted to the objectives of our game. Of course, no tester will be rejected from testing our game since we want to many people to test it, to find problems and to give us their personal opinion about how to make a better videogame, but the “optimal profile” will ensure better the accomplishment of our objectives and therefore, the game’s fit into its pillars.
 
-## Issues Fixing Procedure
+## Issues Solving Procedure
 After each QA Session (both internal and external), the QA Lead will review the open issues in GitHub. He will classify them and assign them labels and move them to close issues if necessary. He will be in charge of keeping trace of the issues and communicate the team when an important issue needs immediate solution or if it can wait to other priorities to finish. At each meeting, he will be able to go over all issues and communicate the team its status in order to decide the procedure for each.
 
 # Tools and Software Used
