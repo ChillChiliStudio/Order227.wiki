@@ -1,5 +1,3 @@
-# Technical Design Document
-
 ## Index
 1. [Introduction](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#introduction)
 2. [Technical Goals](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#technical-goals)
