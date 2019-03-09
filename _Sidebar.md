@@ -23,7 +23,7 @@
     * [Technical Guideline](https://github.com/ChillChiliStudio/Order_227/wiki/Audio-Bible#technical-guideline)
     * [Track List for Soundtrack](https://github.com/ChillChiliStudio/Order_227/wiki/Audio-Bible#tracks-list-soundtrack)
 
-6. [ART BIBLE]()
+6. [ART BIBLE](https://github.com/ChillChiliStudio/Order_227/wiki/Art-Bible)
 
 7. [TECHNICAL DESIGN DOCUMENT]()
 
