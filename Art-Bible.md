@@ -5,6 +5,7 @@ In this documentation, which will be updated during the development of the game,
 
 # Art Style
 
+
 # Character Art
 
 ## Troops
@@ -50,18 +51,27 @@ The spiders units are able to inmovilize all type of units
 
 ### Dogs Unit
 ![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Characters/Animals/RA2_Dog_Concept_Art.jpg)
+
+Dogs Units are used by the forces allied as meele attack units, racionally dogs have a mayor speed than infantry troops and a lower cost. 
+
 ### Suicidal Cows
 ![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Characters/Animals/Cow.png)
+This cow seem normal but carefull they explode when they arrive they destiny
 ## Vehicles & Weapons
 ### Light Tanks
 ![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Vehicles%26Weapons/RA2_LightTank_Concept_Art2.jpg)
+This light armor vehicle is exceptional to eliminate aglomeration of troops thank to its area damage 
 ### Heavy Tanks
 ![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Vehicles%26Weapons/RA2_HeavyTank_Concept_Art.jpg)
 ![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Vehicles%26Weapons/RA2_HeavyTank_Concept_Art2.jpg)
+The heavy tank units are slower than the light ones but, they apply more damege to the enemies and also to structures
+
 ### Torrets
+![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Vehicles%26Weapons/RA2_GrandCannon_Concept_Art.jpg)
+The torrets will act as deployable asset used as a defensive unit against incoming enemies, which means that could be use by the player in order to protect his strategic estructures
 
 ### Nuclear Bomb
-
+The nuke is massive weapon that player will be able to use when the communist bar is full of energy, this one will eliminate any threat whioch is its area radius   
 
 # Level Of Detail
 As the game is a war RTS the art of it has been designed to be as much realistic as possible, therefore most of its designs have grey tonalities and degradants of such, most warmth colors except for the allied forces, some energy weapons, and the snow biome in the scenario.
