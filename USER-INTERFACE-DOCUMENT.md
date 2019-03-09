@@ -8,9 +8,10 @@
     * [Settings Screen](#settings-screen)
     * [Credits Screen](#credits-screen)
     * [Tutorial](#tutorial)
-    * [In-Game Interface](#in-game-interface)
+    * [In-Game Interface](#in-game-interface-heads-up-display)
     * [Pause Screen](#pause-screen)
     * [Win/Lose Screens](#winlose-screens)
+    * [Narrative Screens](#narrative-screens)
   * [Sprites List for User Interface](#sprites-list-for-user-interface)
 
 # Introduction
