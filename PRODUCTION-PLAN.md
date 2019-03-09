@@ -9,9 +9,16 @@
 * [Time Log & Estimation on Average Deviation](#time-log--estimation-on-average-deviation)
 
 # General Calendar
-The production is planned to be performed in 11 weeks during the beginning of 2019, starting on March 14th, having the last day (June the 2nd) a Gold version of the game. Pre-Production is planned to end on 10th March with the first milestone, the Concept Discovery.
-The calendar is planned to have a final build one week before each official deadline and to leave 1 week of full QA and game polishing.
-We will have in April 12th a first prototype, a Vertical Slice and an Alpha version of the game in May 12th.
+The production is planned to be performed in 11 weeks during the beginning of 2019, starting on March 14th, having the last day (June the 2nd) a Gold version of the game. Pre-Production is going to end on 10th March with the first milestone, the Concept Discovery.
+Also, in a more specific view, we will seek to have a final build one week before each official deadline and to leave 1 week of full QA and game polishing and to deliver two days before the official deadline to have an error margin.
+
+Let's see the calendar month by month, beginning by March calendar
+![](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Production/Cal-Marz.png)
+April calendar
+![](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Production/Cal-Abril.png)
+And finally, the May calendar including the two first days of June.
+![](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Production/Cal-Mayo.png)
+As seen, we will have in April 12th a first prototype (a Vertical Slice) and an Alpha version of the game in May the 12th.
 
 ## Sprints
 * **1 Week - 1 Sprint:** We will have weekly objectives according with the milestones and weekly meetings. Each sprint is meant to last a week (maybe some days more or less since we don’t have the exact days that complete the 11 weeks of production), so in the monday meetings we will review the last sprint and organize the next one, and in thursday we will have a mid-week sprint review to organize the weekend looking at next monday.
