@@ -88,6 +88,14 @@ We know that working as a team implies that, sometimes, something goes wrong and
 |No time for Q&A sessions|High|We will force external Q&A sessions with temporal builds that shows the main features of the game while we keep working|
 
 # Gantt Chart
+The next is a Gantt Chart of the deep planning for this project to visualize and assimilate the timing and milestones to do.
+![](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Production/Full%20Gantt.png)
+Here there's a detail on the part of the Gantt Chart for the first milestone (Vertical Slice)
+![](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Production/Vertical%20Slice%20Gantt.png)
+Now here an enlargement of the Gantt Chart for the second milestone (Alpha)
+![](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Production/Alpha%20Gantt.png)
+And finally, a zoom in of the Gantt Chart for the third and final milestone (Gold).
+![](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Production/Gold%20Gantt.png)
 
 # Post-Sprints and Meetings
 Each monday we will review the previous sprint, this is the status of every task, the feedbacks of teammates for that sprint (in terms of tasks, organization and relations), and we will do a general analysis of the project status, Do we have to spend more time? Do we go well and in-time?
