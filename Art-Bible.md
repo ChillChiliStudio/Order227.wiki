@@ -9,18 +9,34 @@ In this documentation, which will be updated during the development of the game,
 
 ## Troops
 ### Basic Allied Infantry(GI)
+![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Characters/GI/RA2_GI_Concept_Art.jpg)
+![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Characters/GI/RA2_GI_Concept_Art2.jpg)
+![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Characters/GI/RA2_GI_Concept_Art3.jpg)
 ### Basic Sovientic Infantry(Conscript)
+![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Characters/Conscript/RA2_Conscript_concept_art_pencil.jpg)
 ### Heavy Infantry(Chrono L)
+![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Characters/ChronoLegionnaire/RA2_CL_Concept_Art.jpg)
+![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Characters/ChronoLegionnaire/RA2_CL_Concept_Art2.png)
 ### Sniper Unit
+![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Characters/Sniper/RA2_Sniper_Concept_Art.jpg)
 ### Explosive Infantry (Flak)
 ### Desolator
+![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Characters/Desolator/RA2_Deso_Concept_Art.jpg)
+![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Characters/Desolator/RA2_Deso_Concept_Art2.jpg)
+![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Characters/Desolator/RA2_Deso_Concept_Art3.png)
 ### Spiders (Terror)
+![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Characters/TerrorDrone(spider)/RA2_Spider_Concept_Art.jpg)
+![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Characters/TerrorDrone(spider)/RA2_Spider_Concept_Art2.jpg)
 ### Dogs Unit
+![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Characters/Animals/RA2_Dog_Concept_Art.jpg)
 ### Suicidal Cows
- 
+![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Characters/Animals/Cow.png)
 ## Vehicles & Weapons
 ### Light Tanks
+![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Vehicles%26Weapons/RA2_LightTank_Concept_Art2.jpg)
 ### Heavy Tanks
+![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Vehicles%26Weapons/RA2_HeavyTank_Concept_Art.jpg)
+![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Vehicles%26Weapons/RA2_HeavyTank_Concept_Art2.jpg)
 ### Nuclear Bomb
 
 
