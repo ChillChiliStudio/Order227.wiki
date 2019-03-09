@@ -52,6 +52,7 @@ This is a simple screen to modify the game’s volume (of music and FX), to acti
 
 ## Credits Screen
 This is simply a screen in which each team member appears with its name, its responsibilities, a picture of him and links to personal github and twitter. Also, there’s an image of Chill Chili logo and a button to go to Main Menu.
+
 ![](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/UI%20Document/Credits.png)
 
 ## Tutorial
@@ -86,6 +87,7 @@ These narrative screens will be before playing a new game (not when clicking on 
 For an early version of the game (Alpha), the story will be shown as text with animation or drawings. For a later version, these can be cinematics or more advanced animations.
 ![](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/UI%20Document/Story%201.png)
 ![](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/UI%20Document/Story%202.png)
+
 They just have to summarize the story explained at the GDD, which is not very long. Of course, the outro screen will show something depending on if the user has won or lost.
 
 # Sprites List for User Interface
