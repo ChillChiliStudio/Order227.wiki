@@ -12,21 +12,42 @@ In this documentation, which will be updated during the development of the game,
 ![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Characters/GI/RA2_GI_Concept_Art.jpg)
 ![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Characters/GI/RA2_GI_Concept_Art2.jpg)
 ![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Characters/GI/RA2_GI_Concept_Art3.jpg)
+
+The GI is the basic (default) infantry troop that the enemies will have at its disposal, this troop will have american light assault rifles to fight against the sovietic forces, as for this ones will be able to perform all the mechanics explained in the GDD as the enemy role (against the player).
+
 ### Basic Sovientic Infantry(Conscript)
 ![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Characters/Conscript/RA2_Conscript_concept_art_pencil.jpg)
+
+The Conscript is the sovietic basic infantry troop which the player will be able to controll they also are provided with light assault rifles, and are able to performe the next mechanic actions: Move, Attack,Hold, Move&Attack and Patrol(for more info about the possibilities in gameplay of this mechanics [click here](https://github.com/ChillChiliStudio/Order_227/wiki/GAME-DESIGN-DOCUMENT#troops-creation--control))  
+
 ### Heavy Infantry(Chrono L)
 ![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Characters/ChronoLegionnaire/RA2_CL_Concept_Art.jpg)
 ![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Characters/ChronoLegionnaire/RA2_CL_Concept_Art2.png)
+
+The Chrono L is the heavy troop of infantery, at the contrary from the basic infantry troop, this heavy units will have 
+higher caliber bullet which increase their damageper shoot and their machine guns provide them with a bonus on the fire rate speed
+ 
 ### Sniper Unit
 ![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Characters/Sniper/RA2_Sniper_Concept_Art.jpg)
+
+The snipers will be a solo unit with high damage per shot, but with a slower fore rate and penetration of 1 dmg to tanks.
+They long range weapons allows the player to have a better visual area in the field, being able to see incoming threat for a further distance.  
+
 ### Explosive Infantry (Flak)
+The Flak will be the expert explosive unit, meaning that this unit is specialise in destroying armored vehicles. 
 ### Desolator
 ![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Characters/Desolator/RA2_Deso_Concept_Art.jpg)
 ![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Characters/Desolator/RA2_Deso_Concept_Art2.jpg)
 ![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Characters/Desolator/RA2_Deso_Concept_Art3.png)
+
+The Desolator is a experimented juggernaut soldier which has huge amout of life and  proposes a high threat to infantry troops thanks to it's movement speed and "tank" properties  
+
 ### Spiders (Terror)
 ![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Characters/TerrorDrone(spider)/RA2_Spider_Concept_Art.jpg)
 ![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Characters/TerrorDrone(spider)/RA2_Spider_Concept_Art2.jpg)
+
+The spiders units are able to inmovilize all type of units
+
 ### Dogs Unit
 ![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Characters/Animals/RA2_Dog_Concept_Art.jpg)
 ### Suicidal Cows
@@ -37,6 +58,8 @@ In this documentation, which will be updated during the development of the game,
 ### Heavy Tanks
 ![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Vehicles%26Weapons/RA2_HeavyTank_Concept_Art.jpg)
 ![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Vehicles%26Weapons/RA2_HeavyTank_Concept_Art2.jpg)
+### Torrets
+
 ### Nuclear Bomb
 
 
