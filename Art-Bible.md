@@ -56,18 +56,22 @@ Dogs Units are used by the forces allied as meele attack units, racionally dogs 
 
 ### Suicidal Cows
 ![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Characters/Animals/Cow.png)
+
 This cow seem normal but carefull they explode when they arrive they destiny
 ## Vehicles & Weapons
 ### Light Tanks
 ![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Vehicles%26Weapons/RA2_LightTank_Concept_Art2.jpg)
+
 This light armor vehicle is exceptional to eliminate aglomeration of troops thank to its area damage 
 ### Heavy Tanks
 ![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Vehicles%26Weapons/RA2_HeavyTank_Concept_Art.jpg)
 ![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Vehicles%26Weapons/RA2_HeavyTank_Concept_Art2.jpg)
+
 The heavy tank units are slower than the light ones but, they apply more damege to the enemies and also to structures
 
 ### Torrets
 ![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Vehicles%26Weapons/RA2_GrandCannon_Concept_Art.jpg)
+
 The torrets will act as deployable asset used as a defensive unit against incoming enemies, which means that could be use by the player in order to protect his strategic estructures
 
 ### Nuclear Bomb
