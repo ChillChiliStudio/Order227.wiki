@@ -20,14 +20,14 @@
 ## Introduction
 In this document we will specify the technical procedures and guidelines of the project.
 
-* **Code Editor**: Visual Studio 2017/18
+* **Code Editor**: [Visual Studio 2017/2018](https://visualstudio.microsoft.com/)
 * **Programming Language**: C/C++/XML
-* **Important Libraries Used**: STL, SDL, pugixml
+* **Important Libraries Used**: (STL)(https://en.wikipedia.org/wiki/Standard_Template_Library), [SDL](https://www.libsdl.org/), [pugixml](https://pugixml.org/)
 * **Target Platform**: PC
 * **Workflow Methodology**: Agile (Scrum)
-* **Management Platform**: HacknPlan
-* **Git Platform**: GitHub
-* **Repository URL**: https://github.com/ChillChiliStudio/Order_227
+* **Management Platform**: [HacknPlan](https://app.hacknplan.com/)
+* **Git Platform**: [Github](https://github.com/)
+* [Repository](https://github.com/ChillChiliStudio/Order_227)
 
 ### Game concept
 Order 227 is an **RTS**, in which the player will have to defend his base from enemy hordes until they stop coming, capturing and controlling strategic points around it that will provide useful resources.
@@ -256,7 +256,7 @@ Ex:
 
     `int x;`
 
-    `int y;`
+`    int y;`
 
     `}`
 
@@ -264,13 +264,13 @@ Ex:
 
 `public:`
 
-    `override void RedefinedMethod();    // All methods`
+    override void RedefinedMethod();    // All methods
 
                         `// Order: public, protected, and private`
 
 `private:`
 
-    `void AnotherMethod();`
+`    void AnotherMethod();`
 
 `protected:`
 
@@ -325,7 +325,7 @@ Ex:
 `}`
 
 ### Dynamic Memory
-Always **delete** dynamic memory, we should have minimal to no memory leaks. Avoid creating or deleting memory leaks mid-game, it’s very resource expensive. Instead, create **pools** of dynamic elements and put them to use or return them to the pool whenever you need. Use dynamic memory wisely for memory economization but always maintain control over it.
+Always **delete** dynamic memory, we should have minimal to no memory leaks. Avoid creating or deleting memory leaks mid-game, it’s very resource expensive. Instead, create **pools** of dynamic elements and put them to use or return them to the pool whenever you need. Use dynamic memory wisely for **memory economization** but always maintain control over it.
 
 ### Efficient Memory Usage
 While not essential, try to use the data types that you need to without taking an excessive amount of memory. You don’t need 32-bit int for a counter that goes from 0 to 10, a short or even an __int8 would do. Know the numerical boundaries of the variable you’re declaring and use the needed amount of memory. Exploit the versatility that the unsigned specification gives you by giving more reach to a data type used for a variable that will never have a negative value.
@@ -368,7 +368,7 @@ Ex (from another project):
 ### Spacing
 **Do not skimp on lines while writing code**. While it’s good to try economizing the space to not create files of infinite length, do not sacrifice readability or good code organization for the sake of having less lines.
 
-Let the code breathe, **do not agglomerate** it and, when possible, separate it in sections with small comments indicating it, for example while declaring variables.
+**Let the code breathe**, do not agglomerate it and, when possible, separate it in sections with small comments indicating it, for example while declaring variables.
 
 ### Comments
 Use “//” for short comments, leave a tabulated space between it and the comment. Try to align comments close to each other for easier readability. Comments referring to a specific line of code must be on the same line if there’s enough space, otherwise it is decided by the author but, as a rule of thumb, put it on top of the code you’re referring to, like marking the start of a variable list or a small explanation for a really long function that leaves no space for the comment on the same line.
@@ -385,7 +385,7 @@ Ex:
 
 `// There’s no way I can fit my comment in there, I’ll do it here`
 
-`void ThisFunctionNameIsSoLong (int and, char* has, int so, int many, int parameters);`
+void ThisFunctionNameIsSoLong (int and, char* has, int so, int many, int parameters);
 
 If the comment is long enough to take several lines, like a full explanation, use “/**/”. It’s up to the author to decide the length of each comment line, but don’t overdo it. The comment positioning depends on the author, but put it on top of the code you’re referring to.
 
@@ -423,13 +423,13 @@ All written code must be accompanied with it’s author signature somewhere wher
 The ultimate guideline: **READABLE CODE IS GOOD CODE**
 
 ## Third Party Tools and External Libraries
-* **Code Editor**: Visual Studio 2017/2018
-* **Git Platform**: Github
+* **Code Editor**: [Visual Studio 2017/2018](https://visualstudio.microsoft.com/)
+* **Git Platform**: [Github](https://github.com/)
 * **External Libraries**:
-1. **Standard Template Library**: C++ assist tool.
-2. **Simple DirectMedia Layer**: Graphic interface output.
-3. **pugixml**: XML file management with C++.
-4. **Tiled Map Editor**: Map creation, editing, and exportation to XML.
+  *  [Standard Template Library](https://en.wikipedia.org/wiki/Standard_Template_Library): C++ assist tool.
+  *  [Simple DirectMedia Layer](https://www.libsdl.org/): Graphic interface output.
+  *  [pugixml](https://pugixml.org/): XML file management with C++.
+  *  [Tiled Map Editor](https://www.mapeditor.org/): Map creation, editing, and exportation to XML.
 
 ## Code Organization UML
 Organization of GUI elements and entities.
@@ -439,53 +439,54 @@ Organization of GUI elements and entities.
 The git workflow we are going to use is pretty simple. There is a master branch in which there will be all the versions of the game in which we will add the functionalities from the other branches once those work correctly. 
 Each person involved in the code will have his own branch, which will have the name of the functionality he’s adding. Once the functionality is done, the master will be merged into that branch, then, it will be tested, and once it’s sure that are no errors/bugs in it, the branch will be merged into the main, and then it will be deleted.
 
+![Branching](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Technical%20Design%20Document/Branching_Policy.png)
 
 ## Performance Budget
-The entirety of all the files to function should no weight more than 200 MB and memory usage must not surpass 64 MB at any point. The game must run at a solid 60 frames per second and loading times should not take longer than 3-4 seconds. All these goals should be reached for the specificated **Minimum System Requirements**.
+The entirety of all the files to function should **not weight more than **200 MB** and memory usage must not surpass **64 MB** at any point. The game must run at a solid **60 frames per second** and loading times should not take longer than **3-4 seconds**. All these goals should be reached for the specificated **Minimum System Requirements**.
 
 ## Build Delivery Method
-Automated builds will be made constantly with the use of AppVeyor. A final test build will be made 1 week before delivery (Internal Milestone) and a QA process will follow throughout it.
+Automated builds will be made constantly with the use of [AppVeyor](https://www.appveyor.com/). A final test build will be made **1 week before delivery** (**Internal Milestone**) and a QA process will follow throughout it.
 
-2 days before delivery (Internal Milestone), a final build will be made and prepared for release but QA will keep ongoing. If new changes are made, the build will be updated, otherwise if they are unneeded or unachievable in a safe testing time threshold the original build will be delivered.
+**2 days before delivery** (**Internal Milestone**), a final build will be made and prepared for release but QA will keep ongoing. If new changes are made, the build will be updated, otherwise if they are unneeded or unachievable in a safe testing time threshold the original build will be delivered.
 
-On the delivery day (External Milestone), a new build will be made and prepared for release unless no changes have been made since the last build. Afterwards, the next automated build version will be updated in AppVeyor’s .yml settings.
+On the delivery day (**External Milestone**), a new build will be made and prepared for release unless no changes have been made since the last build. Afterwards, the next automated build version will be updated in [AppVeyor](https://www.appveyor.com/)’s _.yml_ settings.
 
 **Code and QA leads** will supervise the whole process and manage build updating and delivery.
 
 ## Version List
 We will follow a version list that will mark the stage of development depending on the established features and the ones still in development or to be released.
-1. 0.1: Vertical Slice (April 21th)
-* Basic Map with working Base and Terrain without Fog of War
-* Basic Infantry Divisions (Allied & Enemies) & Basic Control - Basic Infantry, Bazooka, Machine Gun, Sniper, Cows and * Dogs - Attack, Move and Hold
-* Basic Hordes System (5 easy waves)
-* Win & Lose Condition with current waves quantity
-* Basic AI Behaviour - Objective Fixing, Pathfinding and attack
-* Economic System (money gathering and expenditure)
-* Primarily Strategic Point Control System (basic rewards)
-* Basic UI (Main Menu, Game, Pause and Win/Lose Basic Screens)
-* Console with main debug settings
-* Basic key controls (orders giving, camera move, hordes' in-between time jump and pause)
+* 0.1: Vertical Slice (April 21th)
+  * Basic Map with working Base and Terrain without Fog of War
+  * Basic Infantry Divisions (Allied & Enemies) & Basic Control - Basic Infantry, Bazooka, Machine Gun, Sniper, Cows and Dogs - Attack, Move and Hold
+  * Basic Hordes System (5 easy waves)
+  * Win & Lose Condition with current waves quantity
+  * Basic AI Behaviour - Objective Fixing, Pathfinding and attack
+  * Economic System (money gathering and expenditure)
+  * Primarily Strategic Point Control System (basic rewards)
+  * Basic UI (Main Menu, Game, Pause and Win/Lose Basic Screens)
+  * Console with main debug settings
+  * Basic key controls (orders giving, camera move, hordes' in-between time jump and pause)
 
-2. 0.5: Alpha (May 19th)
-* Definitive Map
-* Fog of War
-* Defense Building System
-* Definitive Strategic Point Control System
-* Definitive UI with all screens
-* Basic Storytelling - Explanation through text, images and animations
-* All units & troops orders implemented, except Special ones, implemented
-* Definitive Horde System (Between 10 and 20 Waves)
-* Full key controls
-* Communist Bar
-* Full Console
+* 0.5: Alpha (May 19th)
+  * Definitive Map
+  * Fog of War
+  * Defense Building System
+  * Definitive Strategic Point Control System
+  * Definitive UI with all screens
+  * Basic Storytelling - Explanation through text, images and animations
+  * All units & troops orders implemented, except Special ones, implemented
+  * Definitive Horde System (Between 10 and 20 Waves)
+  * Full key controls
+  * Communist Bar
+  * Full Console
 
-3. 1.0: Gold (June 2nd)
-* Well and definitive balanced gameplay
-* Special Units
-* Advanced storytelling - Explanation through cinematics
-* Waves Polishing & Balancing
-* Game polish & final details
-* Website, Trailer & Gameplay video
+* 1.0: Gold (June 2nd)
+  * Well and definitive balanced gameplay
+  * Special Units
+  * Advanced storytelling - Explanation through cinematics
+  * Waves Polishing & Balancing
+  * Game polish & final details
+  * Website, Trailer & Gameplay video
 
 ## Delivery Platforms
 PC exclusive.
@@ -500,16 +501,15 @@ PC exclusive.
 * **Resolution**: 1280x720 (16 bit color)
 
 ## Game Engine
-We will use the Simple DirectMedia Layer library for rendering and graphical output.
+We will use the [Simple DirectMedia Layer](https://www.libsdl.org/) library for rendering and graphical output.
 
 ## Art and Audio Tools
-Tiled Map Editor will be used to design, create, and edit maps from imported tilesets to then be exported into readable XML files by using the pugixml library. For sprite extraction we used the XCC Mixer, Texture Packer, and Photoshop software applications. SDL will handle the audio.
+[Tiled Map Editor](https://www.mapeditor.org/) will be used to design, create, and edit maps from imported tilesets to then be exported into readable XML files by using the [pugixml](https://pugixml.org/) library. For sprite extraction we used the [XCC Mixer](http://xhp.xwis.net/), [Texture Packer](https://www.codeandweb.com/texturepacker), and [Photoshop](https://www.photoshop.com/) software applications. [SDL](https://www.libsdl.org/index.php) will handle the audio.
 
 ## Physics
 Physics will follow basic mathematical formulas and collision detection will be handled by a collider layer, where every physical element of the game will be represented to detect impacts.
 
 ## Artificial Intelligence
 Most game elements follow very simple logic and conditions that can be handled with ease. Two of them however, enemy and friendly units, have a specific order workflow they follow:
-
-
-
+![Player_AI](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Technical%20Design%20Document/Player_AI.png)
+![Enemy_AI](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Technical%20Design%20Document/Enemy_AI.png)
