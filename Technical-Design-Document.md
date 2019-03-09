@@ -1,21 +1,21 @@
 # Technical Design Document
 
 ## Index
-1. Introduction
-2. Technical goals
-3. Technical Risks
-4. Code Style Guidelines
-5. Third Party Tools and External Libraries
-6. Code Organization UML
-7. Branching Policy
-8. Performance Budget
-9. Build Delivery Method
-10. Version List
-11. Delivery Platforms
-12. Game Engine
-13. Art and Audio Tools
-14. Physics
-15. Artificial Intelligence
+1. [Introduction](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#introduction)
+2. [Technical Goals](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#technical-goals)
+3. [Technical Risks](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#technical-risks)
+4. [Code Style Guidelines](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#code-style-guidelines)
+5. [Third Party Tools and External Libraries](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#third-party-tools-and-external-libraries)
+6. [Code Organization UML](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#code-orgaization-uml)
+7. [Branching Policy](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#branching-policy)
+8. [Performance Budget](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#performance-budget)
+9. [Build Delivery Method](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#build-delivery-method)
+10. [Version List](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#version-list)
+11. [Delivery Platforms](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#delivery-platforms)
+12. [Game Engine](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#game-engine)
+13. [Art and Audio Tools](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#art-and-audio-rools)
+14. [Physics](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#physics)
+15. [Artificial Intelligence](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#artificial-intelligence)
 
 ## Introduction
 In this document we will specify the technical procedures and guidelines of the project.
