@@ -1,10 +1,10 @@
 
 # Introduction
 
-In this documentation, which will be updated during the development of the game, will we use as a container of information about the assets of the game and the different processes took while developing, such as art style, concept arts, characters designs, tools used, etc  
+In this documentation, which will be updated during the development of the game, will we use as a container of information about the assets of the game and the different processes took while developing, such as art style, concept arts, characters designs, tools used, etc.  
 
 # Art Style
-The art style of the Order 227 it will be similar to the C&C: Red Alert 2 due to we  
+The art style of the Order 227 it will be similar to the C&C: Red Alert 2 due to we used the assets of this game, so the art style will be a realistic pixel art which transmits a serious scenario, reassembling to World War two times. This feeling is well-transmitted thanks to its colors and the different designs in characters and structures.   
 
 # Character Art
 
