@@ -93,15 +93,18 @@ Also the fact that the scenarios have a lot of elements to complement the scenar
 The camera is located in a high angle position where the player has a clear visual over the different troops and buildings while in a match, being able to have more comfortable access to the different entities of the and when controlling the on the field. The players will be able to move the camera around the map, allowing the players to move it in three different axis X, Y, Z(zoom).
 
 # Color Palette
+The game has a variety of palettes depending on the environment and the character troops and the UI. About the environment and terrain, has dry colors, mayorally the palette for this ones are tonalities of green, brown and blue, mostly warm colors, these specifications are valid only for the first biome, for the second and last biome (snow) white and blue are predominant color.
 
+Troops colors depend on the faction they are, the allied forces will have blue and grey tonalities and the Soviet faction will have a strong variation of red tonalities and grey.
+
+As for the UI the main colors are red and tonalities from black to grey. 
+ 
 ![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ArtBible/Color%20palette.png)
 
-# Environment / Atmosphere
+# Environment/Atmosphere
 
-# User Interface
 
 # Technical Guidelines
-
 # References/Moodboards
 
 When using assets our reference has been mainly the Red Alert Saga, which currently has a number of three games published under this IP (Command & Conquer Red Alert, Command & Conquer: Red Alert 2 and Command & Conquer: Red Alert 3 ). For this project, we will use the Red Alert 2 assets, including the post-launch content Yuri’s Revenge which we have obtained thanks to a program called  XCC Mixer.
