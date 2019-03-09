@@ -75,13 +75,13 @@ The heavy tank units are slower than the light ones but, they apply more damege 
 The torrets will act as deployable asset used as a defensive unit against incoming enemies, which means that could be use by the player in order to protect his strategic estructures
 
 ### Nuclear Bomb
-The nuke is massive weapon that player will be able to use when the communist bar is full of energy, this one will eliminate any threat whioch is its area radius   
+The nuke is a massive weapon that player will be able to use when the communist bar is full of energy, this one will eliminate any threat which is its area radius   
 
 # Level Of Detail
 As the game is a war RTS the art of it has been designed to be as much realistic as possible, therefore most of its designs have grey tonalities and degradants of such, most warmth colors except for the allied forces, some energy weapons, and the snow biome in the scenario.
 
 # Camera
-The camera is located in a high angle position where the player has a clear visual over the different troops and buildings while in a match, being able to have more comfortable access to the different entities of the and when controlling the on the field. The players will be able to move the camera around the map, allowing the players to move the camera in three axis X, Y, Z(zoom).
+The camera is located in a high angle position where the player has a clear visual over the different troops and buildings while in a match, being able to have more comfortable access to the different entities of the and when controlling the on the field. The players will be able to move the camera around the map, allowing the players to move it in three different axis X, Y, Z(zoom).
 
 # Color Palette
 
