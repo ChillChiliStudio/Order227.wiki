@@ -97,7 +97,7 @@ The game has a variety of palettes depending on the environment and the characte
 
 Troops colors depend on the faction they are, the allied forces will have blue and grey tonalities and the Soviet faction will have a strong variation of red tonalities and grey.
 
-As for the UI the main colors are red and tonalities from black to grey. 
+As for the UI, the main colors are red and tonalities from black to grey. 
  
 ![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ArtBible/Color%20palette.png)
 
