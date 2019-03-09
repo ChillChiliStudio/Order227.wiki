@@ -33,7 +33,10 @@ higher caliber bullet which increases their damage per shoot and their machine g
 
 The snipers will be a solo unit with high damage per shot, but with a slower fore rate and penetration of 1 dmg to tanks.
 The long-range weapons allow the player to have a better visual area in the field, being able to see an incoming threat for a further distance.  
+### Engineer
+![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Characters/Engineer/RE2_Engineer_Concept_Art.png)
 
+This unit will be the one in charge if constructing the different structures and reparing them 
 ### Explosive Infantry (Flak)
 The Flak will be the expert explosive unit, meaning that this unit is specialise in destroying armored vehicles. 
 ### Desolator
@@ -75,15 +78,23 @@ The heavy tank units are slower than the light ones but, they apply more damage 
 The turrets will act as a deployable asset used as a defensive unit against incoming enemies, which means that could be used by the player in order to protect his strategic structures
 
 ### Nuclear Bomb
-The nuke is a massive weapon that player will be able to use when the communist bar is full of energy, this one will eliminate any threat which is its area radius   
+The nuke is a massive weapon that player will be able to use when the communist bar is full of energy, this one will eliminate any threat which is its area radius.   
 
 # Level Of Detail
 As the game is a war RTS the art of it has been designed to be as much realistic as possible, therefore most of its designs have grey tonalities and degradants of such, most warmth colors except for the allied forces, some energy weapons, and the snow biome in the scenario.
+
+The terrain has a high level of detail, thank degreedant that each tile has and definition particles such as rocks and transitions from the different biomes such as connecting the sea(tiles which represent water surface) with a beach(tiles which represent sand), the sand tiles with other with vegetation an so on. 
+
+Also the fact that the scenarios have a lot of elements to complement the scenarios such as civilians taking a bath in the beach or the lightpost, traffic light, the definition in the different city infraestructures,etc. 
+
+![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ArtBible/LOD.png)
 
 # Camera
 The camera is located in a high angle position where the player has a clear visual over the different troops and buildings while in a match, being able to have more comfortable access to the different entities of the and when controlling the on the field. The players will be able to move the camera around the map, allowing the players to move it in three different axis X, Y, Z(zoom).
 
 # Color Palette
+
+![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ArtBible/Color%20palette.png)
 
 # Environment / Atmosphere
 
