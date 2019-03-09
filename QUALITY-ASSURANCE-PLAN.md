@@ -2,17 +2,17 @@
 * [Introduction](#introduction)
 * [Workflows](#workflows)
 * [Milestone Delivery Protocol](#milestone-delivery-protocol)
-  * [External](#external)
-  * [Internal](#internal)
-* [Bugs](#bugs)
+  * [External Milestone](#external-milestone)
+  * [Internal Milestone](#internal-milestone)
+* [Issues](#issues)
   * [Properties](#properties)
-  * [Report](#report)
+  * [Labels](#labels)
+  * [Others](#others)
 * [Process for Quality Testing](#process-for-quality-testing)
   * [Internal Quality Assurance](#internal-quality-assurance)
   * [External Quality Assurance](#external-quality-assurance)
-  * [External Tests](#external-tests)
-  * [Bugs Fixing Procedure](#bugs-fixing-procedure)
-  * [Fun Assurance](#fun-assurance)
+  * [External Testers](#external-testers)
+  * [Issues Solving Procedure](#issues-solving-procedure)
 * [Tools and Software Used](#tools-and-software-used)
 
 # Introduction
@@ -33,7 +33,7 @@ In this section we will explain the procedures to follow as a team to deliver a 
 The delivery for the official deadline will be considered as an External Milestone and the ones thought to deliver two days before, will be considered as Internal Milestone. The other builds won’t be considered as milestones, just as simple builds and sprints objectives.
 We will explain the delivery protocol according to whether the delivery is external or internal.
 
-## External
+## External Milestone
 The external milestones will be our red bold lines, they will be after a week of solving problems after QA sessions plus two more days of error margin and extra details addition (this is, two days after each Internal Milestone). The protocol to follow for External Milestones will be the next:
 
 1. Just after the Internal Milestone Delivery, the Code Lead will be responsible to commit a last, definitive and working 
@@ -58,7 +58,7 @@ The external milestones will be our red bold lines, they will be after a week of
    will publish any other document required.
 
 
-## Internal
+## Internal Milestone
 We are also going to delimitate internal milestones to have some reaction time in case we need more time to fix problems related with the game design or code and, in case there are no major problems, to have a secure time zone in which the deadline is already accomplished but in which to keep having time to add extra details or polishing. We must not forget that the main objective of these Internal Milestones is to ensure a working build two days before the official deadline to be covered.
 
 As told above, our Internal MIlestone will be always two days before the official due date, and the procedure to follow for delivering will be similar than the one for External Milestones:
@@ -124,11 +124,33 @@ GitHub Issues allows to assign other standard labels or characteristics to each 
 They will be used by the QA Lead to classify better the issues but are optional (if a tester that reports a bug assigns this, the QA Lead will review this markup to decide what to do).
 
 # Process for Quality Testing
+In this section will be explained the organization and processes to perform Quality Testings within Quality Assurance Sessions.
+
 ## Internal Quality Assurance
+As told above, a week before each Internal Milestone, we will have to compile a testing build to properly begin the Q&A Week. That’s one of the internal builds that are thought. The fact is that we will ensure to have a build each week with the sprint’s working changes in order to correctly close that sprint. At each Thursday, the Q&A Lead, following the team’s updates on the project, will decide if the weekly build is subject of internal testing. If so, the next Saturday, the Code Lead will be responsible to commit a definitive and working code version in GitHub repository at main/master branch and Q&A Lead will compile a build that will share among teammates. On Sunday, an Internal QA Session will be performed 3 times during the day with a duration of 2 hours each.
+If the Q&A Lead sees that there is a major change, the whole team will be testing the game to report issues, but for minor changes, a minimum of two members will test the build. The objective of these sessions is to check if the features implemented work as expected and then try to find as many bugs as possible. When the session is finished, the QA Lead will be checking the issues reported and begin the Issues Solving Procedure. Finally, he will also decide if the build tested is pushed to have an External Quality Assurance session if necessary to ensure the external feedback.
+
 ## External Quality Assurance
-## External Tests
-## Bugs Fixing Procedure
-## Fun Assurance
+Regarding the external QA session, after the testers are chosen, they will be presented a brief description of the game with some basic information about the mechanics, then, they will fill a [questionnaire](https://goo.gl/forms/qD0zt5os2Eu3d4LG3) to gather some information about them and its gamer profile before they dive into the QA Session, to classify better the testers’ output, and therefore, classify better the feedback with which we will be working with.
+
+The External QA Sessions can be remote, by publishing an announce on social media asking for testers or presencial, performed in University with students and other interested testers there.
+
+During the session itself, if the QA Lead is present, it will be taking notes about the players’ actions inside the game, and then asking some specific tasks to be performed in order to see how they are developed. This can help us on having knowledge on how the player feels and plays to improve its experience.
+
+After the game sesion, the testers will be asked to answer a [post-game questionnaire](https://goo.gl/forms/Lq0TOIMaU1Lcxkxq2), to get feedback about the features of the game itself, its experience and opinions/feedback. After that, if they have any suggestion more, they can fill a Github issues template with the Feature/Request label, which will be discussed by the game designer later on.
+It’s important to incise, in each QA External Session, in the importance of reporting any request of modification or addition of any element of the game so we can ensure the fun factor of the game, which is very important. 
+
+On monday reunions, if the last week we did an external QA session, we will discuss about the feedback received and how are we going to act the next week.
+
+**Note:** Questionnaires can change according to what we want to test at each session.
+
+## External Testsers
+The optimal profile of a tester of our game is a person between 16 and 40 years’ old that have played some RTS before and wants to feel challenged and overwhelmed to feel the calm after it. It can seek distraction, abnegation, intellectual challenge or just the feeling of disconnection.
+
+They will perform the Pre-QA questionnaire for us to evaluate each profile and to see which are more profitable or subject to provide a feedback and to purpose improvements more adapted to the objectives of our game. Of course, no tester will be rejected from testing our game since we want to many people to test it, to find problems and to give us their personal opinion about how to make a better videogame, but the “optimal profile” will ensure better the accomplishment of our objectives and therefore, the game’s fit into its pillars.
+
+## Issues Fixing Procedure
+After each QA Session (both internal and external), the QA Lead will review the open issues in GitHub. He will classify them and assign them labels and move them to close issues if necessary. He will be in charge of keeping trace of the issues and communicate the team when an important issue needs immediate solution or if it can wait to other priorities to finish. At each meeting, he will be able to go over all issues and communicate the team its status in order to decide the procedure for each.
 
 # Tools and Software Used
 The software we are going to be using is Github Issues to report the bug with all its properties, as it’s an easy way to utilize the software we already have. If some reported and important issue labeled as a bug is still there during 2 weeks, we will do a high priority task in HacknPlan assigned to code lead so we can solve it. For others, Q&A Lead will decide what to do with them.
