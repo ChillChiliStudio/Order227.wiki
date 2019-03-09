@@ -25,7 +25,7 @@
 
 6. [ART BIBLE](https://github.com/ChillChiliStudio/Order_227/wiki/Art-Bible)
 
-7. [TECHNICAL DESIGN DOCUMENT](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Documents)
+7. [TECHNICAL DESIGN DOCUMENT](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document)
 
 8. [QUALITY ASSURANCE PLAN](https://github.com/ChillChiliStudio/Order_227/wiki/QUALITY-ASSURANCE-PLAN)
     * [Introduction](https://github.com/ChillChiliStudio/Order_227/wiki/QUALITY-ASSURANCE-PLAN#introduction)
