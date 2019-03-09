@@ -13,7 +13,7 @@
 10. [Version List](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#version-list)
 11. [Delivery Platforms](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#delivery-platforms)
 12. [Game Engine](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#game-engine)
-13. [Art and Audio Tools](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#art-and-audio-rools)
+13. [Art and Audio Tools](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#art-and-audio-tools)
 14. [Physics](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#physics)
 15. [Artificial Intelligence](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#artificial-intelligence)
 
