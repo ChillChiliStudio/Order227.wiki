@@ -1,38 +1,36 @@
 # Technical Design Document
 
 ## Index
-1. Index
-2. Introduction
-3. Game concept
-4. Technical goals
-5. Technical Risks
-6. Code Style Guidelines
-7. Third Party Tools and External Libraries
-8. Code Organization UML
-9. Branching Policy
-10. Performance Budget
-11. Build Delivery Method
-12. Version List
-13. Delivery Platforms
-14. Game Engine
-15. Art and Audio Tools
-16. Physics
-17. Artificial Intelligence
+1. Introduction
+2. Technical goals
+3. Technical Risks
+4. Code Style Guidelines
+5. Third Party Tools and External Libraries
+6. Code Organization UML
+7. Branching Policy
+8. Performance Budget
+9. Build Delivery Method
+10. Version List
+11. Delivery Platforms
+12. Game Engine
+13. Art and Audio Tools
+14. Physics
+15. Artificial Intelligence
 
 ## Introduction
 In this document we will specify the technical procedures and guidelines of the project.
 
-## Code Editor: Visual Studio 2017/18
-* Programming Language: C/C++/XML
-* Important Libraries Used: STL, SDL, pugixml
-* Target Platform: PC
-* Workflow Methodology: Agile (Scrum)
-* Management Platform: HacknPlan
-* Git Platform: GitHub
-* Repository URL: https://github.com/ChillChiliStudio/Order_227
-* Game concept
+* **Code Editor**: Visual Studio 2017/18
+* **Programming Language**: C/C++/XML
+* **Important Libraries Used**: STL, SDL, pugixml
+* **Target Platform**: PC
+* **Workflow Methodology**: Agile (Scrum)
+* **Management Platform**: HacknPlan
+* **Git Platform**: GitHub
+* **Repository URL**: https://github.com/ChillChiliStudio/Order_227
 
-Order 227 is an RTS, in which the player will have to defend his base from enemy hordes until they stop coming, capturing and controlling strategic points around it that will provide useful resources.
+### Game concept
+Order 227 is an **RTS**, in which the player will have to defend his base from enemy hordes until they stop coming, capturing and controlling strategic points around it that will provide useful resources.
 
 ## Technical goals
 * Load isometric maps created from Tiled Map Editor
@@ -50,47 +48,69 @@ Order 227 is an RTS, in which the player will have to defend his base from enemy
 * Flying units that can interact with ground elements and ignore obstacles
 
 ## Code Style Guidelines
-All code will be written in English, and we’ll use the C, C++, and XML programming languages and Visual Studio 2017/18 as code editor.
+All code will be written in **English**, and we’ll use the **C, C++, and XML** programming languages and Visual Studio 2017/18 as code editor.
 
 ### Naming Rules
-Names should be descriptive based on their functionality. Do not use abbreviations that are ambiguous or unfamiliar to readers outside your project.
+Names should be **descriptive** based on their functionality. Do not use abbreviations that are **ambiguous** or unfamiliar to readers outside your project.
+
 Ex:
+
 `int numEnemies;`
+
 `bool IsDead();`
 
-* Define: All uppercase, underscores between words.
+* **Define**: All uppercase, underscores between words.
+
 Ex:
+
 `#define EXAMPLE_DEFINE_NAME(x,  y) (x * y / (x + y))`
 
-* Typedef: Undercase, initial letter for each data type and entire word for last one.
-Ex:
-typedef unsigned short ushort;
+* **Typedef**: Undercase, initial letter for each data type and entire word for last one.
 
-* Class: Words in undercase separated by “_”, initial capital letter on each.
 Ex:
+
+`typedef unsigned short ushort;`
+
+* **Class**: Words in undercase separated by “_”, initial capital letter on each.
+
+Ex:
+
 `class Class_Example {};`
 
-* Struct: Words in undercase separated by “_”, initial capital letter on each.
+* **Struct**: Words in undercase separated by “_”, initial capital letter on each.
+
 Ex:
+
 `struct struct_example {};`
 
-* Enum: Words in undercase separated by “_”, initial capital letter on each. Members must be in uppercase with underscores between words.
-Ex:
-`struct struct_example {
-FIRST_LIST_ELEMENT = -1;
-};`
+* **Enum**: Words in undercase separated by “_”, initial capital letter on each. Members must be in uppercase with underscores between words.
 
-* Variable: Start with lowercase, change to uppercase only for the first letter of every new word.
 Ex:
+
+`struct struct_example {`
+
+`FIRST_LIST_ELEMENT = -1;`
+
+`};`
+
+* **Variable**: Start with lowercase, change to uppercase only for the first letter of every new word.
+
+Ex:
+
 `short coinsCollected;`
 
-* Function: Use uppercase for the first letter of every word, lowercase otherwise.
+* **Function**: Use uppercase for the first letter of every word, lowercase otherwise.
+
 Ex:
+
 `void BubbleSort();`
 
-* Pointers and References: Symbol next to data type on declaration.
+* **Pointers and References**: Symbol next to data type on declaration.
+
 Ex:
+
 `char* stringExample;
+
 int& iThoughtThisWasImposible;`
 
 ### Conditionals
