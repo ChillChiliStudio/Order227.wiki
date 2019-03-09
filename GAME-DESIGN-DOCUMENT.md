@@ -267,6 +267,13 @@ All these animal units have the same range of vision than an infantry troop and 
 
 # Gameplay & Mechanics
 ## Game Flow
+The next is an image that shows the representation of the core game loop or game flow.
+
+The player’s main goal is to protect the central base from the oncoming, if it’s destroyed the player loses. Capturing the Strategic Buildings around it will allow to unlock bonuses, new troops, create an advanced defense point, and overall give an advantage to the player. To accomplish these goals, the player can build fortifications, create units, and manage them.
+
+Each horde will increase in difficulty the longer the player progresses, up to the 20th horde. After killing the last enemy of a horde, the player has a minute to prepare for the next round, which will have indicators to give information about the characteristics of the new horde.
+
+Please note that the values such as time between hordes or Strategic Building conquer time can change or be modified by certain given factors.
 
 ![](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Game%20Design%20Document/Order_227%20Flow%20Chart%20GAME.png)
 
