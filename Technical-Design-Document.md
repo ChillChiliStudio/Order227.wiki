@@ -17,7 +17,7 @@
   * [Loops](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#loops)
   * [Enumerations](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#enumerations)
   * [Constants](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#constants)
-  * [Curly Brackets {}](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#curly-brackets-{})
+  * [Curly Brackets {}](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#curly-brackets-)
   * [Class and Struct Declarations](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#class-and-struct-declarations)
   * [Class Method Definition](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#class-method-definition)
   * [Arithmetic Operators](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#arithmetic-operators)
