@@ -1,4 +1,5 @@
 # Main Index
+* [Introduction](#introduction)
 * [General Calendar](#general-calendar)
   * [Sprints](#sprints)
   * [Milestones](#milestones)
@@ -7,6 +8,9 @@
 * [Post-Sprints and Meetings](#post-sprints-and-meetings)
   * [Sprint Post-Mortems](#sprint-post-mortems)
 * [Time Log & Estimation on Average Deviation](#time-log--estimation-on-average-deviation)
+
+# Introduction
+In this document we will stablish the guidelines to follow in matters of organization, timing, timelines, scheduling and team dynamics. 
 
 # General Calendar
 The production is planned to be performed in 11 weeks during the beginning of 2019, starting on March 14th, having the last day (June the 2nd) a Gold version of the game. Pre-Production is going to end on 10th March with the first milestone, the Concept Discovery.
@@ -82,7 +86,7 @@ We know that working as a team implies that, sometimes, something goes wrong and
 | :----:|:-------------:|:-----:|
 |Long time member Absence|From previous experience, Low Probability|Distribute tasks between other teammates and reintroduce the absent member as soon as possible|
 |Short time member Absence|Mid-High|If the member had very important and critical tasks, same procedure than above. Otherwise, wait to him and keep working as normal|
-|Non/Low working member|From previous experience, Low Probability|Normally a situation like this can be seen before coming, so Lead should try to motivate the member, talk to him, make him see that the others work more while it keeps the team efficiently working. If it insists and motivates the member, talks to him but situation continues during 1 week, first of all the tasks will be reasigned and the easier ones will be assigned to this member. If during that week the situaton continues and the communication still doesn't work, the member will be fired from all team communications and its remaining tasks distributed, working the other teammates extra time. Also, the lead along the manager will make an evaluation on which of the member's tasks are more expendable and then, will be eliminated from the project|
+|Non/Low working member|From previous experience, Low Probability|Normally a situation like this can be seen before coming, so Lead should try to motivate the member, talk to him, make him see that the others work more while it keeps the team efficiently working. If it insists and motivates the member, talks to him but situation continues during 1 week, first of all the tasks will be reasigned and the easier ones will be assigned to this member. If during that week the situaton continues and the communication still doesn't work, the member will be fired from all team communications and its remaining tasks distributed, working the other teammates extra time. Also, the lead aside the manager will make an evaluation on which of the member's tasks are more expendable and then, will be eliminated from the project|
 |Weekly sprint not completed|Mid|The whole team will make an evaluation on which tasks are more expendable and then, will be eliminated from the project or postponed. The others can be redistributed or assigned to more than one person|
 |Internal delivery not delivered|Mid|It's posed over the table in the next meeting if the date was adequate and if we must change the system of delivering|
 |External delivery not delivered|Low|In the next meeting we'll talk about what happened, how to avoid to happen that again and, if there is a responsible, talk to him about what happened and how to prevent to happen again. If needed, we will make an evaluation on which tasks are more expendable and then, will be eliminated from the project or postponed|
