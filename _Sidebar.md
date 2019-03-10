@@ -59,8 +59,9 @@ https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#phy
     * [Time Log & Estimation on Average Deviation](https://github.com/ChillChiliStudio/Order_227/wiki/Production-Plan#time-log--estimation-on-average-deviation)
 
 9.1. [Minimum Viable Product](https://github.com/ChillChiliStudio/Order_227/wiki/Minimum-Viable-Product)
-    * []()
-    * []()
-    * []()
-    * []()
-
+    * [Introduction](https://github.com/ChillChiliStudio/Order_227/wiki/Minimum-Viable-Product#introduction)
+    * [Vertical Slice Milestone](https://github.com/ChillChiliStudio/Order_227/wiki/Minimum-Viable-Product#vertical-slice-milestone)
+    * [Troops Control](https://github.com/ChillChiliStudio/Order_227/wiki/Minimum-Viable-Product#troops-control)
+    * [Game Background Functionality](https://github.com/ChillChiliStudio/Order_227/wiki/Minimum-Viable-Product#game-background-functionality)
+    * [Map & Terrain Functionality](https://github.com/ChillChiliStudio/Order_227/wiki/Minimum-Viable-Product#map--terrain-functionality)
+    * [User Interface](https://github.com/ChillChiliStudio/Order_227/wiki/Minimum-Viable-Product#user-interface)
