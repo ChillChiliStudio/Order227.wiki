@@ -46,7 +46,7 @@ In this document we will specify the technical procedures and guidelines of the 
 
 * **Code Editor**: [Visual Studio 2017/2018](https://visualstudio.microsoft.com/)
 * **Programming Language**: C/C++/XML
-* **Important Libraries Used**: (STL)(https://en.wikipedia.org/wiki/Standard_Template_Library), [SDL](https://www.libsdl.org/), [pugixml](https://pugixml.org/)
+* **Important Libraries Used**: [STL](https://en.wikipedia.org/wiki/Standard_Template_Library), [SDL](https://www.libsdl.org/), [pugixml](https://pugixml.org/)
 * **Target Platform**: PC
 * **Workflow Methodology**: Agile (Scrum)
 * **Management Platform**: [HacknPlan](https://app.hacknplan.com/)
