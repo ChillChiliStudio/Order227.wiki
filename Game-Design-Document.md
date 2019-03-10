@@ -399,6 +399,7 @@ The player wins if the last enemy of the horde 20 dies. Otherwise, loses if its 
 | RMB + G | Give Patrol order (with a troop selected) |
 | ESC | Pause |
 | R | Skip hordes’ in-between time |
+| T | Center camera in main base |
 | CTRL + 1 | Save Group of units to key 1 |
 | CTRL + 2 | Save Group of units to key 2 |
 | CTRL + 3 | Save Group of units to key 3 |
