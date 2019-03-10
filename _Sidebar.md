@@ -26,6 +26,21 @@
 6. [ART BIBLE](https://github.com/ChillChiliStudio/Order_227/wiki/Art-Bible)
 
 7. [TECHNICAL DESIGN DOCUMENT](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document)
+    * [Introduction](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#introduction)
+    * [Technical Goals](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#technical-goals)
+    * [Technical Risks](
+https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#technical-risks)
+    * [Third Party Tools and External Libraries](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#third-party-tools-and-external-libraries)
+    * [Code Organization UML](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#code-organization-uml)
+    * [Branching Policy](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#branching-policy)
+    * [Performance Budget](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#performance-budget)
+    * [Versioning](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#version-list)
+    * [Delivery Platforms](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#delivery-platforms)
+    * [Game Engine](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#game-engine)
+    * [Art and Audo Tools](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#art-and-audio-tools)
+    * [Physics](
+https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#physics)
+    * [Artficial Intelligence](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#artificial-intelligence)
 
 8. [QUALITY ASSURANCE PLAN](https://github.com/ChillChiliStudio/Order_227/wiki/QUALITY-ASSURANCE-PLAN)
     * [Introduction](https://github.com/ChillChiliStudio/Order_227/wiki/QUALITY-ASSURANCE-PLAN#introduction)
