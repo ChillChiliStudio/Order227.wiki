@@ -16,6 +16,18 @@
 # History
 Released on **October 23rd of 2000**, _Command & Conquer: Red Alert 2_ was a successful game and saga, both commercially and critically, as many instances of Red Alert appeared on the market along with expansions, like **_Red Alert 2: Yuri’s Revenge_** and **_Red Alert 3_**.
 
+* **First Release Date**: October 23rd 2000
+* **Available platforms**: Microsoft Windows 95/98/NT/Me/2000
+* **Developer**: Westwood Studios
+* **Publisher**: Electronic Arts
+* **Producer(s)**: Louis Castle, Brett Sperry and Joseph D. Kucan
+* **Designer**: Dustin Browder
+* **Composer**: Frank Klepacki
+* **Genre**: Real Time Strategy
+* **Theme**: War/Fiction - Ambiented during the more intense tensions of the Cold War
+* **Modes**: Single Player Campaign, Single Player Skirmish and Multiplayer Skirmish
+* **Franchise**: Command & Conquer / Red Alert
+
 ## Westwood Studios
 The developing company was **_Westwood Studios_**, founded in 1985 by **Brett Sperry** and **Louis Castle**, which was later bought by Electronic Arts, their distribution company, and merged into DICE Los Angeles in 2003.
 
