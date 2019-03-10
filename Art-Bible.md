@@ -14,7 +14,6 @@
   * [Tools](#tools)
 * [References](#references)
 
-
 # Introduction
 In this document, which will be updated during the development of the game, will be used as a container of information about the assets of the game and the different processes took while developing, as well as the game's art style, concept art, characters' design, etc. 
 
@@ -157,8 +156,8 @@ About the environment, will only have one scenario, which will be based on one o
 You can see here the tileset for the terrain and another one for the trees (see the other tilesets in the Assets folder previously mentioned):
 ![](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Assets/Terrain/Tileset/Tileset_Terrain.png)
 ![](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Assets/Terrain/Tileset/Tree_Tileset.png)
-The testing map here:
 
+The testing map here:
 ![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/Assets/Terrain/Test_Mapa.png)
 
 And the walkability map for the testing terrain:
