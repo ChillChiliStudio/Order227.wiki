@@ -1,6 +1,21 @@
+# Main Index
+* [Introduction](#introduction)
+* [Art Style](#art-style)
+* [Character Art](#character-art)
+  * [Troops](#troops)
+  * [Structures](#structures)
+  * [Vehicles & Weapons](#vehicles--weapons)
+* [Level of Detail](#level-of-detail)
+* [Camera](#camera)
+* [Color Palette](#color-palette)
+* [Environment](#environment)
+* [Technical Guidelines](#technical-guidelines)
+  * [Exporting](#exporting)
+  * [Tools](#tools)
+* [References](#references)
+
 
 # Introduction
-
 In this document, which will be updated during the development of the game, will be used as a container of information about the assets of the game and the different processes took while developing, as well as the game's art style, concept art, characters' design, etc. 
 
 **Note:** For efficient, time and space matters, we are not going to show all the sprites used by this game in this document because there are many of them. Instead, you can watch them all well classified [here]() **//LIIINKK**
@@ -139,9 +154,11 @@ About the environment, the first test versions of the game will only have one sc
 
 
 # Technical Guidelines
-For this section, we are going to write down the different rules and the formats each artistical asset should have. 
+For this section, we are going to write down the different rules and the formats each artistical asset should have. Generally, we will have a module of textures to fastly load textures and spritesheets. 
+
 ## Exporting
-When exporting we will use jpg or png for any documentation in relation to the game, but, when working with the game, more in concrete using assets such sprites and background that will go along the code, this must be in a png file. 
+When exporting we will use jpg or png for any documentation in relation to the game, but, when working with the game, more in concrete using assets such sprites and background that will go along the code, this must be in a png file.
+
 ## Tools
 For now we have used the next tools:
 
@@ -153,7 +170,7 @@ used to locate the assets inside the games file, such as sprites for terrain, tr
  
 Photoshop will be used in order to modify any type of artistic assets such as loading screens, UI elements, and even sprites if it is necessary, also will be used to organize the sprites extracted wit XCC Mixer and create the sprite sheets that will be used in the game.
 
-# References/Moodboards
+# References
 Our main (and mostly unique) reference has been the Red Alert Saga (since we are basing our game on it), which currently has a number of three games published under this IP (Command & Conquer Red Alert, Command & Conquer: Red Alert 2 and Command & Conquer: Red Alert 3 ). For this project, we will use the Red Alert 2 assets, including the post-launch content Yuri’s Revenge which we have obtained thanks to a program called  XCC Mixer.
 
 ![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ArtBible/References.png)
