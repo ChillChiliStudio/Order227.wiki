@@ -12,7 +12,6 @@
     * [Pause Screen](#pause-screen)
     * [Win/Lose Screens](#winlose-screens)
     * [Narrative Screens](#narrative-screens)
-  * [Sprites List for User Interface](#sprites-list-for-user-interface)
 
 # Introduction
 In this document we will specify how the User Interface will be and how it is composed.
@@ -47,6 +46,8 @@ This one for the in-game interface (only seen the HUD, the UI Control Bar for th
 And this one for the pause screen, in which the game is seen paused in the background and on the top and lighted, the pause panel.
 
 ![](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/UI%20Document/Pause_Menu.png)
+
+For space and time reasons (and as they are many), we are not going to publish all UI sprites here. Instead, if you want to see them, we have all the assets that we will use in Order 227: Not a Step Back [here](https://github.com/ChillChiliStudio/Order_227/tree/gh-pages/Graphic%20Resources/Assets).
 
 # User Interface
 In order for the reader to understand the whole UI and the screens flow, we have done a Navigation Map of all screens. As told, they are few and easy screens to make the Player Experience fast and simply following basic design rules. We will explain each screen downwards.
@@ -113,8 +114,6 @@ For an early version of the game (Alpha), the story will be shown as text with a
 ![](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/UI%20Document/Story%202.png)
 
 They just have to summarize the story explained at the GDD, which is not very long. Of course, the outro screen will show something depending on if the user has won or lost.
-
-# Sprites List for User Interface
 
 
 ***
