@@ -24,6 +24,8 @@ Referring to the main screens and all the navigation flow, we have designed a fe
 # Technical Guidelines
 In matters of technical subjects, the User Interface will be structured as a big factory, starting from the base of a simple class of UI element, with basic functions like Draw(), onTop( )or Update() only to be like the module class. All the elements of UI will be defined on his own class, like Button, Panel, Label, etc… , with his own functions, inheriting the basic ones from UI_Element Class. All the UI_Elements will be created through a factory that will be determined at the Scene and setup there, choosing the adequate type and action. When a UI Element is created, automatically will be placed in to a list. This list will be iterated in the scene to update when the user interacts with it.
 
+You can see the User Interface UML pretty detailed in the [Code Organization UML](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#code-organization-uml) section of the [Technical Design Document](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document).
+
 # Artistic Guidelines
 We know that the User Interface must be as fluid and as understandable as possible so the player know what to do in a fast way almost without thinking, which means that our objective is to leave a dynamic gameplay while the player doesn’t spends much time understanding the interface and can use it without breaking its experience. In order to accomplish this, we have to think on a intuitive, dynamic and fast User Interface.
 
