@@ -17,12 +17,10 @@
 # Introduction
 In this document, which will be updated during the development of the game, will be used as a container of information about the assets of the game and the different processes took while developing, as well as the game's art style, concept art, characters' design, etc. 
 
-**Note:** For efficient, time and space matters, we are not going to show all the sprites used by this game in this document because there are many of them. Instead, you can watch them all well classified [here]() **//LIIINKK**
+**Note:** For efficient, time and space matters, we are not going to show all the sprites used by this game in this document because there are many of them. Instead, you can watch them all well classified [here](https://github.com/ChillChiliStudio/Order_227/tree/gh-pages/Graphic%20Resources/Assets)
 
 # Art Style
 The art style of Order 227 it will be similar to the C&C: Red Alert 2 due to the fact that we used the assets of this game, so the art style will be a realistic pixel art which transmits a serious scenario, reassembling to Post World War II times (Cold War). This feeling is well-transmitted thanks to its colors and the different designs in characters and structures.
-
-For space and time reasons (and as they are many), we are not going to publish all sprites here. Instead, if you want to see them, we have all the assets that we will use in Order 227: Not a Step Back [here](https://github.com/ChillChiliStudio/Order_227/tree/gh-pages/Graphic%20Resources/Assets).
 
 # Character Art
 In this section, as in our game there won't be any important or highlighted character, we will review the art, concept and design for the troops. As will be seen, many troops are shared between factions with some exceptions.
