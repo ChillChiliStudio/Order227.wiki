@@ -1,3 +1,5 @@
+![Liberty_Statue](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Game%20Analysis/R_A_1.jpg)
+
 # Index
 * [Summary](https://github.com/ChillChiliStudio/Order_227/wiki/Original-Game-Analysis/#summary)
 * [History](https://github.com/ChillChiliStudio/Order_227/wiki/Original-Game-Analysis/#history)
@@ -13,8 +15,12 @@
 # Summary
 **_Command & Conquer: Red Alert 2_** is a **Real Time Strategy** (RTS) game released for Windows (PC) in which the player is set in a campaign in a future where the Cold War became an active conflict, with alternating endings or a skirmish mode, choosing between two factions to control: Soviets and Allies.
 
+![Portada](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Game%20Analysis/Portada.jpg)
+
 # History
 Released on **October 23rd of 2000**, _Command & Conquer: Red Alert 2_ was a successful game and saga, both commercially and critically, as many instances of Red Alert appeared on the market along with expansions, like **_Red Alert 2: Yuri’s Revenge_** and **_Red Alert 3_**.
+
+![RA3](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Game%20Analysis/RA3.jpg)
 
 * **First Release Date**: October 23rd 2000
 * **Available platforms**: Microsoft Windows 95/98/NT/Me/2000
@@ -30,6 +36,8 @@ Released on **October 23rd of 2000**, _Command & Conquer: Red Alert 2_ was a suc
 
 ## Westwood Studios
 The developing company was **_Westwood Studios_**, founded in 1985 by **Brett Sperry** and **Louis Castle**, which was later bought by Electronic Arts, their distribution company, and merged into DICE Los Angeles in 2003.
+
+![Westwood](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Game%20Analysis/Westwood.jpg)
 
 # The Game
 ## Technical Profile
@@ -61,14 +69,16 @@ It has several which were novelties for the time, such as **full motion video**,
 
 The game is mainly based in money recollection through gathering vehicles or by controlling strategic points. The money you earn can be spent in troops and building creation or repairing. Each country has special buildings, troops or abilities in which the player ends up developing different strategies.
 
+![GAMEPLAY PHOTO]()
+
 ## Gameplay
 The game's centered around two armies that confront one another: **The Soviet Union** and **The Allies**.
-
-https://i.ytimg.com/vi/02tBCcucgJ0/maxresdefault.jpg
 
 You can generate troops using money that you can earn with gems or gold that your workers take. Gold gives you 1000$/unit and gems 2000$/unit. Buildings are also bought by money and they give you different things such as revealing the entire map or generating new units. There is another important thing you need to have: Energy. If you don’t have enough energy to supply your buildings they will not do their job. Every faction has different units, buildings and abilities. 
 
 The win conditions are variate, the player can win by defending its base successfully, destroying its enemies or capturing a building. The stronghold of this game is to know each faction’s strengths and advantages and exploiting them to fulfill the objectives.
+
+![GAMEPLAY PHOTO]()
 
 ## Plot
 The Cold War is well over. The U.S. is knee-deep in apple pie and amber waves of grain. The Red Menace is all but dead, diluted into the World Socialist Alliance, a harmless humanitarian organization with U.S.-friendly puppet leader Premier Romanov shaking hands and making speeches. Peace and prosperity reign. Then the reports come in.
@@ -83,17 +93,22 @@ Its nuclear arsenal temporarily disabled, the U.S. gathers its conventional forc
 
 # Similar Games
 ## Warcraft Saga
+
 ![Warcraft Screenshot](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Game%20Analysis/Warcraft.jpg)
 
 ## Starcraft Saga
+
 ![Starcraft Screenshot](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Game%20Analysis/Starcraft.png)
 
 ## Company of Heroes
+
 ![Company of Heroes Screenshot](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Game%20Analysis/Company_of_Heroes.jpg)
 
 ## Age of Empires Saga
+
 ![Age of Empires Screenshot](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Game%20Analysis/Age_of_Empires.jpg)
 
 ## American Conquest
+
 ![American Conquest Screenshot](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Game%20Analysis/American_Conquest.png)
 
