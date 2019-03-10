@@ -25,7 +25,7 @@ Sound effects, music, and dialogue for Order227, these ones have been extracted 
 ### Music
 |ID     | Name          |Category  | Description | Trigger    |Type|
 | :----:|:-------------:|:-----:|:-----------:|:----------:|:--------  |
-|Unknown| [200 Meters]() | Intro Song | Intro screen, before menu at beginning the game |Game is opened|Menu Theme|
+|Unknown| [200 Meters]() | Intro Song | Intro screen, before menu at beginning the game |Game is opened, intro screen appears|Menu Theme|
 |Unknown|[OptionX]()|Menu Song 1|One of the two themes that can be played while the player is in a screen of the menu (Options screen, main menu...)|After Intro Song or after the other Menu Song is finished|Menu Theme|
 |Unknown|[Tactics]()|Menu Song 2|One of the two themes that can be played while the player is in a screen of the menu (Options screen, main menu...)|After the other Menu Song is finished|Menu Theme|
 |Unknown|[The Red Army Is the Strongest]()|Credits Song 1|One of the two themes that can be played in the credits screen|After the other Credits Screen Song is finished|Menu Theme|
