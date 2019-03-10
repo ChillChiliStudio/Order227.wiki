@@ -17,8 +17,9 @@ Sound effects, music, and dialogue for Order227, these ones have been extracted 
 
 ### Sound
 The next are examples of sounds and how we will organize them (by assigning them an ID, a Name, a Type...) in order to keep the ordered to ease the access to them in code matters.
+
 |ID     | Name          |Type   | Description | Trigger    |Subcategory|
-| :----:|:-------------:|:-----:|:-----------:|:----------:|:--------- |
+|:-----:|:-------------:|:-----:|:-----------:|:----------:|:----------|
 |gunshot_fx|[Gunshot](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/AFX/gunShot.wav)|Attack|Gunshoot sound|Troop with low cadency firing|Weapon|
 |machinegun_fx1|[Machine Gun](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/AFX/machinegun2.wav)|Attack|Gunshoot sound|Troop with hig cadency firing|Weapon|
 |machinegun_fx2|[Machine Gun 2](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/AFX/machinegun3.wav)|Attack|Gunshoot sound|Troop with high cadency firing|Weapon|
