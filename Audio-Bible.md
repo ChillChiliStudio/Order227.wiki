@@ -92,9 +92,10 @@ We have also picked an American Civil War song to play when the allied win, so w
 * Path to store Audio Effects: Game/Assets/Audio/fx
 
 ## Naming
-We must differentiate between two elements: a song and a track. A song is formed by many tracks, which are the audio units which are played in the game (through programming). The audio naming must be SONGNAME_TRACKNAME.format. If there are more than one track with the same function (see Audio Structure & Organization section), they can be named as songname_trackname01.format, songname_trackname02.format.
+We must differentiate between two elements: a song and a track. A song is formed by many tracks, which are the audio units which are played in the game (through programming). The audio naming must be songname_trackname.format. If there are more than one track with the same function (see Audio Structure & Organization section), they can be named as songname_trackname01.format, songname_trackname02.format...
 The trackname is specified in the Audio Structure and Organization section too.
 In case that the audio is formed by one only track, the name can be only the song name.
+
 ## Audio Structure & Organization
 All music songs for the game are thought to be repeating from time to time due to the dimensions and timing of the game, so for example, if the player spends 10 minutes in the menu screens without entering the game itself, the menu song will be played 2 or 3 times. Since the song can’t just be repeated (it would look very bad), we must order each song to make this repetition nice.
 
@@ -111,13 +112,14 @@ Consider “Partida” as the song, “Final” as the Outro track, “Puente”
 
 Transition between a song and the next one must be continuous and with no pauses, this means that after the Outro track of a song, the Intro of the next song must follow.
 
-### Track Structure for the Game & Soundtrack
+### Tracks Structure for the Game & Soundtrack
 The tracks for the game itself and therefore the soundtrack of it must follow, with no exceptions, the audio structure explained before with all the songs that form the game soundtrack.
+
 ### Track Structure for Menus and other Screens
 The tracks for menus and other screens must follow the audio structure explained above with all the songs that conform the menus & screens with one exception: if the player enters the game, whichever the track is playing, this one must fade out and begin the game songs.
 
 ### Cinematics
-Cinematics, if any, must have its own audio determined with it. According on how our engine’s video player works, the audio will be played automatic along the cinematic when reproduced. While reproducing a cinematic, any other audio must stop playing. Once finished, the correspondent song will be played according to the audio structure explained above.
+Cinematics, if any, must have its own audio determined with it. According on how our engine’s video player idea (Theora) will work (explained in a later process of the development since it's not a priority), the audio will be played automatic along the cinematic when reproduced. While reproducing a cinematic, any other audio must stop playing. Once finished, the correspondent song will be played according to the audio structure explained above.
 ### Track Structure for Sounds
 Each sound must be an only track in .wav format and will be played only once when needed.
 
@@ -127,7 +129,7 @@ The repetitive sounds might just need only one track, but for some cases (like t
 This means that some sounds (and only the ones that are repetitive) can be formed by two tracks: the intro and the loop part.
 
 # Tracks List (Soundtrack)
-The next is a list of all the songs compounding the soundtrack of Order 227: Not a Step Back, which can be heard and classified in the [Music](#music] section of this document. Since, according to [Track Structure for the Game & Soundtrack](#track-structure-for-the-game--soundtrack-section), each song will be divided into 3 or 4 tracks, which are the next:
+The next is a list of all the songs compounding the soundtrack of Order 227: Not a Step Back, which can be heard and classified in the [Music](#music] section of this document. Since, according to [Audio Structure & Organization](#audio-structure--rganization), each song will be divided into 3 or 4 tracks, which are the next:
 
 1. Intro Song
    * 1 Track (it can be cutted anytime or finish and start again from beginning)
