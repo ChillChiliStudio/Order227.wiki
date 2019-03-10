@@ -175,3 +175,6 @@ Our main (and mostly unique) reference has been the Red Alert Saga (since we are
 
 ![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ArtBible/References.png)
 
+
+***
+Go [Up](#main-index) or return [Home](https://github.com/ChillChiliStudio/Order_227/wiki)
