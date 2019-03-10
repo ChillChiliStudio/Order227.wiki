@@ -251,7 +251,7 @@ All these animal units have the same range of vision than an infantry troop and 
 
 ### Troops Overview & Values
 |**NAME**|**Damage - Shoots/s**|**Life**|*Speed (tiles/s)**|**Cost for player**|**Production Time (Soviets)**|**Information**|**Faction**|**Thread Value**|
-| :----:|:-------------:|:-----:|:-----------:|:----------:|:----------:|:----------:|:----------:|
+| :----:|:-------------:|:-----:|:-----------:|:----------:|:----------:|:----------:|:----------:|:--:|
 |**Basic Infantry**|1 - 2|5|1|150$|5s|-|Both|1|
 |**Engineer**|-|5|1|150$|5s|Repairs & Builds|Soviet|-|
 |**Machine Gun**|1 - 4|5|1|300$|7s|Extra Cadence|Both|2|
