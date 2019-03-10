@@ -1,8 +1,13 @@
 1. [Home](https://github.com/ChillChiliStudio/Order_227/wiki/Home)
+   * [The Game](https://github.com/ChillChiliStudio/Order_227/wiki#order-227-not-a-step-back)
+   * [The Team](https://github.com/ChillChiliStudio/Order_227/wiki#chill-chili-studio---the-team)
+   * [Social Media](https://github.com/ChillChiliStudio/Order_227/wiki#social-media)
+   * [Sections Index](https://github.com/ChillChiliStudio/Order_227/wiki#sections-index)
+   * [License](https://github.com/ChillChiliStudio/Order_227/wiki#license)
 
 2. [Original Game Analysis](https://github.com/ChillChiliStudio/Order_227/wiki/Original-Game-Analysis)
     * [Introduction](https://github.com/ChillChiliStudio/Order_227/wiki/Original-Game-Analysis/#introduction)
-    * [History](https://github.com/ChillChiliStudio/Order_227/wiki/Original-Game-Analysis/#history)
+    * [Game History](https://github.com/ChillChiliStudio/Order_227/wiki/Original-Game-Analysis/#history)
     * [The Game](https://github.com/ChillChiliStudio/Order_227/wiki/Original-Game-Analysis/#the-game)
     * [Similar Games](https://github.com/ChillChiliStudio/Order_227/wiki/Original-Game-Analysis/#similar-games)
 
@@ -22,14 +27,15 @@
 
 5. [Audio Bible](https://github.com/ChillChiliStudio/Order_227/wiki/Audio-Bible)
     * [Introduction](https://github.com/ChillChiliStudio/Order_227/wiki/Audio-Bible#introduction)
-    * [Generalities](https://github.com/ChillChiliStudio/Order_227/wiki/Audio-Bible#generalities)
     * [Audio Style](https://github.com/ChillChiliStudio/Order_227/wiki/Audio-Bible#audio-style)
+    * [Audio Assets](https://github.com/ChillChiliStudio/Order_227/wiki/Audio-Bible#audio-assets)
     * [Technical Guideline](https://github.com/ChillChiliStudio/Order_227/wiki/Audio-Bible#technical-guideline)
-    * [Track List for Soundtrack](https://github.com/ChillChiliStudio/Order_227/wiki/Audio-Bible#tracks-list-soundtrack)
+    * [Tracks List (Soundtrack)](https://github.com/ChillChiliStudio/Order_227/wiki/Audio-Bible##tracks-list-soundtrack)
 
 6. [Art Bible](https://github.com/ChillChiliStudio/Order_227/wiki/Art-Bible)
     * [Introduction](https://github.com/ChillChiliStudio/Order_227/wiki/Art-Bible#introduction)
     * [Art Style](https://github.com/ChillChiliStudio/Order_227/wiki/Art-Bible#art-style)
+    * [Character Art](https://github.com/ChillChiliStudio/Order_227/wiki/Art-Bible##character-art)
     * [Level of Detail](https://github.com/ChillChiliStudio/Order_227/wiki/Art-Bible#level-of-detail)
     * [Camera](https://github.com/ChillChiliStudio/Order_227/wiki/Art-Bible#camera)
     * [Color Palette](https://github.com/ChillChiliStudio/Order_227/wiki/Art-Bible#color-palette)
@@ -42,6 +48,7 @@
     * [Technical Goals](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#technical-goals)
     * [Technical Risks](
 https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#technical-risks)
+    * [Code Style Guidelines](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#code-style-guidelines)
     * [Third Party Tools and External Libraries](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#third-party-tools-and-external-libraries)
     * [Code Organization UML](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#code-organization-uml)
     * [Branching Policy](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#branching-policy)
@@ -64,6 +71,7 @@ https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#phy
 
 
 9. [Production Plan](https://github.com/ChillChiliStudio/Order_227/wiki/Production-Plan)
+    * [Introduction](https://github.com/ChillChiliStudio/Order_227/wiki/Production-Plan#introduction)
     * [General Calendar](https://github.com/ChillChiliStudio/Order_227/wiki/Production-Plan#general-calendar)
     * [Risk & Contingency List](https://github.com/ChillChiliStudio/Order_227/wiki/Production-Plan#risk--contingency-list)
     * [Gantt Chart](https://github.com/ChillChiliStudio/Order_227/wiki/Production-Plan#gantt-chart)
