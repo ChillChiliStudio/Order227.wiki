@@ -11,6 +11,7 @@
 * [Similar Games](https://github.com/ChillChiliStudio/Order_227/wiki/Original-Game-Analysis/#similar-games)
 
 ![Liberty_Statue](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Game%20Analysis/R_A_1.jpg)
+
 # Summary
 **_Command & Conquer: Red Alert 2_** is a **Real Time Strategy** (RTS) game released for Windows (PC) in which the player is set in a campaign in a future where the Cold War became an active conflict, with alternating endings or a skirmish mode, choosing between two factions to control: Soviets and Allies.
 
