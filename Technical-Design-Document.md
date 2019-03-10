@@ -486,7 +486,8 @@ On the delivery day (**External Milestone**), a new build will be made and prepa
 **Code and QA leads** will supervise the whole process and manage build updating and delivery.
 
 # Version List
-We will follow a version list that will mark the stage of development depending on the established features and the ones still in development or to be released.
+We will follow a version list that will mark the stage of development depending on the established features and the ones still in development or to be released. Any build between versions, must be numbered with a number between the correspondant version's number.
+
 * 0.1: Vertical Slice (April 21th)
   * Basic Map with working Base and Terrain without Fog of War
   * Basic Infantry Divisions (Allied & Enemies) & Basic Control - Basic Infantry, Bazooka, Machine Gun, Sniper, Cows and Dogs - Attack, Move and Hold
@@ -521,7 +522,7 @@ We will follow a version list that will mark the stage of development depending 
   * Website, Trailer & Gameplay video
 
 # Delivery Platforms
-PC exclusive.
+PC exclusive. Milestones will be delivered in the [Releases](https://github.com/ChillChiliStudio/Order_227/releases) section of our [repository](https://github.com/ChillChiliStudio/Order_227) in GitHub.
 
 ## Minimum System Requirements
 * **Operating System**: Windows 7, 8, 10
@@ -533,7 +534,7 @@ PC exclusive.
 * **Resolution**: 1280x720 (16 bit color)
 
 # Game Engine
-We will use the [Simple DirectMedia Layer](https://www.libsdl.org/) library for rendering and graphical output.
+We will use the [Simple DirectMedia Layer](https://www.libsdl.org/) library for rendering and graphical output. The functionality of the Game Engine can be seen in the UML of the [Code Organization UML](#code-organization-uml) section of this document.
 
 # Art and Audio Tools
 [Tiled Map Editor](https://www.mapeditor.org/) will be used to design, create, and edit maps from imported tilesets to then be exported into readable XML files by using the [pugixml](https://pugixml.org/) library. For sprite extraction we used the [XCC Mixer](http://xhp.xwis.net/), [Texture Packer](https://www.codeandweb.com/texturepacker), and [Photoshop](https://www.photoshop.com/) software applications. [SDL](https://www.libsdl.org/index.php) will handle the audio.
