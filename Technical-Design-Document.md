@@ -545,3 +545,6 @@ Physics will follow basic mathematical formulas and collision detection will be 
 Most game elements follow very simple logic and conditions that can be handled with ease. Two of them however, enemy and friendly units, have a specific order workflow they follow:
 ![Player_AI](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Technical%20Design%20Document/Player_AI.png)
 ![Enemy_AI](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Technical%20Design%20Document/Enemy_AI.png)
+
+***
+Go [Up](#main-index) or return [Home](https://github.com/ChillChiliStudio/Order_227/wiki)
