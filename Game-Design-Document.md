@@ -360,14 +360,14 @@ There’s a total of 12 spawn points from which enemies might appear. Each round
 Each spawn point will have a _“threat threshold”_ that has to be filled by randomly selected enemies, each with its own threat level that adds onto the spawn thread pool until the threshold is reached, that way we can manage the game flow and difficulty spikes.
 
 Round Parameters:
-* Round 1 - 1 Active Spawn Point with threat threshold 10
-* Rounds 2 - 3 - 2 Active Spawn Points, 20 threat threshold for each
-* Rounds 4 - 6 -  3 Active Spawn Points, 40 threat threshold for each
-* Rounds 7 - 9 - 4 Active Spawn Points, 60 threat threshold for each
-* Rounds 10 - 11 - 6 Active Spawn Points, 90 threat threshold for each
-* Rounds 12 - 15: 8 Active Spawn Points, 120 threat threshold for each
-* Rounds 16 - 19: 10 Active Spawn Points, 160 threat threshold for each
-* Round 20 - 12 Active Spawn Points, 200 threat threshold for each
+* **Round 1:** - 1 Active Spawn Point with threat threshold 10
+* **Rounds 2 - 3:** 2 Active Spawn Points, 20 threat threshold for each
+* **Rounds 4 - 6:**  3 Active Spawn Points, 40 threat threshold for each
+* **Rounds 7 - 9:** 4 Active Spawn Points, 60 threat threshold for each
+* **Rounds 10 - 11:** 6 Active Spawn Points, 90 threat threshold for each
+* **Rounds 12 - 15:** 8 Active Spawn Points, 120 threat threshold for each
+* **Rounds 16 - 19:** 10 Active Spawn Points, 160 threat threshold for each
+* **Round 20:** 12 Active Spawn Points, 200 threat threshold for each
 
 Between hordes, there will be 1 minute for the player to rest that can be skipped with R key. The game will be saved after each round, the player will be able to load whenever he wants in the pause screen, but he won't save whenever he wants.
 
