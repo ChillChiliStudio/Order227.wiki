@@ -70,18 +70,18 @@ By now, intelligence sources confirm the worst: Romanov is behind the siege, and
 Its nuclear arsenal temporarily disabled, the U.S. gathers its conventional forces-and some unconventional ones. Using its own time-warp technology to thwart the Soviet foes, the U.S. and its allies rally to stop Romanov’s twisted plan. Will it be Stars and Stripes or Hammer and Sickle? The final battle-on American soil, in American cities-will determine the fate of the free world.
 
 # Similar Games
-Warcraft Saga
+## Warcraft Saga
 ![Warcraft Screenshot](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Game%20Analysis/Warcraft.jpg)
 
-Starcraft Saga
+## Starcraft Saga
 ![Starcraft Screenshot](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Game%20Analysis/Starcraft.png)
 
-Company of Heroes
+## Company of Heroes
 ![Company of Heroes Screenshot](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Game%20Analysis/Company_of_Heroes.jpg)
 
-Age of Empires Saga
+## Age of Empires Saga
 ![Age of Empires Screenshot](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Game%20Analysis/Age_of_Empires.jpg)
 
-American Conquest
+## American Conquest
 ![American Conquest Screenshot](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Game%20Analysis/American_Conquest.png)
 
