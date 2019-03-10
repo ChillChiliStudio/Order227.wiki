@@ -162,31 +162,31 @@ The next is a list of all the songs compounding the soundtrack of Order 227: Not
 9. Lose Song 2
    * 1 Track (it will finish and nothing else will play since it's not expected for the player to be many time in this 
      screen)
-10. Win Song 1
-   * 1 Track (it will be followed by other song and they can finish normally for the other begin normally too)
+10. Win Song 1   
+    *  1 Track (it will be followed by other song and they can finish normally for the other begin normally too)
 11. Win Song 2
-   * 1 Track (it will finish and nothing else will play since it's not expected for the player to be many time in this 
+    * 1 Track (it will finish and nothing else will play since it's not expected for the player to be many time in this 
      screen)
 12. Game Song 1
    * 3 Tracks - Begin/Looping Track/Bridge/Ending Track (Looping part will be looping between bridges to make the song 
      longer since the match is expected to last untl 30 minutes. Then, after 3 loops of the Looping Track, the Bridge will 
      sound again and then the Ending Track to give way to the next track)
 13. Game Song 2
-   * 3 Tracks - Begin/Looping Track/Bridge/Ending Track (Looping part will be looping between bridges to make the song 
+    *  3 Tracks - Begin/Looping Track/Bridge/Ending Track (Looping part will be looping between bridges to make the song 
      longer since the match is expected to last untl 30 minutes. Then, after 3 loops of the Looping Track, the Bridge will      
      sound again and then the Ending Track to give way to the next track)
 14. Game Song 3
-   * 3 Tracks - Begin/Looping Track/Bridge/Ending Track (Looping part will be looping between bridges to make the song 
+    *  3 Tracks - Begin/Looping Track/Bridge/Ending Track (Looping part will be looping between bridges to make the song 
      longer since the match is expected to last untl 30 minutes. Then, after 3 loops of the Looping Track, the Bridge will 
      sound again and then the Ending Track to give way to the next track)
 15. Game Song 4
-   * 3 Tracks - Begin/Looping Track/Bridge/Ending Track (Looping part will be looping between bridges to make the song 
+    * 3 Tracks - Begin/Looping Track/Bridge/Ending Track (Looping part will be looping between bridges to make the song 
      longer since the match is expected to last untl 30 minutes. Then, after 3 loops of the Looping Track, the Bridge will 
      sound again and then the Ending Track to give way to the next track)
 16. Credits Song 1
-   * 1 Track (it will be followed by other song and they can finish-begin normally)
+    *  1 Track (it will be followed by other song and they can finish-begin normally)
 17. Credits Song 2
-   * 1 Track (it will finish and nothing else will play since it's not expected for the player to be many time in this 
+    * 1 Track (it will finish and nothing else will play since it's not expected for the player to be many time in this 
      screen)
 
 
