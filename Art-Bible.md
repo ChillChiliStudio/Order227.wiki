@@ -8,7 +8,7 @@
 * [Level of Detail](#level-of-detail)
 * [Camera](#camera)
 * [Color Palette](#color-palette)
-* [Environment](#environment)
+* [Environment, Terrain & Scenario](#environment-terrain--scenario)
 * [Technical Guidelines](#technical-guidelines)
   * [Exporting](#exporting)
   * [Tools](#tools)
@@ -150,14 +150,13 @@ For the UI, the main colors are red (since the player controls the communist fac
  
 ![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ArtBible/Color%20palette.png)
 
-# Environment
+# Environment, Terrain & Scenario
 
 About the environment, will only have one scenario, which will be based on one of the biomes of red alert 2, which could be described as a green forest map with some transitions to sea and land cliffs surrounding the playable area. In the central part of the map, there will be the base and all over the terrain, there will be different structures which the player will have to control. They are located strategically with the environment element (trees, cliffs, etc) in order to provide a better playable experience.
 
 You can see here the tileset for the terrain and another one for the trees (see the other tilesets in the Assets folder previously mentioned):
 ![](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Assets/Terrain/Tileset/Tileset_Terrain.png)
 ![](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Assets/Terrain/Tileset/Tree_Tileset.png)
-
 The testing map here:
 ![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/Assets/Terrain/Test_Mapa.png)
 
