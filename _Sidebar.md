@@ -1,6 +1,6 @@
 1. [Home](https://github.com/ChillChiliStudio/Order_227/wiki/Home)
 
-2. [Command & Conquer: Red Alert 2 - Analysis](https://github.com/ChillChiliStudio/Order_227/wiki/Command & Conquer: Red Alert 2 - Analysis)
+2. [Original Game Analysis](https://github.com/ChillChiliStudio/Order_227/wiki/Original-Game-Analysis)
 
 3. [Game Design Document](https://github.com/ChillChiliStudio/Order_227/wiki/GAME-DESIGN-DOCUMENT)
     * [Introduction](https://github.com/ChillChiliStudio/Order_227/wiki/GAME-DESIGN-DOCUMENT#introduction)
