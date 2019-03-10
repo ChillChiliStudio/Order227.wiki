@@ -78,7 +78,7 @@ You can generate troops using money that you can earn with gems or gold that you
 
 The win conditions are variate, the player can win by defending its base successfully, destroying its enemies or capturing a building. The stronghold of this game is to know each faction’s strengths and advantages and exploiting them to fulfill the objectives.
 
-![GAMEPLAY PHOTO]()
+![Gameplay](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Game%20Analysis/Gameplay_1.jpg)
 
 ## Plot
 The Cold War is well over. The U.S. is knee-deep in apple pie and amber waves of grain. The Red Menace is all but dead, diluted into the World Socialist Alliance, a harmless humanitarian organization with U.S.-friendly puppet leader Premier Romanov shaking hands and making speeches. Peace and prosperity reign. Then the reports come in.
