@@ -129,7 +129,7 @@ The repetitive sounds might just need only one track, but for some cases (like t
 This means that some sounds (and only the ones that are repetitive) can be formed by two tracks: the intro and the loop part.
 
 # Tracks List (Soundtrack)
-The next is a list of all the songs compounding the soundtrack of Order 227: Not a Step Back, which can be heard and classified in the [Music](#music] section of this document. Since, according to [Audio Structure & Organization](#audio-structure--rganization), each song will be divided into 3 or 4 tracks, which are the next:
+The next is a list of all the songs compounding the soundtrack of Order 227: Not a Step Back, which can be heard and classified in the [Music](#music] section of this document. Since, according to [Audio Structure & Organization](#audio-structure--organization), each song will be divided into 3 or 4 tracks, which are the next:
 
 1. Intro Song
    * 1 Track (it can be cutted anytime or finish and start again from beginning)
