@@ -30,14 +30,14 @@ We will follow the game’s realistic style in which the player has to feel in c
 Also, the artistic thread of the game is to follow a communist iconic style (red colors, symbols of workers and people empowerment as well as symbols of fight against capitalism…) as well as a russian style (fonts similar to cyrillic alphabet, sensation of toughness...). So we must keep loyal to these kind of elements as well as to be realistic in time subject. If the game is ambiented in mid 70s-80s, all the screens must feel as an ancient computer and stylized in that period inside areas of militarism, espionage and intelligence along with a serious and formal style as well as hierarchized context and social area with serious colors (grey scales).
 This is for the aspect of the User Interface and how the player feel that it is remotely controlling everything through a screen in a command site.
 
-The next images are concept examples of how we will do the User Interface. This next is for the Main Menu.
-![]() **//LINK**
+The next images are concept examples of how we will do the User Interface. This next gif is to show how the Main Menu is thought to be.
+![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/UI%20Document/Main_Menu_Gif.gif)
 
-This one for the in-game interface.
-![]() **//LINK**
+This one for the in-game interface (only seen the HUD, the UI Control Bar for the whole game).
+![](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/UI%20Document/UIBar.png)
 
 And this one for the pause screen, in which the game is seen paused in the background and on the top and lighted, the pause panel.
-![]() **//LINK**
+![](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/UI%20Document/Pause_Menu.png)
 
 # User Interface
 In order for the reader to understand the whole UI and the screens flow, we have done a Navigation Map of all screens. As told, they are few and easy screens to make the Player Experience fast and simply following basic design rules. We will explain each screen downwards.
