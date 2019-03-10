@@ -74,6 +74,7 @@ It has several which were novelties for the time, such as **full motion video**,
 The game is mainly based in money recollection through gathering vehicles or by controlling strategic points. The money you earn can be spent in troops and building creation or repairing. Each country has special buildings, troops or abilities in which the player ends up developing different strategies.
 
 ![Cinematic](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Game%20Analysis/Cinematic_1.gif)
+
 _In-Game cinematic_
 
 ## Gameplay
