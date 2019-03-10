@@ -27,7 +27,7 @@ After a research and the selection of references, we had many types of music. Kn
 Is interesting to say too that an american civil war song will play when the allied win, so we can represent the contrast between the two cultures and to mark the difference when one or the other becomes victorious.
 
 # Audio Assets
-Sound effects, music, and dialogue for Order227, these ones have been extracted from the C&C:Red alert 2. For space and time reasons (and as they are many), we are not going to publish all audio assets here. Instead, if you want to see them, we have all the assets that we will use in Order 227: Not a Step Back [here]().
+Sound effects, music, and dialogue for Order227, these ones have been extracted from the C&C:Red alert 2. For space and time reasons (and as they are many), we are not going to publish all audio assets here. Instead, if you want to see them, we have all the assets that we will use in Order 227: Not a Step Back [here](https://github.com/ChillChiliStudio/Order_227/tree/gh-pages/Graphic%20Resources/Assets).
 
 ### Sound
 The next are examples of sounds and how we will organize them (by assigning them an ID, a Name, a Type...) in order to keep the ordered to ease the access to them in code matters.
