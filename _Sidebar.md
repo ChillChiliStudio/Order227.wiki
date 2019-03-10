@@ -1,31 +1,31 @@
-1. [HOME](https://github.com/ChillChiliStudio/Order_227/wiki/Home)
+1. [Home](https://github.com/ChillChiliStudio/Order_227/wiki/Home)
 
-2. [COMMAND & CONQUER: RED ALERT 2 - Analysis]()
+2. [Command & Conquer: Red Alert 2 - Analysis](https://github.com/ChillChiliStudio/Order_227/wiki/Command & Conquer: Red Alert 2 - Analysis)
 
-3. [GAME DESIGN DOCUMENT](https://github.com/ChillChiliStudio/Order_227/wiki/GAME-DESIGN-DOCUMENT)
+3. [Game Design Document](https://github.com/ChillChiliStudio/Order_227/wiki/GAME-DESIGN-DOCUMENT)
     * [Introduction](https://github.com/ChillChiliStudio/Order_227/wiki/GAME-DESIGN-DOCUMENT#introduction)
     * [Game Pillars](https://github.com/ChillChiliStudio/Order_227/wiki/GAME-DESIGN-DOCUMENT#game-pillars)
     * [Game Universe](https://github.com/ChillChiliStudio/Order_227/wiki/GAME-DESIGN-DOCUMENT#game-universe)
     * [Gameplay & Mechanics](https://github.com/ChillChiliStudio/Order_227/wiki/GAME-DESIGN-DOCUMENT#gameplay--mechanics)
     * [Ideas for Future Versions](https://github.com/ChillChiliStudio/Order_227/wiki/GAME-DESIGN-DOCUMENT#ideas-for-future-versions)
 
-4. [USER INTERFACE DOCUMENT](https://github.com/ChillChiliStudio/Order_227/wiki/USER-INTERFACE-DOCUMENT)
+4. [User Interface Document](https://github.com/ChillChiliStudio/Order_227/wiki/USER-INTERFACE-DOCUMENT)
     * [Introduction](https://github.com/ChillChiliStudio/Order_227/wiki/USER-INTERFACE-DOCUMENT#introduction)
     * [Technical Guidelines](https://github.com/ChillChiliStudio/Order_227/wiki/USER-INTERFACE-DOCUMENT#technical-guidelines)
     * [Artistic Guidelines](https://github.com/ChillChiliStudio/Order_227/wiki/USER-INTERFACE-DOCUMENT#artistic-guidelines)
     * [User Interface](https://github.com/ChillChiliStudio/Order_227/wiki/USER-INTERFACE-DOCUMENT#user-interface)
     * [Sprites List for User Interface](https://github.com/ChillChiliStudio/Order_227/wiki/USER-INTERFACE-DOCUMENT#sprites-list-for-user-interface)
 
-5. [AUDIO BIBLE](https://github.com/ChillChiliStudio/Order_227/wiki/Audio-Bible)
+5. [Audio Bible](https://github.com/ChillChiliStudio/Order_227/wiki/Audio-Bible)
     * [Introduction](https://github.com/ChillChiliStudio/Order_227/wiki/Audio-Bible#introduction)
     * [Generalities](https://github.com/ChillChiliStudio/Order_227/wiki/Audio-Bible#generalities)
     * [Audio Style](https://github.com/ChillChiliStudio/Order_227/wiki/Audio-Bible#audio-style)
     * [Technical Guideline](https://github.com/ChillChiliStudio/Order_227/wiki/Audio-Bible#technical-guideline)
     * [Track List for Soundtrack](https://github.com/ChillChiliStudio/Order_227/wiki/Audio-Bible#tracks-list-soundtrack)
 
-6. [ART BIBLE](https://github.com/ChillChiliStudio/Order_227/wiki/Art-Bible)
+6. [Art Bible](https://github.com/ChillChiliStudio/Order_227/wiki/Art-Bible)
 
-7. [TECHNICAL DESIGN DOCUMENT](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document)
+7. [Technical Design Document](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document)
     * [Introduction](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#introduction)
     * [Technical Goals](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#technical-goals)
     * [Technical Risks](
@@ -42,7 +42,7 @@ https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#tec
 https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#physics)
     * [Artficial Intelligence](https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#artificial-intelligence)
 
-8. [QUALITY ASSURANCE PLAN](https://github.com/ChillChiliStudio/Order_227/wiki/QUALITY-ASSURANCE-PLAN)
+8. [Quality Assurance Plan](https://github.com/ChillChiliStudio/Order_227/wiki/QUALITY-ASSURANCE-PLAN)
     * [Introduction](https://github.com/ChillChiliStudio/Order_227/wiki/QUALITY-ASSURANCE-PLAN#introduction)
     * [Workflows](https://github.com/ChillChiliStudio/Order_227/wiki/QUALITY-ASSURANCE-PLAN#workflows)
     * [Milestone Delivery Protocol](https://github.com/ChillChiliStudio/Order_227/wiki/QUALITY-ASSURANCE-PLAN#milestone-delivery-protocol)
@@ -51,7 +51,7 @@ https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#phy
     * [Tools & Software Used](https://github.com/ChillChiliStudio/Order_227/wiki/QUALITY-ASSURANCE-PLAN#tools-and-software-used)
 
 
-9. [PRODUCTION PLAN](https://github.com/ChillChiliStudio/Order_227/wiki/Production-Plan)
+9. [Production Plan](https://github.com/ChillChiliStudio/Order_227/wiki/Production-Plan)
     * [General Calendar](https://github.com/ChillChiliStudio/Order_227/wiki/Production-Plan#general-calendar)
     * [Risk & Contingency List](https://github.com/ChillChiliStudio/Order_227/wiki/Production-Plan#risk--contingency-list)
     * [Gantt Chart](https://github.com/ChillChiliStudio/Order_227/wiki/Production-Plan#gantt-chart)
