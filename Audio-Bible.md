@@ -13,65 +13,64 @@ After a research and the selection of references, we had many types of music. Kn
 Is interesting to say too that an american civil war song will play when the allied win, so we can represent the contrast between the two cultures and to mark the difference when one or the other becomes victorious.
 
 # Audio Assets
-Sound effects, music, and dialogue for Order227, these ones have been extracted from the C&C:Red alert 2.
+Sound effects, music, and dialogue for Order227, these ones have been extracted from the C&C:Red alert 2. For space and time reasons (and as they are many), we are not going to publish all audio assets here. Instead, if you want to see them, we have all the assets that we will use in Order 227: Not a Step Back [here]().
 
 ### Sound
+The next are examples of sounds and how we will organize them (by assigning them an ID, a Name, a Type...) in order to keep the ordered to ease the access to them in code matters.
 |ID     | Name          |Type   | Description | Trigger    |Subcategory|
 | :----:|:-------------:|:-----:|:-----------:|:----------:|:--------- |
-|Unknown|[Gunshot](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/AFX/gunShot.wav)|Attack|Gunshoot sound|troop firing|Weapon|
-|Unknown|[MachineGun](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/AFX/machinegun2.wav)|Attack|Gunshoot sound|troop firing|Weapon|
-|Unknown|[MachineGun2](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/AFX/machinegun3.wav)|Attack|Gunshoot sound|troop firing|Weapon|
+|gunshot_fx|[Gunshot](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/AFX/gunShot.wav)|Attack|Gunshoot sound|Troop with low cadency firing|Weapon|
+|machinegun_fx1|[Machine Gun](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/AFX/machinegun2.wav)|Attack|Gunshoot sound|Troop with hig cadency firing|Weapon|
+|machinegun_fx2|[Machine Gun 2](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/AFX/machinegun3.wav)|Attack|Gunshoot sound|Troop with high cadency firing|Weapon|
 
 ### Music
+For the music case, as they are not so many as the sounds, we can allow ourselves to put them here, and, as well as the songs, here we show how we will organize them.
+
 |ID     | Name          |Category  | Description | Trigger    |Type|
 | :----:|:-------------:|:-----:|:-----------:|:----------:|:--------  |
-|Unknown| [200 Meters]() | Intro Song | Intro screen, before menu at beginning the game |Game is opened, intro screen appears|Menu Theme|
-|Unknown|[OptionX]()|Menu Song 1|One of the two themes that can be played while the player is in a screen of the menu (Options screen, main menu...)|After Intro Song or after the other Menu Song is finished|Menu Theme|
-|Unknown|[Tactics]()|Menu Song 2|One of the two themes that can be played while the player is in a screen of the menu (Options screen, main menu...)|After the other Menu Song is finished|Menu Theme|
-|Unknown|[The Red Army Is the Strongest]()|Credits Song 1|One of the two themes that can be played in the credits screen|After the other Credits Screen Song is finished|Menu Theme|
-|Unknown|[USSR Natonal Anthem - 8bits]()|Credits Song 2|One of the two themes that can be played in the credits screen|When the player enters in the Credits Screen or After the other Credits Screen Song is finished| Menu Theme|
-|Unknown|[Polyushka Polye]()|Lose Song 1|One of the two themes that can be played in the Lose Screen|After the other Lose Screen Song is finished|Menu Theme|
-|Unknown|[Capitalism Oppresses Us]()|Lose Song 2|One of the two themes that can be played in the Lose Screen|When the player enters the lose screen or after the other Lose Screen Song is finished|Menu Theme|
-|Unknown|[1812 Overture Finale]()|Win Song 1|One of the two themes that can be played in the Win Screen|When the player enters the win screen or after the other Lose Screen Song is finished|Menu Theme|
-|Unknown|[Soviet National Anthem]()|Win Song 2|One of the two themes that can be played in the Win Screen|After the other Win Screen Song is finished|Menu Theme|
-|Unknown|[Bella Ciao]()|Story Song 1|One of the different themes that can be played while the player is in a story screen|When the player enters the Story Screen 1 (before the game, after starting a new one)|Menu Theme|
-|Unknown|[War Drums]()|Story Song 2|One of the different themes that can be played while the player is in a story screen|When the player enters the Story Screen 1 (before the game, after starting a new one), accompanying Bella Ciao|Menu Theme|
-|Unknown|[Katyusha]()|Story Song Win|One of the different themes that can be played while the player is in a story screen|When the player enters the Story Screen of wining the game|Menu Theme|
-|Unknown|[When Johnny Comes]()|Story Song Lose|One of the different themes that can be played while the player is in a story screen|When the player enters the Story Screen of losing the game|Menu Theme|
-|Unknown|[Blow It Up]()|In-Game Song 1|One of the different themes that can be played while the player is playing|When the player enters the game or after In-Game Song 4 finishes|In-Game Theme|
-|Unknown|[Grinder]()|In-Game Song 2|One of the different themes that can be played while the player is playing|After In-Game Song 1 finishes|In-Game Theme|
-|Unknown|[Brain Fire]()|In-Game Song 3|One of the different themes that can be played while the player is playing|After In-Game Song 2 finishes|In-Game Theme|
-|Unknown|[Power]()|In-Game Song 4|One of the different themes that can be played while the player is playing|After In-Game Song 3 finishes|In-Game Theme|
+|intro_song| [200 Meters]() | Intro Song | Intro screen, before menu at beginning the game |Game is opened, intro screen appears|Menu Theme|
+|menu_song1|[OptionX]()|Menu Song 1|One of the two themes that can be played while the player is in a screen of the menu (Options screen, main menu...)|After Intro Song or after the other Menu Song is finished|Menu Theme|
+|menu_song2|[Tactics]()|Menu Song 2|One of the two themes that can be played while the player is in a screen of the menu (Options screen, main menu...)|After the other Menu Song is finished|Menu Theme|
+|credits_song1|[The Red Army Is the Strongest]()|Credits Song 1|One of the two themes that can be played in the credits screen|After the other Credits Screen Song is finished|Menu Theme|
+|credits_song2|[USSR Natonal Anthem - 8bits]()|Credits Song 2|One of the two themes that can be played in the credits screen|When the player enters in the Credits Screen or After the other Credits Screen Song is finished| Menu Theme|
+|lose_song1|[Polyushka Polye]()|Lose Song 1|One of the two themes that can be played in the Lose Screen|After the other Lose Screen Song is finished|Menu Theme|
+|lose_song2|[Capitalism Oppresses Us]()|Lose Song 2|One of the two themes that can be played in the Lose Screen|When the player enters the lose screen or after the other Lose Screen Song is finished|Menu Theme|
+|win_song1|[1812 Overture Finale]()|Win Song 1|One of the two themes that can be played in the Win Screen|When the player enters the win screen or after the other Lose Screen Song is finished|Menu Theme|
+|win_song2|[Soviet National Anthem]()|Win Song 2|One of the two themes that can be played in the Win Screen|After the other Win Screen Song is finished|Menu Theme|
+|story_song1|[Bella Ciao]()|Story Song 1|One of the different themes that can be played while the player is in a story screen|When the player enters the Story Screen 1 (before the game, after starting a new one)|Menu Theme|
+|story_song2|[War Drums]()|Story Song 2|One of the different themes that can be played while the player is in a story screen|When the player enters the Story Screen 1 (before the game, after starting a new one), accompanying Bella Ciao|Menu Theme|
+|story_song_win|[Katyusha]()|Story Song Win|One of the different themes that can be played while the player is in a story screen|When the player enters the Story Screen of wining the game|Menu Theme|
+|story_song_lose|[When Johnny Comes]()|Story Song Lose|One of the different themes that can be played while the player is in a story screen|When the player enters the Story Screen of losing the game|Menu Theme|
+|ingame_song1|[Blow It Up]()|In-Game Song 1|One of the different themes that can be played while the player is playing|When the player enters the game or after In-Game Song 4 finishes|In-Game Theme|
+|ingame_song2|[Grinder]()|In-Game Song 2|One of the different themes that can be played while the player is playing|After In-Game Song 1 finishes|In-Game Theme|
+|ingame_song3|[Brain Fire]()|In-Game Song 3|One of the different themes that can be played while the player is playing|After In-Game Song 2 finishes|In-Game Theme|
+|ingame_song4|[Power]()|In-Game Song 4|One of the different themes that can be played while the player is playing|After In-Game Song 3 finishes|In-Game Theme|
 
 
 ### Dialogue
+During the game, there are special sounds for dialogue, this is, for directly communicating the player something. We also have classified them separatedly from other sounds. The next is the same table than the one in sound section, but with dialogue ones. Note that the ID for these sounds changes from name_fx to name_dfx (d for dialogue).
+
 |ID     | Name          |Type   | Description | Trigger    |Subcategory|
 | :----:|:-------------:|:-----:|:-----------:|:----------:|:--------- |
-|Unknown|[Attack1](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Attack/Attack1.wav)|Feedback|Played when the player attacks|Ordering to attack to a troop|Mechanics|
-|Unknown|[Attack2](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Attack/Attack2.wav)|Feedback|Played when the player attacks|Ordering to attack to a troop|Mechanics|
-|Unknown|[Attack3](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Attack/Attack3.wav)|Feedback|Played when the player attacks|Ordering to attack to a troop|Mechanics|
-|Unknown|[Attack4](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Attack/Attack4.wav)|Feedback|Played when the player attacks|Ordering to attack to a troop|Mechanics|
-|Unknown|[Nuke Ready](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Attack/Nuke%20readi.wav)|Feedback|Played when the nuclear bomb is ready|Information about the bomb status|Mechanics|
-|Unknown|[Bulding Lost](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Buldings/EstructureLost.wav)|Feedback|Played when a structure has been destroyed|Information about the structure status|Buildings|
-|Unknown|[Bulding control](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Buldings/Battle%20Control.wav)|Feedback|Played when a structure has been place|Information about the structure status|Buildings|
-|Unknown|[Low Money1](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Money/LowMoney1.wav)|Feedback|Played when the player is has low money|Information about  resources |Money|
-|Unknown|[Low Money2](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Money/LowMoney2.wav)|Feedback|Played when the player is has low money|Information about  resources |Money|
-|Unknown|[Surrender1](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Surrender/Surrender1.wav)|Feedback|Played when the enemy is low of enemies|Information about match status |Match|
-|Unknown|[Surrender2](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Surrender/Surrender2.wav)|Feedback|Played when the enemy is low of enemies|Information about match status |Match|
-|Unknown|[Surrender3](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Surrender/Surrender3.wav)|Feedback|Played when the enemy is low of enemies|Information about match status |Match|
-|Unknown|[Taunt1](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Taunts/CowardEnemies%20(1).wav)|Feedback|Played when a Enemy troop or unit is defeated or heavilly damaged|Information about combat result |Troop Taunts|
-|Unknown|[Taunt2](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Taunts/CowardEnemies%20(2).wav)|Feedback|Played when a Enemy troop or unit is defeated or heavilly damaged|Information about combat result |Troop Taunts|
-|Unknown|[Taunt3](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Taunts/CowardEnemies%20(3).wav)|Feedback|Played when a Enemy troop or unit is defeated or heavilly damaged|Information about combat result |Troop Taunts|
-|Unknown|[Taunt4](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Taunts/Doom.wav)|Feedback|Played when a Enemy troop or unit is defeated or heavilly damaged|Information about combat result |Troop Taunts|
-|Unknown|[Taunt5](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Taunts/Doom%(2).wav)|Feedback|Played when a Enemy troop or unit is defeated or heavilly damaged|Information about combat result |Troop Taunts|
-|Unknown|[Laugh](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Taunts/LAugh.wav)|Feedback|Played when a Enemy troop or unit is defeated or heavilly damaged|Information about combat result |Troop Taunts|
-|Unknown|[Help1](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Win%26Lose%26Units/Help1.wav)|Feedback|Played when troop or unit has low life |Information about combat status |Troop status|
-|Unknown|[Help2](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Win%26Lose%26Units/Help2.wav)|Feedback|Played when troop or unit has low life |Information about combat status |Troop status|
-|Unknown|[Unit Lost](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Win%26Lose%26Units/UnitLost.wav)|Feedback|Played when troop or unit has been defeated |Information about combat status |Troop status|
-|Unknown|[Win](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Win%26Lose%26Units/Win.wav)|Feedback|Played when the player wins the match|Information about match status |Match|
-|Unknown|[Lose](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Win%26Lose%26Units/Lose.wav)|Feedback|Played when the player loses the match|Information about match status |Match|
-|Unknown|[Resign](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Win%26Lose%26Units/Resign.wav)|Feedback|Played when the player surrenders|Information about match status |Match|
-|Unknown|[Engineering](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Engineer/Engineering.wav)|Feedback|Played when the engineer is building or reparing|Information about troop status |Troop status|
+|attack_dfx1|[Attack1](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Attack/Attack1.wav)|Feedback|Played when the player attacks|Ordering to attack to a troop|Mechanics|
+|attack_dfx2|[Attack2](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Attack/Attack2.wav)|Feedback|Played when the player attacks|Ordering to attack to a troop|Mechanics|
+|nukeready_dfx|[Nuke Ready](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Attack/Nuke%20readi.wav)|Feedback|Played when the nuclear bomb is ready|Information about the bomb status|Mechanics|
+|lostbuilding_dfx|[Bulding Lost](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Buldings/EstructureLost.wav)|Feedback|Played when a structure has been destroyed|Information about the structure status|Buildings|
+|controlledbuilding_dfx|[Bulding controlled](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Buldings/Battle%20Control.wav)|Feedback|Played when a structure has been place|Information about the structure status|Buildings|
+|lowmoney_dfx1|[Low Money1](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Money/LowMoney1.wav)|Feedback|Played when the player is has low money|Information about  resources |Money|
+|lowmoney_dfx2|[Low Money2](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Money/LowMoney2.wav)|Feedback|Played when the player is has low money|Information about  resources |Money|
+|surrender_dfx1|[Surrender1](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Surrender/Surrender1.wav)|Feedback|Played when the enemy is low of enemies|Information about match status |Match|
+|surrender_dfx2|[Surrender2](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Surrender/Surrender2.wav)|Feedback|Played when the enemy is low of enemies|Information about match status |Match|
+|taunt_dfx1|[Taunt1](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Taunts/CowardEnemies%20(1).wav)|Feedback|Played when a Enemy troop or unit is defeated or heavilly damaged|Information about combat result |Troop Taunts|
+|taunt_dfx2|[Taunt2](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Taunts/CowardEnemies%20(2).wav)|Feedback|Played when a Enemy troop or unit is defeated or heavilly damaged|Information about combat result |Troop Taunts|
+|laugh_dfx|[Laugh](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Taunts/LAugh.wav)|Feedback|Played when a Enemy troop or unit is defeated or heavilly damaged|Information about combat result |Troop Taunts|
+|help_dfx1|[Help1](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Win%26Lose%26Units/Help1.wav)|Feedback|Played when troop or unit has low life |Information about combat status |Troop status|
+|help_dfx2|[Help2](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Win%26Lose%26Units/Help2.wav)|Feedback|Played when troop or unit has low life |Information about combat status |Troop status|
+|unitlost_dfx|[Unit Lost](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Win%26Lose%26Units/UnitLost.wav)|Feedback|Played when troop or unit has been defeated |Information about combat status |Troop status|
+|win_dfx|[Win](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Win%26Lose%26Units/Win.wav)|Feedback|Played when the player wins the match|Information about match status |Match|
+|lose_dfx|[Lose](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Win%26Lose%26Units/Lose.wav)|Feedback|Played when the player loses the match|Information about match status |Match|
+|resign_dfx|[Resign](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Win%26Lose%26Units/Resign.wav)|Feedback|Played when the player surrenders|Information about match status |Match|
+|engineerworking_dfx|[Engineering](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Engineer/Engineering.wav)|Feedback|Played when the engineer is building or reparing|Information about troop status |Troop status|
 
 ### References
 As reference, we have used the Command & Conquer: Red Alert saga since all sounds we will use are from there and some music too.
@@ -90,6 +89,9 @@ We have also picked an American Civil War song to play when the allied win, so w
 * Audio Track Format: WAV
 * Path to store Music Tracks: Game/Assets/Audio/music
 * Path to store Audio Effects: Game/Assets/Audio/fx
+
+In matters of code, we will have a full module dedicated to Audio that it will classify the sound effects as unsigned integers so, when we need to play them, we just have to put the number assigned to the sound effect (the number is linked to the sound's name, so just by putting the sound's name will pick it as a number, is just for code organization matters). What respects to music, we will play each track by passing the path to a function that calls the SDL Mixer to play that music.
+The objective of these is to have general functions that are in charge of loading the files so, when we need something to play, we just call a function from outside the module and it's done. 
 
 ## Naming
 We must differentiate between two elements: a song and a track. A song is formed by many tracks, which are the audio units which are played in the game (through programming). The audio naming must be songname_trackname.format. If there are more than one track with the same function (see Audio Structure & Organization section), they can be named as songname_trackname01.format, songname_trackname02.format...
