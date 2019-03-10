@@ -250,20 +250,22 @@ In addition to the player’s troops (except bazookas), the enemy troops have 3 
 All these animal units have the same range of vision than an infantry troop and an attack range of 1 tile of radius (except cows, which have an attack range of 2 tiles and a damage range of 1 tile of radius).
 
 ### Troops Overview & Values
-|**NAME**|**Damage - Shoots/s**|**Life**|*Speed (tiles/s)**|**Cost for player**|**Production Time (Soviets)**|**Information**|**Faction**|
+|**NAME**|**Damage - Shoots/s**|**Life**|*Speed (tiles/s)**|**Cost for player**|**Production Time (Soviets)**|**Information**|**Faction**|**Thread Value**|
 | :----:|:-------------:|:-----:|:-----------:|:----------:|:----------:|:----------:|:----------:|
-|**Basic Infantry**|1 - 2|5|1|150$|5s|-|Both|
-|**Engineer**|-|5|1|150$|5s|Repairs & Builds|Soviet|
-|**Machine Gun**|1 - 4|5|1|300$|7s|Extra Cadence|Both|
-|**Sniper**|5 - 0.5|5|1|500$|8s|Damage to Tanks: 1|Both|
-|**Bazooka**|2 - 0.5|6|1|500$|8s|Damage to Tanks: 5|Both|
-|**Light Tank**|3 - 2|8|4|1000$|10s|Damage from infantry: 1|Both|
-|**Heavy Tank**|8 - 1|12|3|2000$|13s|Damage from infantry: 1 Building Damage: 5|Both|
-|**Juggernaut**|4 - 4|20|0.5|0$|20s (apparition)|Heavy guy with machine gun|Soviet|
-|**Atomic Bomb**|-|0|10s of launch time|0$ - Full Communist Bar|10s of throwing time|20 damage in an area of 30 tiles|Soviet|
-|**Attack Dogs**|1 - 1|2|2|-|-|Immovilizes unit 2s|Allied|
-|**Spider**|2 - 2|5|2|-|-|Immovilizes unit 5s|Allied|
-|**Suicidal Cows**|10|2|1|-|-|If attacked or attacks, explodes inflicting damage to whatever it’s in its exploding range|Allied|
+|**Basic Infantry**|1 - 2|5|1|150$|5s|-|Both|1|
+|**Engineer**|-|5|1|150$|5s|Repairs & Builds|Soviet|-|
+|**Machine Gun**|1 - 4|5|1|300$|7s|Extra Cadence|Both|2|
+|**Sniper**|5 - 0.5|5|1|500$|8s|Damage to Tanks: 1|Both|5|
+|**Bazooka**|2 - 0.5|6|1|500$|8s|Damage to Tanks: 5|Both|5|
+|**Light Tank**|3 - 2|8|4|1000$|10s|Damage from infantry: 1|Both|6|
+|**Heavy Tank**|8 - 1|12|3|2000$|13s|Damage from infantry: 1 Building Damage: 5|Both|8|
+|**Juggernaut**|4 - 4|20|0.5|0$|20s (apparition)|Heavy guy with machine gun|Soviet|-|
+|**Atomic Bomb**|-|0|10s of launch time|0$ - Full Communist Bar|10s of throwing time|20 damage in an area of 30 tiles|Soviet|-|
+|**Attack Dogs**|1 - 1|2|2|-|-|Immovilizes unit 2s|Allied|1|
+|**Spider**|2 - 2|5|2|-|-|Immovilizes unit 5s|Allied|2|
+|**Suicidal Cows**|10|2|1|-|-|If attacked or attacks, explodes inflicting damage to whatever it’s in its exploding range|Allied|5|
+
+**Note:** Each troop has a thread value (only for the enemy) necessary for spawning. See [Hordes Mechanic](#hordes-mechanic) section for further information.
 
 # Gameplay & Mechanics
 ## Game Flow
