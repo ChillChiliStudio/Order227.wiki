@@ -6,7 +6,6 @@
   * [Sound](#the-game)
   * [Music](#technical-profile)
   * [Dialogue](#minimal-system-requirements)
-
 * [Technical Guideline](#technical-guideline)
   * [Sound](#the-game)
   * [Music](#technical-profile)
