@@ -42,7 +42,7 @@ The developing company was **_Westwood Studios_**, founded in 1985 by **Brett Sp
   *  56 Kbps Modem
   *  TCP/IP Internet Connection or LAN w/ IPX
   *  ISP for Internet Play
-* Recommended Peripheral: 100% Microsoft Compatible Mouse
+* **Recommended Peripheral**: 100% Microsoft Compatible Mouse
 
 ## Features
 It has several which were novelties for the time, such as **full motion video**, **cutscenes** between missions and during the gameplay (recorded with real actors and **breaking the 4th wall**, making the player to be a direct part of the story). It also presented online multiplayer support and more known mechanics like building construction, troop management, and several unit types.
@@ -71,17 +71,17 @@ Its nuclear arsenal temporarily disabled, the U.S. gathers its conventional forc
 
 # Similar Games
 Warcraft Saga
-https://proxy.duckduckgo.com/iu/?u=http%3A%2F%2Fwww.gamehackstudios.com%2Fwp-content%2Fuploads%2F2015%2F02%2FWarcraft-3-Reign-of-Chaos-Download-Free-Full-Version-PC-Crack-10.jpg&f=1
+![Warcraft Screenshot](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Game%20Analysis/Warcraft.jpg)
 
 Starcraft Saga
-https://cdn.vox-cdn.com/thumbor/90ZKaSE_F_t2HdF9MdzBaHif-mI=/0x0:1500x843/1200x800/filters:focal(630x302:870x542)/cdn.vox-cdn.com/uploads/chorus_image/image/62927148/starcraft.0.png
+![Starcraft Screenshot](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Game%20Analysis/Starcraft.png)
 
 Company of Heroes
-https://steamcdn-a.akamaihd.net/steam/apps/317850/ss_b79ea09b4c7dcbf8c5e594d9a7c96c0fb6ded938.1920x1080.jpg?t=1533132641
+![Company of Heroes Screenshot](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Game%20Analysis/Company_of_Heroes.jpg)
 
 Age of Empires Saga
-https://steamcdn-a.akamaihd.net/steam/apps/221380/ss_9ccf9acb373b3e26f9e42a053147845561b2c224.1920x1080.jpg?t=1548823294
+![Age of Empires Screenshot](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Game%20Analysis/Age_of_Empires.jpg)
 
-Conquest of America 
-https://www.mobygames.com/images/shots/l/455525-american-conquest-windows-screenshot-fort.png
+American Conquest
+![American Conquest Screenshot](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Game%20Analysis/American_Conquest.png)
 
