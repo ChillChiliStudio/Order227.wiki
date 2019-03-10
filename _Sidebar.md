@@ -58,4 +58,9 @@ https://github.com/ChillChiliStudio/Order_227/wiki/Technical-Design-Document#phy
     * [Post-Sprints & Meetings](https://github.com/ChillChiliStudio/Order_227/wiki/Production-Plan#post-sprints-and-meetings)
     * [Time Log & Estimation on Average Deviation](https://github.com/ChillChiliStudio/Order_227/wiki/Production-Plan#time-log--estimation-on-average-deviation)
 
-  9.1. [Minimum Viable Product](https://github.com/ChillChiliStudio/Order_227/wiki/Minimum-Viable-Product)
+9.1. [Minimum Viable Product](https://github.com/ChillChiliStudio/Order_227/wiki/Minimum-Viable-Product)
+    * []()
+    * []()
+    * []()
+    * []()
+
