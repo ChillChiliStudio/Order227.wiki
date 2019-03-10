@@ -3,13 +3,7 @@
 2. [Original Game Analysis](https://github.com/ChillChiliStudio/Order_227/wiki/Original-Game-Analysis)
     * [Summary](https://github.com/ChillChiliStudio/Order_227/wiki/Original-Game-Analysis/#summary)
     * [History](https://github.com/ChillChiliStudio/Order_227/wiki/Original-Game-Analysis/#history)
-      * [Westwood Studios](https://github.com/ChillChiliStudio/Order_227/wiki/Original-Game-Analysis/#westwood-studios)
     * [The Game](https://github.com/ChillChiliStudio/Order_227/wiki/Original-Game-Analysis/#the-game)
-      * [Technical Profile](https://github.com/ChillChiliStudio/Order_227/wiki/Original-Game-Analysis/#technical-profile)
-        * [Minimal System Requirements](https://github.com/ChillChiliStudio/Order_227/wiki/Original-Game-Analysis/#minimal-system-requirements)
-      * [Features](https://github.com/ChillChiliStudio/Order_227/wiki/Original-Game-Analysis/#features)
-      * [Gameplay](https://github.com/ChillChiliStudio/Order_227/wiki/Original-Game-Analysis/#gameplay)
-      * [Plot](https://github.com/ChillChiliStudio/Order_227/wiki/Original-Game-Analysis/#plot)
     * [Similar Games](https://github.com/ChillChiliStudio/Order_227/wiki/Original-Game-Analysis/#similar-games)
 
 3. [Game Design Document](https://github.com/ChillChiliStudio/Order_227/wiki/GAME-DESIGN-DOCUMENT)
