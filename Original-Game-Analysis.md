@@ -1,4 +1,4 @@
-# Index
+# Main Index
 * [Introduction](https://github.com/ChillChiliStudio/Order_227/wiki/Original-Game-Analysis/#introduction)
 * [History](https://github.com/ChillChiliStudio/Order_227/wiki/Original-Game-Analysis/#history)
   * [Westwood Studios](https://github.com/ChillChiliStudio/Order_227/wiki/Original-Game-Analysis/#westwood-studios)
