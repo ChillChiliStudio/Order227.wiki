@@ -117,6 +117,16 @@ For the UI, the main colors are red (since the player controls the communist fac
 
 
 # Technical Guidelines
+For this section, we are going to write down the different rules and the formats each artistical asset should have. 
+## Exporting
+When exporting we will use jpg or png for any documentation in relation to the game, but, when working with the game, more in concrete using assets such sprites and background that will go along the code, this must be in a png file. 
+## Tools
+For now we have used the next tools:
+-XCC Mixer:
+used to locate the assets inside the games file, such as sprites for terrain, troops and vehicles, building , UI and Cutscenes. 
+-Photoshop: 
+Photshop will be used in order to modify any type of artistic assets such as loading screens, UI elements and even sprites if it necessary, also will be used to organize the sprites extracted wit xcc mixer and create the spritesheets that will be used in the game .
+
 # References/Moodboards
 Our main (and mostly unique) reference has been the Red Alert Saga (since we are basing our game on it), which currently has a number of three games published under this IP (Command & Conquer Red Alert, Command & Conquer: Red Alert 2 and Command & Conquer: Red Alert 3 ). For this project, we will use the Red Alert 2 assets, including the post-launch content Yuri’s Revenge which we have obtained thanks to a program called  XCC Mixer.
 
