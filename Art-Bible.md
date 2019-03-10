@@ -66,20 +66,40 @@ Dogs Units are used by the allied forces as fast melee attack units. They are ve
 ### Suicidal Cows
 ![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Characters/Animals/Cow.png)
 
-This cow seems very normal, but the unscrupulous capitalists put them explosives on its backs to make them explode when killed, when arrived to its objective or when it's near to a player's troop. Poor cows...
-They must look pretty vulnerable but also unguilty, the player should feel a weight when deciding to kill a poor cow for him to survive, but also to blaim its enemies for forcing to do so. They are just animals.
+This cow seems very normal, but the unscrupulous capitalists put them explosives on its backs to make them explode when killed, when arrived at its objective or when it's near to a player's troop. Poor cows...
+They must look pretty vulnerable but also unguilty, the player should feel the weight when deciding to kill a poor cow for him to survive, but also to blame its enemies for forcing to do so. They are just animals.
+
+## Structures
+### Central base 
+
+The structure will be the one the player will have to defend from the hordes if this one is destroyed it is game over.
+Being this one of the most important buildings of the game, will be protected with cannons and also will be producing a standard quantity of income in order to create more defensive troops/element.
+
+### Tank Factory
+This structure Unlocks the creation of Armored Units & Bazooka infantry. It gives 5$ every 2 seconds.
+
+### Radar
+Eliminates all the Fog of War and gives 5$ each 2 seconds.
+### Goldyard (SB3) 
+Gives 15$ every 2 seconds.
+### High-Performance Training Center (HPTC) 
+ Gives more velocity and resistance to all player’s units. It gives 5$ every 2 seconds.
+### People’s Heart 
+ Communist statues surrounded by barricades. It has the inscription “Sing to our Motherland, Communism’s triumph lead us on!” - It Unlocks the communist bar, which will be filled by killing enemy units (not animal ones!). If filled, the atomic bomb will be unlocked and thrown from here. It gives 6$ every 2 seconds.
+### Expropriated Production Center (EPC)
+Gives the Defense Buildings and base extra life and reduces 4s the build time (6s in total now), the Strategic Points are harder for the enemies to conquest and easier for the player (increased/decreased time in 4s, so 6s and 14s to conquer/unconquer them). Gives 6$ every 2 seconds.
 
 ## Vehicles & Weapons
 ### Light Tanks
 ![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Vehicles%26Weapons/RA2_LightTank_Concept_Art2.jpg)
 
-This light armored vehicle is exceptional to eliminate aglomeration of troops thank to its damage in area. Is a fast and mortal vehicle, and it has to feel like it, with not many guns but though enough.
+This light armored vehicle is exceptional to eliminate agglomeration of troops thanks its damage in the area. Is a fast and mortal vehicle, and it has to feel like it, with not many guns but though enough.
 
 ### Heavy Tanks
 ![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Vehicles%26Weapons/RA2_HeavyTank_Concept_Art.jpg)
 ![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Vehicles%26Weapons/RA2_HeavyTank_Concept_Art2.jpg)
 
-The heavy tank units are slower than the light ones but, but more powerful, so they must look like it, with more weapons and thougher (fact that, because its weight, will make them slower). They apply extra damage on structures.
+The heavy tank units are slower than the light ones but, but more powerful, so they must look like it, with more weapons and tougher (the fact that, because its weight, will make them slower). They apply extra damage to structures.
 
 ### Turrets
 ![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ConceptArt/Vehicles%26Weapons/RA2_GrandCannon_Concept_Art.jpg)
@@ -88,15 +108,15 @@ The turrets will act as a deployable asset used as a defensive unit against inco
 It's just a static fast gun to clear fast the enemies, but not very powerful.
 
 ### Nuclear Bomb
-The nuke is a massive weapon that the player will be able to use few times when the communist bar is full of energy. This one will eliminate any threat withins its radius of damage.
+The nuke is a massive weapon that the player will be able to use a few times when the communist bar is full of energy. This one will eliminate any threat within its radius of damage.
 It must be desolating and impressive, as the real ones.   
 
 # Level Of Detail
 As the game is a war RTS (inspired in a real conflict), the art of it has been designed to be as much realistic as possible, therefore most of its designs have grey tonalities and degradants of such. Most warm colors except for the allied forces, some energy weapons, and the snow biome in the scenario.
 
-The terrain has a high level of detail, thank to degreedant that each tile has and to the definition that particles such as rocks have. Also, there are transitions from the different biomes such as connecting the sea (tiles which represent water surface) with a beach (tiles which represent sand), the sand tiles with other with vegetation an so on. 
+The terrain has a high level of detail, thank to degradant that each tile has and to the definition that particles such as rocks have. Also, there are transitions from the different biomes such as connecting the sea (tiles which represent water surface) with a beach (tiles which represent sand), the sand tiles with other with vegetation an so on. 
 
-Also, the fact that the scenarios have a lot of elements to complement the scene such as civilians taking a bath in the beach or the lightpost, give more realism, comedy and melodrama to the game. Animated traffic lights, the definition of the different city infraestructures... Also contribute to it and to feel the scenario as a real stage.
+Also, the fact that the scenarios have a lot of elements to complement the scene such as civilians taking a bath in the beach or the light post, give more realism, comedy, and melodrama to the game. Animated traffic lights, the definition of the different city infrastructures. Also, contribute to it and to feel the scenario as a real stage.
 
 ![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ArtBible/LOD.png)
 
@@ -113,7 +133,9 @@ For the UI, the main colors are red (since the player controls the communist fac
  
 ![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/ArtBible/Color%20palette.png)
 
-# Environment/Atmosphere
+# Environment
+
+About the environment, the first test versions of the game will only have one scenario, which will be based on one of the biomes of red alert 2, which could be described as a green forest map with some transitions to sea and land cliffs surrounding the playable area. In the central part of the map, there will be different structures which the player will have to defend, this one will be located strategically with the environment element(trees, cliffs, etc) in order to provide a better playable experience.
 
 
 # Technical Guidelines
@@ -129,7 +151,7 @@ used to locate the assets inside the games file, such as sprites for terrain, tr
  
 -Photoshop:
  
-Photoshop will be used in order to modify any type of artistic assets such as loading screens, UI elements and even sprites if it necessary, also will be used to organize the sprites extracted wit xcc mixer and create the spritesheets that will be used in the game .
+Photoshop will be used in order to modify any type of artistic assets such as loading screens, UI elements, and even sprites if it is necessary, also will be used to organize the sprites extracted wit XCC Mixer and create the sprite sheets that will be used in the game.
 
 # References/Moodboards
 Our main (and mostly unique) reference has been the Red Alert Saga (since we are basing our game on it), which currently has a number of three games published under this IP (Command & Conquer Red Alert, Command & Conquer: Red Alert 2 and Command & Conquer: Red Alert 3 ). For this project, we will use the Red Alert 2 assets, including the post-launch content Yuri’s Revenge which we have obtained thanks to a program called  XCC Mixer.
