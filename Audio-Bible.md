@@ -1,3 +1,18 @@
+# Main Index
+* [Introduction](#introduction)
+* [Audio Style](#audio-style)
+  * [References](#references)
+* [Audio Assets](##audio-assets)
+  * [Sound](#the-game)
+  * [Music](#technical-profile)
+  * [Dialogue](#minimal-system-requirements)
+
+* [Technical Guideline](#technical-guideline)
+  * [Sound](#the-game)
+  * [Music](#technical-profile)
+  * [Dialogue](#minimal-system-requirements)
+* [Track List (Soundtrack)](#track-list-soundtrack)
+
 # Introduction
 Most of the audio assets will we extracted from the Command & Conquer:Red alert 2, more concretely we will obtain the sound effects from some specific entities and effects, and the game full soundtrack and then, we will add some external audio.
 
@@ -140,7 +155,7 @@ Some effects, due to its nature, must be repeated continuously, for example, a s
 The repetitive sounds might just need only one track, but for some cases (like the score count for example), the sound effect must mark a beginning and then a looping sound repeated through programming as many times as needed. 
 This means that some sounds (and only the ones that are repetitive) can be formed by two tracks: the intro and the loop part.
 
-# Tracks List (Soundtrack)
+# Track List (Soundtrack)
 The next is a list of all the songs compounding the soundtrack of Order 227: Not a Step Back, which can be heard and classified in the [Music](#music] section of this document. Since, according to [Audio Structure & Organization](#audio-structure--organization), each song will be divided into 3 or 4 tracks, which are the next:
 
 1. Intro Song
@@ -189,7 +204,7 @@ The next is a list of all the songs compounding the soundtrack of Order 227: Not
     * 1 Track (it will finish and nothing else will play since it's not expected for the player to be many time in this 
      screen)
 
-
+Due to time matters and space matters, we are not linking all the tracks of each song here.
 
 ***
 Go [Up](#main-index) or return [Home](https://github.com/ChillChiliStudio/Order_227/wiki)
