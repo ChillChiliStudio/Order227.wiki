@@ -75,11 +75,13 @@ Sound effects, music, and dialogue for Order227, these ones have been extracted 
 
 ### References
 As reference, we have used the Command & Conquer: Red Alert saga since all sounds we will use are from there and some music too.
+
 ![](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Audio%20Specification%20Document/redalertsaga.jpg)
 
 In terms of soundtrack, we have decided to keep only the in-game and main menu music from Red Alert and modify or change the music of other screens.
 To do that, we inspred ourselves in Soviet music, searching for music that represented the USSR or searching typicall/folkloric music from russia, resulting in songs of the [Red Army Choir](https://en.wikipedia.org/wiki/Alexandrov_Ensemble), popular and revolutionary songs from the USSR, and, as it cannot be absent, its anthem.
-![](raphic%20Resources/Audio%20Specification%20Document/redarmy%20choir.jpg)
+
+![](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Audio%20Specification%20Document/redarmy%20choir.jpg)
 
 We have also picked an American Civil War song to play when the allied win, so we can represent the contrast between the two cultures and to mark the difference when one or the other wins.
 
@@ -88,7 +90,6 @@ We have also picked an American Civil War song to play when the allied win, so w
 * Audio Track Format: WAV
 * Path to store Music Tracks: Game/Assets/Audio/music
 * Path to store Audio Effects: Game/Assets/Audio/fx
-
 
 ## Naming
 We must differentiate between two elements: a song and a track. A song is formed by many tracks, which are the audio units which are played in the game (through programming). The audio naming must be SONGNAME_TRACKNAME.format. If there are more than one track with the same function (see Audio Structure & Organization section), they can be named as songname_trackname01.format, songname_trackname02.format.
@@ -110,38 +111,60 @@ Consider “Partida” as the song, “Final” as the Outro track, “Puente”
 
 Transition between a song and the next one must be continuous and with no pauses, this means that after the Outro track of a song, the Intro of the next song must follow.
 
-
 ### Track Structure for the Game & Soundtrack
 The tracks for the game itself and therefore the soundtrack of it must follow, with no exceptions, the audio structure explained before with all the songs that form the game soundtrack.
 ### Track Structure for Menus and other Screens
 The tracks for menus and other screens must follow the audio structure explained above with all the songs that conform the menus & screens with one exception: if the player enters the game, whichever the track is playing, this one must fade out and begin the game songs.
+
 ### Cinematics
 Cinematics, if any, must have its own audio determined with it. According on how our engine’s video player works, the audio will be played automatic along the cinematic when reproduced. While reproducing a cinematic, any other audio must stop playing. Once finished, the correspondent song will be played according to the audio structure explained above.
 ### Track Structure for Sounds
 Each sound must be an only track in .wav format and will be played only once when needed.
+
 ### Repetitive Sounds
 Some effects, due to its nature, must be repeated continuously, for example, a score count.
 The repetitive sounds might just need only one track, but for some cases (like the score count for example), the sound effect must mark a beginning and then a looping sound repeated through programming as many times as needed. 
 This means that some sounds (and only the ones that are repetitive) can be formed by two tracks: the intro and the loop part.
 
 # Tracks List (Soundtrack)
-The next is a list of all the songs compounding the soundtrack of Order 227: Not a Step Back. Notice that they are songs, an each one, according to Audio Structure & Organization section, will be divided into 3 or 4 tracks, so at the end we can have until 60 tracks.
+The next is a list of all the songs compounding the soundtrack of Order 227: Not a Step Back, which can be heard and classified in the [Music](#music] section of this document. Since, according to [Track Structure for the Game & Soundtrack](#track-structure-for-the-game--soundtrack-section), each song will be divided into 3 or 4 tracks, which are the next:
 
-1. Intro Song (Intro screen, before menu at beginning the game)
-2. Menu Song 1 (Menu screen)
-3. Menu Song 2 (Menu screen)
-4. Story Song 1 (sounds before the game starts)
-5. Story Song 2 (for Win case)
-6. Story Song 3 (for Lose case)
-Note: Story songs are for story screens
-7. Game Song 1 (for in-game)
-8. Game Song 2 (for in-game)
-9. Game Song 3 (for in-game)
-10. Game Song 4 (for in-game)
-11. Win Song (for Win screen)
-12. Lose Song (for Lose screen)
-13. Credits Song (for Credits screen)
-14. URSS Anthem (Special Cases)
-15. URSS Anthem 8 bits (Special Cases)
+1. Intro Song
+   * 1 Track (it can be cutted anytime or finish and start again from beginning)
+2. Menu Song 1
+   * 1 Track (it will be followed by other song and they can finish normally for the other begin normally too)
+3. Menu Song 2
+   * 1 Track (it will be followed by other song and they can finish normally for the other begin normally too)
+4. Story Song 1
+   * 3 Tracks - Begin/Looping Track/Ending Track
+5. Story Song 2 
+   * 1 Track (it will be accompanying so it can loop with no annoyings)
+6. Story Song Win
+   * 3 Tracks - Begin/Looping Track/Ending Track
+7. Story Song Lose
+   * 3 Tracks - Begin/Looping Track/Ending Track
+8. Lose Song 1
+   * 1 Track (it will be followed by other song and they can finish normally for the other begin normally too)
+9. Lose Song 2
+   * 1 Track (it will finish and nothing else will play since it's not expected for the player to be many time in this screen)
+10. Win Song 1
+   * 1 Track (it will be followed by other song and they can finish normally for the other begin normally too)
+11. Win Song 2
+   * 1 Track (it will finish and nothing else will play since it's not expected for the player to be many time in this screen)
+12. Game Song 1
+   * 3 Tracks - Begin/Looping Track/Bridge/Ending Track (Looping part will be looping between bridges to make the song longer since the match is expected to last untl 30 minutes. Then, after 3 loops of the Looping Track, the Bridge will sound again and then the Ending Track to give way to the next track)
+13. Game Song 2
+   * 3 Tracks - Begin/Looping Track/Bridge/Ending Track (Looping part will be looping between bridges to make the song longer since the match is expected to last untl 30 minutes. Then, after 3 loops of the Looping Track, the Bridge will sound again and then the Ending Track to give way to the next track)
+14. Game Song 3
+   * 3 Tracks - Begin/Looping Track/Bridge/Ending Track (Looping part will be looping between bridges to make the song longer since the match is expected to last untl 30 minutes. Then, after 3 loops of the Looping Track, the Bridge will sound again and then the Ending Track to give way to the next track)
+15. Game Song 4
+   * 3 Tracks - Begin/Looping Track/Bridge/Ending Track (Looping part will be looping between bridges to make the song longer since the match is expected to last untl 30 minutes. Then, after 3 loops of the Looping Track, the Bridge will sound again and then the Ending Track to give way to the next track)
+16. Credits Song 1
+   * 1 Track (it will be followed by other song and they can finish-begin normally)
+17. Credits Song 2
+   * 1 Track (it will finish and nothing else will play since it's not expected for the player to be many time in this screen)
 
 
+
+***
+Go [Up](#main-index) or return [Home](https://github.com/ChillChiliStudio/Order_227/wiki)
