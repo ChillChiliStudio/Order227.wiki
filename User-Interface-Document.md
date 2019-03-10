@@ -22,6 +22,8 @@ Following our Art Bible and Game Universe explained in GDD, we have decided to c
 Referring to the main screens and all the navigation flow, we have designed a few and easy screens to make the process fast and simply following basic design rules but while keeping the military mood and the style of the age in which the game is ambiented.
 
 # Technical Guidelines
+In matters of technical subjects, the User Interface will be structured as a big factory, starting from the base of a simple class of UI element, with basic functions like Draw(), onTop( )or Update() only to be like the module class. All the elements of UI will be defined on his own class, like Button, Panel, Label, etc… , with his own functions, inheriting the basic ones from UI_Element Class. All the UI_Elements will be created through a factory that will be determined at the Scene and setup there, choosing the adequate type and action. When a UI Element is created, automatically will be placed in to a list. This list will be iterated in the scene to update when the user interacts with it.
+
 # Artistic Guidelines
 We know that the User Interface must be as fluid and as understandable as possible so the player know what to do in a fast way almost without thinking, which means that our objective is to leave a dynamic gameplay while the player doesn’t spends much time understanding the interface and can use it without breaking its experience. In order to accomplish this, we have to think on a intuitive, dynamic and fast User Interface.
 
