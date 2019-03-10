@@ -40,6 +40,7 @@ _Red Alert 3 Advertisement Image_
 The developing company was **_Westwood Studios_**, founded in 1985 by **Brett Sperry** and **Louis Castle**, which was later bought by Electronic Arts, their distribution company, and merged into DICE Los Angeles in 2003.
 
 ![Westwood](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Game%20Analysis/Westwood.jpg)
+
 _Westwood Logo_
 
 # The Game
