@@ -1,14 +1,18 @@
 # Introduction
 Most of the audio assets will we extracted from the Command & Conquer:Red alert 2, more concretely we will obtain the sound effects from some specific entities and effects, and the game full soundtrack and then, we will add some external audio.
-# Generalities
-* Music Track Format: OGG
-* Audio Track Format: WAV
-* Path to store Music Tracks: Game/Assets/Audio/music
-* Path to store Audio Effects: Game/Assets/Audio/fx
-* Game Music Style
 
 # Audio Style
-## Audio Assets
+After a research and the selection of references, we had many types of music. Knowing our objective, to keep a music line that its kept similar but that marks the differences, we have decided the next:
+
+*  Many of the songs are from a choir called The Red Army Choir, from which we picked works like a version of Bella Ciao (an antifascist song perfect to present the story) which we will accompany with a track of war drums (because it will be before the game, so it's perfect to motivate the player), also a verson of a traditional song called Polyuska Polye, which has a tone that expresses defeat or a song called "The Red Army Is the strongest". This choir, since it has a higher importance on the voice, will be played when we need to evoke epicity and pride, but also to express deep feelings (like the shame and sadness of losing).
+
+* We also wanted to maintain an ambient of communism, which is very related to Russia, so in terms of typical music, we also picked a song called Katyusha, the 1812 Overture Finale of Tchaikovsky and a Soviet Revolutionary song called "Capitalism Oppresses Us", to maintain this "USSR Athmosphere", and, as it cannot be absent, we have picked the USSR anthem in two versions (8 bits and normal) to use them in a moment of pride and victory
+
+* Finally, we have taken into account that all tracks must fit in a same music style, but also they have to express what we need to express at each moment, so they are also thought to be played under determined cirscumstances following the changes that we need to mark according to the feeling to express.
+
+Is interesting to say too that an american civil war song will play when the allied win, so we can represent the contrast between the two cultures and to mark the difference when one or the other becomes victorious.
+
+# Audio Assets
 Sound effects, music, and dialogue for Order227, these ones have been extracted from the C&C:Red alert 2.
 
 ### Sound
@@ -19,19 +23,25 @@ Sound effects, music, and dialogue for Order227, these ones have been extracted 
 |Unknown|[MachineGun2](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/AFX/machinegun3.wav)|Attack|Gunshoot sound|troop firing|Weapon|
 
 ### Music
-|ID     | Name          |Type   | Description | Trigger    |Subcategory|
+|ID     | Name          |Category  | Description | Trigger    |Type|
 | :----:|:-------------:|:-----:|:-----------:|:----------:|:--------  |
-|Unknown|[200meters](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Music/Ingame%20music/200meter.ogg) |In-Game |One of the different themes that can be played while the player is in a match |-|Theme|
-|Unknown|[blowitup](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Music/Ingame%20music/blowitup.ogg)|In-Game|One of the different themes that can be played while the player is in a match|-|Theme|
-|Unknown|[fortific](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Music/Ingame%20music/fortific.ogg)|In-Game|One of the different themes that can be played while the player is in a match|-|Theme|
-|Unknown|[grinder](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Music/Ingame%20music/grinder.ogg)|In-Game|One of the different themes that can be played while the player is in a match|-|Theme|
-|Unknown|[industro](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Music/Ingame%20music/industro.ogg)|In-Game|One of the different themes that can be played while the player is in a match|-|Theme|
-|Unknown|[power](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Music/Ingame%20music/power.ogg)|In-Game|One of the different themes that can be played while the player is in a match|-|Theme|
-|Unknown|[ra2-sco](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Music/Ingame%20music/ra2-sco.ogg)|In-Game|One of the different themes that can be played while the player is in a match|-|Theme|
-|Unknown|[brainfre](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Music/Main%20menu%20themes/brainfre.ogg)|Menu|One of the different themes that can be played while the player is in a menu|-|Theme|
-|Unknown|[optionx](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Music/Main%20menu%20themes/optionx.ogg)|Menu|One of the different themes that can be played while the player is in a menu|-|Theme|
-|Unknown|[phatatta](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Music/Main%20menu%20themes/phatatta.ogg)|Menu|One of the different themes that can be played while the player is in a menu|-|Theme|
-|Unknown|[tactics](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Music/Main%20menu%20themes/tactics.ogg)|Menu|One of the different themes that can be played while the player is in a menu|-|Theme|
+|Unknown| [200 Meters]() | Intro Song | Intro screen, before menu at beginning the game |Game begins|Menu Theme|
+|Unknown|[OptionX]()|Menu Song 1|One of the two themes that can be played while the player is in a screen of the menu (Options screen, main menu...)|After Intro Song or after the other Menu Song is finished|Menu Theme|
+|Unknown|[Tactics]()|Menu Song 2|One of the two themes that can be played while the player is in a screen of the menu (Options screen, main menu...)|After the other Menu Song is finished|Menu Theme|
+|Unknown|[The Red Army Is the Strongest]()|Credits Song 1|One of the two themes that can be played in the credits screen|After the other Credits Screen Song is finished|Menu Theme|
+|Unknown|[USSR Natonal Anthem - 8bits]()|Credits Song 2|One of the two themes that can be played in the credits screen|When the player enters in the Credits Screen or After the other Credits Screen Song is finished| Menu Theme|
+|Unknown|[Polyushka Polye]()|Lose Song 1|One of the two themes that can be played in the Lose Screen|After the other Lose Screen Song is finished|Menu Theme|
+|Unknown|[Capitalism Oppresses Us]()|Lose Song 2|One of the two themes that can be played in the Lose Screen|When the player enters the lose screen or after the other Lose Screen Song is finished|Menu Theme|
+|Unknown|[1812 Overture Finale]()|Win Song 1|One of the two themes that can be played in the Win Screen|When the player enters the win screen or after the other Lose Screen Song is finished|Menu Theme|
+|Unknown|[Soviet National Anthem]()|Win Song 2|One of the two themes that can be played in the Win Screen|After the other Win Screen Song is finished|Menu Theme|
+|Unknown|[BellaCiao]()|Story Song 1|One of the different themes that can be played while the player is in a story screen|When the player enters the Story Screen 1 (before the game, after starting a new one)|Menu Theme|
+|Unknown|[WarDrums]()|Story Song 2|One of the different themes that can be played while the player is in a story screen|When the player enters the Story Screen 1 (before the game, after starting a new one), accompanying Bella Ciao|Menu Theme|
+|Unknown|[Katyusha]()|Story Song Win|One of the different themes that can be played while the player is in a story screen|When the player enters the Story Screen of wining the game|Menu Theme|
+|Unknown|[WhenJohnnyComes]()|Story Song Lose|One of the different themes that can be played while the player is in a story screen|When the player enters the Story Screen of losing the game|Menu Theme|
+|Unknown|[Blow It Up]()|In-Game Song 1|One of the different themes that can be played while the player is playing|When the player enters the game or after In-Game Song 4 finishes|In-Game Theme|
+|Unknown|[Grinder]()|In-Game Song 2|One of the different themes that can be played while the player is playing|After In-Game Song 1 finishes|In-Game Theme|
+|Unknown|[Brain Fire]()|In-Game Song 3|One of the different themes that can be played while the player is playing|After In-Game Song 2 finishes|In-Game Theme|
+|Unknown|[Power]()|In-Game Song 4|One of the different themes that can be played while the player is playing|After In-Game Song 3 finishes|In-Game Theme|
 
 
 ### Dialogue
@@ -64,9 +74,21 @@ Sound effects, music, and dialogue for Order227, these ones have been extracted 
 |Unknown|[Engineering](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Audio%20Resources/Dialogues/Engineer/Engineering.wav)|Feedback|Played when the engineer is building or reparing|Information about troop status |Troop status|
 
 ### References
+As reference, we have used the Command & Conquer: Red Alert saga since all sounds we will use are from there and some music too.
+![](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Audio%20Specification%20Document/redalertsaga.jpg)
+
+In terms of soundtrack, we have decided to keep only the in-game and main menu music from Red Alert and modify or change the music of other screens.
+To do that, we inspred ourselves in Soviet music, searching for music that represented the USSR or searching typicall/folkloric music from russia, resulting in songs of the [Red Army Choir](https://en.wikipedia.org/wiki/Alexandrov_Ensemble), popular and revolutionary songs from the USSR, and, as it cannot be absent, its anthem.
+![](raphic%20Resources/Audio%20Specification%20Document/redarmy%20choir.jpg)
+
+We have also picked an American Civil War song to play when the allied win, so we can represent the contrast between the two cultures and to mark the difference when one or the other wins.
 
 # Technical Guideline
-The soundtrack will be composed by songs and the effects y sounds. 
+* Music Track Format: OGG
+* Audio Track Format: WAV
+* Path to store Music Tracks: Game/Assets/Audio/music
+* Path to store Audio Effects: Game/Assets/Audio/fx
+
 
 ## Naming
 We must differentiate between two elements: a song and a track. A song is formed by many tracks, which are the audio units which are played in the game (through programming). The audio naming must be SONGNAME_TRACKNAME.format. If there are more than one track with the same function (see Audio Structure & Organization section), they can be named as songname_trackname01.format, songname_trackname02.format.
