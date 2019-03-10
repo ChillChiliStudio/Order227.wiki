@@ -90,8 +90,17 @@ We have also picked an American Civil War song to play when the allied win, so w
 * Path to store Music Tracks: Game/Assets/Audio/music
 * Path to store Audio Effects: Game/Assets/Audio/fx
 
-In matters of code, we will have a full module dedicated to Audio that it will classify the sound effects as unsigned integers so, when we need to play them, we just have to put the number assigned to the sound effect (the number is linked to the sound's name, so just by putting the sound's name will pick it as a number, is just for code organization matters). What respects to music, we will play each track by passing the path to a function that calls the SDL Mixer to play that music.
-The objective of these is to have general functions that are in charge of loading the files so, when we need something to play, we just call a function from outside the module and it's done. 
+In matters of code, we will have a full module dedicated to Audio that it will classify the sound effects as unsigned integers so, when we need to play them, we just have to put the number assigned to the sound effect (the number is linked to the sound's name, so just by putting the sound's name will pick it as a number, is just for code organization matters). These numbers will be classified as follows:
+
+* Numbers from **1 to 30** will be used for Troops sounds
+* Numbers from **31 to 50** will be used for Buildings sounds
+* Numbers from **51 to 100** will be used for Voice effects (and dialogues)
+* Numbers from **101 to 110** will be used for User Interface sounds
+* Numbers from **111 to 120** will be used for Explosions sounds
+
+In this way, for example, a UI sound can only have a number between 101 and 110 (both included), so we can ease the sounds organization since they are a lot.
+
+What respects to music, we will play each track by passing the path to a function that calls the SDL Mixer to play that music. The objective of this is to have general functions that are in charge of loading the files so, when we need something to play, we just call a function from outside the module and it's done. 
 
 ## Naming
 We must differentiate between two elements: a song and a track. A song is formed by many tracks, which are the audio units which are played in the game (through programming). The audio naming must be songname_trackname.format. If there are more than one track with the same function (see Audio Structure & Organization section), they can be named as songname_trackname01.format, songname_trackname02.format...
