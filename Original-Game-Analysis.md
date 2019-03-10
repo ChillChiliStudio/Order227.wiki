@@ -123,3 +123,6 @@ Its nuclear arsenal temporarily disabled, the U.S. gathers its conventional forc
 
 ![American Conquest Screenshot](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Game%20Analysis/American_Conquest.png)
 
+
+***
+Go [Up](#main-index) or return [Home](https://github.com/ChillChiliStudio/Order_227/wiki)
