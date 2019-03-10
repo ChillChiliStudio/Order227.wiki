@@ -158,6 +158,7 @@ You can see here the tileset for the terrain and another one for the trees (see 
 ![](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Assets/Terrain/Tileset/Tileset_Terrain.png)
 ![](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/Assets/Terrain/Tileset/Tree_Tileset.png)
 The testing map here:
+
 ![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/Assets/Terrain/Test_Mapa.png)
 
 And the walkability map for the testing terrain:
