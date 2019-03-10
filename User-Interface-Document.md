@@ -35,12 +35,15 @@ Also, the artistic thread of the game is to follow a communist iconic style (red
 This is for the aspect of the User Interface and how the player feel that it is remotely controlling everything through a screen in a command site.
 
 The next images are concept examples of how we will do the User Interface. This next gif is to show how the Main Menu is thought to be.
+
 ![](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/UI%20Document/Main_Menu_Gif.gif)
 
 This one for the in-game interface (only seen the HUD, the UI Control Bar for the whole game).
+
 ![](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/UI%20Document/UIBar.png)
 
 And this one for the pause screen, in which the game is seen paused in the background and on the top and lighted, the pause panel.
+
 ![](https://raw.githubusercontent.com/ChillChiliStudio/Order_227/gh-pages/Graphic%20Resources/UI%20Document/Pause_Menu.png)
 
 # User Interface
