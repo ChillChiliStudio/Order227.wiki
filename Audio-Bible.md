@@ -34,10 +34,10 @@ Sound effects, music, and dialogue for Order227, these ones have been extracted 
 |Unknown|[Capitalism Oppresses Us]()|Lose Song 2|One of the two themes that can be played in the Lose Screen|When the player enters the lose screen or after the other Lose Screen Song is finished|Menu Theme|
 |Unknown|[1812 Overture Finale]()|Win Song 1|One of the two themes that can be played in the Win Screen|When the player enters the win screen or after the other Lose Screen Song is finished|Menu Theme|
 |Unknown|[Soviet National Anthem]()|Win Song 2|One of the two themes that can be played in the Win Screen|After the other Win Screen Song is finished|Menu Theme|
-|Unknown|[BellaCiao]()|Story Song 1|One of the different themes that can be played while the player is in a story screen|When the player enters the Story Screen 1 (before the game, after starting a new one)|Menu Theme|
-|Unknown|[WarDrums]()|Story Song 2|One of the different themes that can be played while the player is in a story screen|When the player enters the Story Screen 1 (before the game, after starting a new one), accompanying Bella Ciao|Menu Theme|
+|Unknown|[Bella Ciao]()|Story Song 1|One of the different themes that can be played while the player is in a story screen|When the player enters the Story Screen 1 (before the game, after starting a new one)|Menu Theme|
+|Unknown|[War Drums]()|Story Song 2|One of the different themes that can be played while the player is in a story screen|When the player enters the Story Screen 1 (before the game, after starting a new one), accompanying Bella Ciao|Menu Theme|
 |Unknown|[Katyusha]()|Story Song Win|One of the different themes that can be played while the player is in a story screen|When the player enters the Story Screen of wining the game|Menu Theme|
-|Unknown|[WhenJohnnyComes]()|Story Song Lose|One of the different themes that can be played while the player is in a story screen|When the player enters the Story Screen of losing the game|Menu Theme|
+|Unknown|[When Johnny Comes]()|Story Song Lose|One of the different themes that can be played while the player is in a story screen|When the player enters the Story Screen of losing the game|Menu Theme|
 |Unknown|[Blow It Up]()|In-Game Song 1|One of the different themes that can be played while the player is playing|When the player enters the game or after In-Game Song 4 finishes|In-Game Theme|
 |Unknown|[Grinder]()|In-Game Song 2|One of the different themes that can be played while the player is playing|After In-Game Song 1 finishes|In-Game Theme|
 |Unknown|[Brain Fire]()|In-Game Song 3|One of the different themes that can be played while the player is playing|After In-Game Song 2 finishes|In-Game Theme|
