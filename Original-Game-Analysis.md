@@ -98,6 +98,7 @@ In the cities, Americans take up arms against their neighbours. In the country, 
 By now, intelligence sources confirm the worst: Romanov is behind the siege, and he’s using the most mysterious-and terrifying-technology to date: psychically enhanced troops whose minds are as deadly as their AK-47s. Still stung by the fall of the Soviet Union after the Cold War-memories that have haunted him since his childhood-Romanov has long promised to make America pay for its crimes against Mother Russia. And he’s found the perfect way: not by destroying the last bastion of the free world, but by using mind-control technology to cripple his Allied enemies, leaving the infrastructure, defenses and resources of America free for the taking. Romanov plans to turn the United States into the premier Communist republic of the west.
 
 Its nuclear arsenal temporarily disabled, the U.S. gathers its conventional forces-and some unconventional ones. Using its own time-warp technology to thwart the Soviet foes, the U.S. and its allies rally to stop Romanov’s twisted plan. Will it be Stars and Stripes or Hammer and Sickle? The final battle-on American soil, in American cities-will determine the fate of the free world.
+![Yuri](https://github.com/ChillChiliStudio/Order_227/blob/gh-pages/Graphic%20Resources/Plot%204.png)
 
 # Similar Games
 ## Warcraft Saga
