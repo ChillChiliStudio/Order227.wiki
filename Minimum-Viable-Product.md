@@ -144,6 +144,8 @@ All Strategic Buildings must ONLY give the money bonifications shown in the [Sta
 Low priority is because, even though is an important mechanic of the game, is not the most important, so we can ignore them in case that something in the development goes wrong and we have no time.
 
 # User Interface
+This is a whole same task with **Priority:** 1 (since we need a simple UI working for this prototype).
+
 The User Interface for the Vertical Slice build must be as simple but as functional (and effective) as possible, just ensuring the main flow between screens and only the necessary one. The requirements are:
 
 * Main Menu with: 
@@ -162,3 +164,6 @@ The User Interface for the Vertical Slice build must be as simple but as functio
 * Basic Win/Lose screen just showing if the player has lost or won and how many hordes he survived (as well as total money 
   gathered)
 
+
+***
+Go [Up](#main-index) or return [Home](https://github.com/ChillChiliStudio/Order_227/wiki)
