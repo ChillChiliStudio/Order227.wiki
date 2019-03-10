@@ -1,7 +1,7 @@
 1. [Home](https://github.com/ChillChiliStudio/Order_227/wiki/Home)
 
 2. [Original Game Analysis](https://github.com/ChillChiliStudio/Order_227/wiki/Original-Game-Analysis)
-    * [Summary](https://github.com/ChillChiliStudio/Order_227/wiki/Original-Game-Analysis/#summary)
+    * [Introduction](https://github.com/ChillChiliStudio/Order_227/wiki/Original-Game-Analysis/#introduction)
     * [History](https://github.com/ChillChiliStudio/Order_227/wiki/Original-Game-Analysis/#history)
     * [The Game](https://github.com/ChillChiliStudio/Order_227/wiki/Original-Game-Analysis/#the-game)
     * [Similar Games](https://github.com/ChillChiliStudio/Order_227/wiki/Original-Game-Analysis/#similar-games)
