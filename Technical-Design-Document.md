@@ -432,7 +432,7 @@ Ex:
 We will use two keywords for specific comments:
 * **TODO**: To mark things left to do or half-way done when necessary.
   * Ex: *// TODO: Find and eliminate memleaks*
-* **IMPROVE**: To mark things that could be improved or developer further.
+* **IMPROVE**: To mark things that could be improved or developed further.
   * Ex: *// IMPROVE: Allow save list instead of a single file*
 
 The most important rule for commenting: make sure your comment is understandable for everyone and positioned in a way that can be quickly related to the piece of code it’s referring to. All written code must be accompanied with a minimal amount of comments that explain its functionality and why it exists. Everyone that reads your code should have a minimal idea of how it works by reading the included comments.
