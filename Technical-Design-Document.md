@@ -264,9 +264,9 @@ Ex:
 `#endif`
 
 For classes, permissions order goes as follows: public, protected, private.
-1. Constructor and Destructor. Destructor must always be **virtual** for parent classes.
+1. **Constructor** and **Destructor**. Destructor must always be **virtual** for parent classes.
 2. Declarations of **data types** (structs or typedefs for example) inside the class.
-3. Core Methods present in multiple classes of the game’s system (like _Init()_, _Update()_ or _CleanUp()_).
+3. **Core Methods** present in multiple classes of the game’s system (like _Init()_, _Update()_ or _CleanUp()_).
 4. All **operators** in permission order.
 5. All **methods** in permission order.
 6. All **members** in permission order.
