@@ -263,13 +263,13 @@ Ex:
 
 `#endif`
 
-For classes, permissions order goes as follows: public, protected, private. Only **1** for each.
-* Constructor and Destructor. Destructor must always be **virtual** for parent classes.
-* Core Methods present in multiple classes of the game’s system (like _Init()_, _Update()_ or _CleanUp()_).
-* Then for each privacy group, declaration in the following order:
-  * Declarations of data types (structs for example) inside the class.
-  * All Methods.
-  * All Members.
+For classes, permissions order goes as follows: public, protected, private.
+1. Constructor and Destructor. Destructor must always be **virtual** for parent classes.
+2. Declarations of **data types** (structs or typedefs for example) inside the class.
+3. Core Methods present in multiple classes of the game’s system (like _Init()_, _Update()_ or _CleanUp()_).
+4. All **operators** in permission order.
+5. All **methods** in permission order.
+6. All **members** in permission order.
 
 Structs should follow the same pattern, but without the permission orders. Use override on child class abstract methods for better readability.
 Ex:
